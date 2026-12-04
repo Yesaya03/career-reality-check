@@ -1,0 +1,3601 @@
+student_key,rank,aksi,K9 tambahan peluang (pp),peluang setelah aksi (%)
+STU00001,1,1. Tambah 1 proyek dengan link publik,8.2,95.4
+STU00001,2,2. Kuasai Figma,5.1,92.3
+STU00001,3,3. Kuasai User Research,3.5,90.7
+STU00002,1,1. Tambah 1 proyek dengan link publik,9.9,91.1
+STU00002,2,2. Tambah 40 jam kursus relevan,4.5,85.7
+STU00002,3,3. Kuasai Penetration Testing,2.8,84.0
+STU00003,1,1. Ambil 1 magang relevan (6 bulan),24.7,38.5
+STU00003,2,2. Tambah 1 proyek dengan link publik,19.2,33.0
+STU00003,3,3. Kuasai Audit Sistem Informasi,5.1,18.9
+STU00004,1,1. Tambah 1 proyek dengan link publik,5.2,96.7
+STU00004,2,2. Kuasai Python,1.9,93.4
+STU00004,3,3. Kuasai Data Visualization,1.8,93.3
+STU00005,1,1. Tambah 1 proyek dengan link publik,6.0,96.3
+STU00005,2,2. Ambil 1 magang relevan (6 bulan),2.5,92.8
+STU00005,3,3. Kuasai Wireframing,2.1,92.4
+STU00006,1,1. Tambah 1 proyek dengan link publik,26.3,66.6
+STU00006,2,2. Tambah 40 jam kursus relevan,10.2,50.5
+STU00006,3,3. Kuasai Prototyping,8.5,48.8
+STU00007,1,1. Tambah 40 jam kursus relevan,0.1,99.3
+STU00007,2,2. Ambil 1 magang relevan (6 bulan),0.0,99.2
+STU00007,3,3. Tambah 1 proyek dengan link publik,0.0,99.2
+STU00008,1,1. Tambah 1 proyek dengan link publik,21.8,77.0
+STU00008,2,2. Ambil 1 magang relevan (6 bulan),13.5,68.7
+STU00008,3,3. Tambah 40 jam kursus relevan,9.3,64.5
+STU00009,1,1. Ambil 1 magang relevan (6 bulan),31.5,59.9
+STU00009,2,2. Tambah 1 proyek dengan link publik,25.7,54.1
+STU00009,3,3. Kuasai JavaScript,10.0,38.4
+STU00010,1,1. Ambil 1 magang relevan (6 bulan),15.7,23.3
+STU00010,2,2. Tambah 1 proyek dengan link publik,11.8,19.4
+STU00010,3,3. Kuasai Machine Learning,3.2,10.8
+STU00011,1,1. Tambah 1 proyek dengan link publik,16.1,89.2
+STU00011,2,2. Tambah 40 jam kursus relevan,6.9,80.0
+STU00011,3,3. Kuasai AWS,5.7,78.8
+STU00012,1,1. Ambil 1 magang relevan (6 bulan),30.9,56.0
+STU00012,2,2. Tambah 1 proyek dengan link publik,25.0,50.1
+STU00012,3,3. Kuasai Process Modeling (BPMN),5.3,30.4
+STU00013,1,1. Ambil 1 magang relevan (6 bulan),16.3,24.5
+STU00013,2,2. Tambah 1 proyek dengan link publik,12.3,20.5
+STU00013,3,3. Tambah 40 jam kursus relevan,3.4,11.6
+STU00014,1,1. Tambah 1 proyek dengan link publik,15.4,90.8
+STU00014,2,2. Kuasai SQL,6.3,81.7
+STU00014,3,3. Kuasai Git,5.0,80.4
+STU00015,1,1. Ambil 1 magang relevan (6 bulan),5.3,98.2
+STU00015,2,2. Kuasai JavaScript,2.6,95.5
+STU00015,3,3. Kuasai TypeScript,1.5,94.4
+STU00016,1,1. Tambah 1 proyek dengan link publik,25.2,76.5
+STU00016,2,2. Kuasai Risk Management,9.2,60.5
+STU00016,3,3. Kuasai Audit Sistem Informasi,9.0,60.3
+STU00017,1,1. Tambah 1 proyek dengan link publik,2.7,98.0
+STU00017,2,2. Ambil 1 magang relevan (6 bulan),1.8,97.1
+STU00017,3,3. Tambah 40 jam kursus relevan,0.6,95.9
+STU00018,1,1. Ambil 1 magang relevan (6 bulan),18.9,29.4
+STU00018,2,2. Tambah 1 proyek dengan link publik,14.3,24.8
+STU00018,3,3. Kuasai Python,4.1,14.6
+STU00019,1,1. Tambah 1 proyek dengan link publik,15.1,90.7
+STU00019,2,2. Ambil 1 magang relevan (6 bulan),8.7,84.3
+STU00019,3,3. Tambah 40 jam kursus relevan,5.3,80.9
+STU00020,1,1. Ambil 1 magang relevan (6 bulan),12.2,78.9
+STU00020,2,2. Kuasai Unity,10.3,77.0
+STU00020,3,3. Tambah 40 jam kursus relevan,8.4,75.1
+STU00021,1,1. Tambah 1 proyek dengan link publik,22.4,43.0
+STU00021,2,2. Ambil 1 magang relevan (6 bulan),10.9,31.5
+STU00021,3,3. Kuasai SQL,7.7,28.3
+STU00022,1,1. Ambil 1 magang relevan (6 bulan),32.1,63.2
+STU00022,2,2. Tambah 1 proyek dengan link publik,26.5,57.6
+STU00022,3,3. Tambah 40 jam kursus relevan,9.4,40.5
+STU00023,1,1. Tambah 1 proyek dengan link publik,8.8,92.9
+STU00023,2,2. Ambil 1 magang relevan (6 bulan),4.7,88.8
+STU00023,3,3. Kuasai Product Strategy,3.4,87.5
+STU00024,1,1. Tambah 1 proyek dengan link publik,23.1,79.7
+STU00024,2,2. Ambil 1 magang relevan (6 bulan),16.0,72.6
+STU00024,3,3. Kuasai ISO 27001,4.8,61.4
+STU00025,1,1. Tambah 1 proyek dengan link publik,26.5,60.1
+STU00025,2,2. Ambil 1 magang relevan (6 bulan),14.5,48.1
+STU00025,3,3. Kuasai Figma,13.0,46.6
+STU00026,1,1. Tambah 1 proyek dengan link publik,26.8,63.4
+STU00026,2,2. Tambah 40 jam kursus relevan,9.2,45.8
+STU00026,3,3. Kuasai User Research,8.6,45.2
+STU00027,1,1. Tambah 1 proyek dengan link publik,6.8,95.5
+STU00027,2,2. Ambil 1 magang relevan (6 bulan),4.7,93.4
+STU00027,3,3. Kuasai Excel,2.9,91.6
+STU00028,1,1. Tambah 1 proyek dengan link publik,13.2,91.4
+STU00028,2,2. Ambil 1 magang relevan (6 bulan),7.0,85.2
+STU00028,3,3. Kuasai Agile/Scrum,6.0,84.2
+STU00029,1,1. Tambah 1 proyek dengan link publik,15.3,91.3
+STU00029,2,2. Ambil 1 magang relevan (6 bulan),6.0,82.0
+STU00029,3,3. Kuasai REST API Design,5.8,81.8
+STU00030,1,1. Ambil 1 magang relevan (6 bulan),18.1,27.6
+STU00030,2,2. Tambah 1 proyek dengan link publik,13.7,23.2
+STU00030,3,3. Kuasai Network Security,4.1,13.6
+STU00031,1,1. Ambil 1 magang relevan (6 bulan),1.9,97.7
+STU00031,2,2. Tambah 40 jam kursus relevan,1.1,96.9
+STU00031,3,3. Kuasai Docker,0.8,96.6
+STU00032,1,1. Tambah 1 proyek dengan link publik,21.3,82.1
+STU00032,2,2. Ambil 1 magang relevan (6 bulan),7.3,68.1
+STU00032,3,3. Verifikasi Unity,5.9,66.7
+STU00033,1,1. Tambah 1 proyek dengan link publik,26.3,57.8
+STU00033,2,2. Ambil 1 magang relevan (6 bulan),13.8,45.3
+STU00033,3,3. Kuasai Excel,7.8,39.3
+STU00034,1,1. Kuasai Python,0.1,99.5
+STU00034,2,2. Kuasai Data Visualization,0.1,99.5
+STU00034,3,3. Verifikasi Statistika,0.1,99.5
+STU00035,1,1. Ambil 1 magang relevan (6 bulan),27.2,43.5
+STU00035,2,2. Tambah 1 proyek dengan link publik,21.5,37.8
+STU00035,3,3. Kuasai Risk Management,6.0,22.3
+STU00036,1,1. Ambil 1 magang relevan (6 bulan),31.4,58.5
+STU00036,2,2. Tambah 1 proyek dengan link publik,25.6,52.7
+STU00036,3,3. Kuasai Product Strategy,6.7,33.8
+STU00037,1,1. Tambah 1 proyek dengan link publik,6.0,96.5
+STU00037,2,2. Ambil 1 magang relevan (6 bulan),3.8,94.3
+STU00037,3,3. Verifikasi Figma,2.1,92.6
+STU00038,1,1. Ambil 1 magang relevan (6 bulan),28.6,49.5
+STU00038,2,2. Tambah 1 proyek dengan link publik,22.7,43.6
+STU00038,3,3. Kuasai JavaScript,8.3,29.2
+STU00039,1,1. Tambah 1 proyek dengan link publik,5.1,97.5
+STU00039,2,2. Kuasai JavaScript,2.8,95.2
+STU00039,3,3. Kuasai HTML/CSS,2.4,94.8
+STU00040,1,1. Tambah 1 proyek dengan link publik,3.1,97.6
+STU00040,2,2. Tambah 40 jam kursus relevan,1.0,95.5
+STU00040,3,3. Kuasai Figma,0.4,94.9
+STU00041,1,1. Tambah 1 proyek dengan link publik,20.9,81.0
+STU00041,2,2. Kuasai HTML/CSS,8.4,68.5
+STU00041,3,3. Kuasai React,7.9,68.0
+STU00042,1,1. Tambah 1 proyek dengan link publik,20.5,38.0
+STU00042,2,2. Ambil 1 magang relevan (6 bulan),12.2,29.7
+STU00042,3,3. Kuasai Agile/Scrum,6.1,23.6
+STU00043,1,1. Tambah 1 proyek dengan link publik,26.5,59.7
+STU00043,2,2. Kuasai Python,10.1,43.3
+STU00043,3,3. Kuasai Machine Learning,9.4,42.6
+STU00044,1,1. Ambil 1 magang relevan (6 bulan),31.1,59.5
+STU00044,2,2. Tambah 1 proyek dengan link publik,25.3,53.7
+STU00044,3,3. Kuasai SQL,7.5,35.9
+STU00045,1,1. Tambah 1 proyek dengan link publik,7.1,95.7
+STU00045,2,2. Kuasai Wireframing,2.5,91.1
+STU00045,3,3. Kuasai Usability Testing,2.2,90.8
+STU00046,1,1. Tambah 1 proyek dengan link publik,6.5,96.3
+STU00046,2,2. Kuasai Audit Sistem Informasi,3.0,92.8
+STU00046,3,3. Kuasai COBIT,2.6,92.4
+STU00047,1,1. Tambah 1 proyek dengan link publik,26.8,62.7
+STU00047,2,2. Ambil 1 magang relevan (6 bulan),17.6,53.5
+STU00047,3,3. Kuasai SQL,10.7,46.6
+STU00048,1,1. Tambah 1 proyek dengan link publik,25.2,68.1
+STU00048,2,2. Tambah 40 jam kursus relevan,10.1,53.0
+STU00048,3,3. Kuasai Excel,9.1,52.0
+STU00049,1,1. Tambah 1 proyek dengan link publik,26.4,69.2
+STU00049,2,2. Verifikasi Unity,6.4,49.2
+STU00049,3,3. Verifikasi C#,6.0,48.8
+STU00050,1,1. Tambah 1 proyek dengan link publik,19.6,87.3
+STU00050,2,2. Kuasai SQL,9.2,76.9
+STU00050,3,3. Kuasai Excel,7.4,75.1
+STU00051,1,1. Ambil 1 magang relevan (6 bulan),13.5,20.1
+STU00051,2,2. Tambah 1 proyek dengan link publik,10.0,16.6
+STU00051,3,3. Kuasai Figma,4.0,10.6
+STU00052,1,1. Tambah 1 proyek dengan link publik,25.6,76.5
+STU00052,2,2. Ambil 1 magang relevan (6 bulan),19.3,70.2
+STU00052,3,3. Kuasai SQL,10.9,61.8
+STU00053,1,1. Ambil 1 magang relevan (6 bulan),18.1,88.7
+STU00053,2,2. Tambah 1 proyek dengan link publik,16.0,86.6
+STU00053,3,3. Kuasai Roadmapping,5.0,75.6
+STU00054,1,1. Tambah 1 proyek dengan link publik,26.3,69.9
+STU00054,2,2. Kuasai C#,12.2,55.8
+STU00054,3,3. Tambah 40 jam kursus relevan,9.2,52.8
+STU00055,1,1. Tambah 1 proyek dengan link publik,21.2,82.7
+STU00055,2,2. Ambil 1 magang relevan (6 bulan),7.5,69.0
+STU00055,3,3. Verifikasi Figma,6.3,67.8
+STU00056,1,1. Tambah 1 proyek dengan link publik,22.5,78.2
+STU00056,2,2. Tambah 40 jam kursus relevan,8.9,64.6
+STU00056,3,3. Ambil 1 magang relevan (6 bulan),6.9,62.6
+STU00057,1,1. Ambil 1 magang relevan (6 bulan),12.5,18.2
+STU00057,2,2. Tambah 1 proyek dengan link publik,9.2,14.9
+STU00057,3,3. Kuasai Figma,3.7,9.4
+STU00058,1,1. Tambah 1 proyek dengan link publik,23.3,45.6
+STU00058,2,2. Ambil 1 magang relevan (6 bulan),15.4,37.7
+STU00058,3,3. Kuasai JavaScript,8.6,30.9
+STU00059,1,1. Ambil 1 magang relevan (6 bulan),23.4,37.3
+STU00059,2,2. Tambah 1 proyek dengan link publik,18.1,32.0
+STU00059,3,3. Tambah 40 jam kursus relevan,5.4,19.3
+STU00060,1,1. Ambil 1 magang relevan (6 bulan),17.3,25.4
+STU00060,2,2. Tambah 1 proyek dengan link publik,13.1,21.2
+STU00060,3,3. Tambah 40 jam kursus relevan,3.7,11.8
+STU00061,1,1. Ambil 1 magang relevan (6 bulan),5.7,98.6
+STU00061,2,2. Tambah 1 proyek dengan link publik,2.3,95.2
+STU00061,3,3. Verifikasi Requirement Analysis,1.5,94.4
+STU00062,1,1. Ambil 1 magang relevan (6 bulan),31.5,59.9
+STU00062,2,2. Tambah 1 proyek dengan link publik,25.7,54.1
+STU00062,3,3. Kuasai Figma,12.3,40.7
+STU00063,1,1. Tambah 1 proyek dengan link publik,7.6,95.3
+STU00063,2,2. Kuasai HTML/CSS,3.4,91.1
+STU00063,3,3. Kuasai Git,2.5,90.2
+STU00064,1,1. Ambil 1 magang relevan (6 bulan),12.9,19.1
+STU00064,2,2. Tambah 1 proyek dengan link publik,9.6,15.8
+STU00064,3,3. Kuasai Network Security,2.7,8.9
+STU00065,1,1. Tambah 1 proyek dengan link publik,25.8,52.8
+STU00065,2,2. Ambil 1 magang relevan (6 bulan),12.3,39.3
+STU00065,3,3. Kuasai Agile/Scrum,8.6,35.6
+STU00066,1,1. Tambah 1 proyek dengan link publik,0.3,99.2
+STU00066,2,2. Ambil 1 magang relevan (6 bulan),0.3,99.2
+STU00066,3,3. Kuasai Golang,0.2,99.1
+STU00067,1,1. Ambil 1 magang relevan (6 bulan),23.9,86.3
+STU00067,2,2. Tambah 1 proyek dengan link publik,19.3,81.7
+STU00067,3,3. Kuasai Machine Learning,9.0,71.4
+STU00068,1,1. Tambah 1 proyek dengan link publik,21.2,85.1
+STU00068,2,2. Kuasai SQL,9.8,73.7
+STU00068,3,3. Kuasai Excel,7.8,71.7
+STU00069,1,1. Tambah 1 proyek dengan link publik,25.8,72.5
+STU00069,2,2. Kuasai Machine Learning,10.2,56.9
+STU00069,3,3. Kuasai Deep Learning,7.2,53.9
+STU00070,1,1. Tambah 1 proyek dengan link publik,23.0,43.5
+STU00070,2,2. Tambah 40 jam kursus relevan,7.4,27.9
+STU00070,3,3. Kuasai Risk Management,6.6,27.1
+STU00071,1,1. Ambil 1 magang relevan (6 bulan),19.0,28.9
+STU00071,2,2. Tambah 1 proyek dengan link publik,14.4,24.3
+STU00071,3,3. Kuasai SQL,4.5,14.4
+STU00072,1,1. Tambah 1 proyek dengan link publik,20.0,85.6
+STU00072,2,2. Kuasai JavaScript,9.7,75.3
+STU00072,3,3. Kuasai HTML/CSS,8.1,73.7
+STU00073,1,1. Tambah 1 proyek dengan link publik,11.2,93.6
+STU00073,2,2. Ambil 1 magang relevan (6 bulan),6.8,89.2
+STU00073,3,3. Kuasai Git,3.8,86.2
+STU00074,1,1. Tambah 1 proyek dengan link publik,26.8,65.6
+STU00074,2,2. Kuasai Unity,12.6,51.4
+STU00074,3,3. Kuasai Game Design,6.8,45.6
+STU00075,1,1. Ambil 1 magang relevan (6 bulan),24.6,37.8
+STU00075,2,2. Tambah 1 proyek dengan link publik,19.1,32.3
+STU00075,3,3. Tambah 40 jam kursus relevan,5.8,19.0
+STU00076,1,1. Ambil 1 magang relevan (6 bulan),13.6,20.0
+STU00076,2,2. Tambah 1 proyek dengan link publik,10.1,16.5
+STU00076,3,3. Kuasai Network Security,2.9,9.3
+STU00077,1,1. Tambah 1 proyek dengan link publik,25.2,72.6
+STU00077,2,2. Kuasai Unity,12.6,60.0
+STU00077,3,3. Ambil 1 magang relevan (6 bulan),5.0,52.4
+STU00078,1,1. Tambah 1 proyek dengan link publik,26.7,65.6
+STU00078,2,2. Kuasai Figma,13.6,52.5
+STU00078,3,3. Tambah 40 jam kursus relevan,10.0,48.9
+STU00079,1,1. Ambil 1 magang relevan (6 bulan),20.4,32.1
+STU00079,2,2. Tambah 1 proyek dengan link publik,15.6,27.3
+STU00079,3,3. Tambah 40 jam kursus relevan,4.5,16.2
+STU00080,1,1. Kuasai Machine Learning,0.7,98.9
+STU00080,2,2. Tambah 40 jam kursus relevan,0.5,98.7
+STU00080,3,3. Verifikasi Python,0.4,98.6
+STU00081,1,1. Tambah 1 proyek dengan link publik,26.8,62.5
+STU00081,2,2. Kuasai User Research,8.6,44.3
+STU00081,3,3. Tambah 40 jam kursus relevan,8.4,44.1
+STU00082,1,1. Tambah 1 proyek dengan link publik,25.2,76.1
+STU00082,2,2. Kuasai SQL,10.9,61.8
+STU00082,3,3. Tambah 40 jam kursus relevan,10.1,61.0
+STU00083,1,1. Tambah 1 proyek dengan link publik,26.0,51.9
+STU00083,2,2. Ambil 1 magang relevan (6 bulan),15.1,41.0
+STU00083,3,3. Tambah 40 jam kursus relevan,9.0,34.9
+STU00084,1,1. Ambil 1 magang relevan (6 bulan),32.2,70.1
+STU00084,2,2. Tambah 1 proyek dengan link publik,26.7,64.6
+STU00084,3,3. Kuasai SQL,7.5,45.4
+STU00085,1,1. Ambil 1 magang relevan (6 bulan),21.4,33.4
+STU00085,2,2. Tambah 1 proyek dengan link publik,16.4,28.4
+STU00085,3,3. Tambah 40 jam kursus relevan,4.8,16.8
+STU00086,1,1. Tambah 1 proyek dengan link publik,26.8,65.6
+STU00086,2,2. Kuasai Figma,13.6,52.4
+STU00086,3,3. Kuasai User Research,8.6,47.4
+STU00087,1,1. Ambil 1 magang relevan (6 bulan),10.9,16.0
+STU00087,2,2. Tambah 1 proyek dengan link publik,8.1,13.2
+STU00087,3,3. Kuasai Flutter,2.2,7.3
+STU00088,1,1. Tambah 1 proyek dengan link publik,10.7,93.5
+STU00088,2,2. Verifikasi Cisco/CCNA,3.3,86.1
+STU00088,3,3. Tambah 40 jam kursus relevan,2.9,85.7
+STU00089,1,1. Ambil 1 magang relevan (6 bulan),18.4,27.6
+STU00089,2,2. Tambah 1 proyek dengan link publik,13.9,23.1
+STU00089,3,3. Kuasai System Design,3.8,13.0
+STU00090,1,1. Tambah 1 proyek dengan link publik,0.6,99.6
+STU00090,2,2. Verifikasi JavaScript,0.2,99.2
+STU00090,3,3. Kuasai REST API Design,0.1,99.1
+STU00091,1,1. Tambah 1 proyek dengan link publik,5.8,97.0
+STU00091,2,2. Ambil 1 magang relevan (6 bulan),4.0,95.2
+STU00091,3,3. Tambah 40 jam kursus relevan,2.0,93.2
+STU00092,1,1. Tambah 1 proyek dengan link publik,7.5,94.3
+STU00092,2,2. Ambil 1 magang relevan (6 bulan),2.9,89.7
+STU00092,3,3. Kuasai Data Visualization,2.5,89.3
+STU00093,1,1. Tambah 1 proyek dengan link publik,17.5,87.5
+STU00093,2,2. Kuasai Python,5.6,75.6
+STU00093,3,3. Kuasai Data Visualization,5.4,75.4
+STU00094,1,1. Ambil 1 magang relevan (6 bulan),18.7,28.6
+STU00094,2,2. Tambah 1 proyek dengan link publik,14.2,24.1
+STU00094,3,3. Kuasai JavaScript,4.7,14.6
+STU00095,1,1. Tambah 1 proyek dengan link publik,13.7,91.6
+STU00095,2,2. Kuasai Wireframing,4.5,82.4
+STU00095,3,3. Verifikasi Figma,4.5,82.4
+STU00096,1,1. Tambah 1 proyek dengan link publik,19.7,36.0
+STU00096,2,2. Ambil 1 magang relevan (6 bulan),6.9,23.2
+STU00096,3,3. Tambah 40 jam kursus relevan,6.0,22.3
+STU00097,1,1. Tambah 1 proyek dengan link publik,24.5,47.2
+STU00097,2,2. Ambil 1 magang relevan (6 bulan),15.2,37.9
+STU00097,3,3. Tambah 40 jam kursus relevan,8.1,30.8
+STU00098,1,1. Tambah 1 proyek dengan link publik,3.2,98.0
+STU00098,2,2. Tambah 40 jam kursus relevan,1.7,96.5
+STU00098,3,3. Ambil 1 magang relevan (6 bulan),1.2,96.0
+STU00099,1,1. Ambil 1 magang relevan (6 bulan),32.2,65.9
+STU00099,2,2. Tambah 1 proyek dengan link publik,26.7,60.4
+STU00099,3,3. Kuasai SQL,7.5,41.2
+STU00100,1,1. Tambah 1 proyek dengan link publik,22.9,78.0
+STU00100,2,2. Kuasai User Research,8.4,63.5
+STU00100,3,3. Ambil 1 magang relevan (6 bulan),8.2,63.3
+STU00101,1,1. Tambah 1 proyek dengan link publik,3.7,97.4
+STU00101,2,2. Kuasai Prototyping,1.6,95.3
+STU00101,3,3. Kuasai Design System,0.9,94.6
+STU00102,1,1. Tambah 1 proyek dengan link publik,21.6,83.6
+STU00102,2,2. Kuasai Figma,12.2,74.2
+STU00102,3,3. Ambil 1 magang relevan (6 bulan),12.2,74.2
+STU00103,1,1. Tambah 1 proyek dengan link publik,13.5,92.6
+STU00103,2,2. Kuasai Machine Learning,6.1,85.2
+STU00103,3,3. Tambah 40 jam kursus relevan,6.1,85.2
+STU00104,1,1. Tambah 1 proyek dengan link publik,11.9,92.2
+STU00104,2,2. Verifikasi SQL,2.7,83.0
+STU00104,3,3. Kuasai Golang,2.6,82.9
+STU00105,1,1. Tambah 1 proyek dengan link publik,21.5,40.1
+STU00105,2,2. Ambil 1 magang relevan (6 bulan),11.1,29.7
+STU00105,3,3. Tambah 40 jam kursus relevan,6.7,25.3
+STU00106,1,1. Tambah 1 proyek dengan link publik,26.7,63.6
+STU00106,2,2. Kuasai JavaScript,10.9,47.8
+STU00106,3,3. Ambil 1 magang relevan (6 bulan),9.0,45.9
+STU00107,1,1. Ambil 1 magang relevan (6 bulan),11.4,16.7
+STU00107,2,2. Tambah 1 proyek dengan link publik,8.5,13.8
+STU00107,3,3. Kuasai Python,2.5,7.8
+STU00108,1,1. Ambil 1 magang relevan (6 bulan),20.2,31.4
+STU00108,2,2. Tambah 1 proyek dengan link publik,15.4,26.6
+STU00108,3,3. Kuasai Requirement Analysis,4.9,16.1
+STU00109,1,1. Tambah 1 proyek dengan link publik,9.6,92.6
+STU00109,2,2. Ambil 1 magang relevan (6 bulan),7.7,90.7
+STU00109,3,3. Verifikasi Prototyping,2.1,85.1
+STU00110,1,1. Tambah 1 proyek dengan link publik,0.5,98.8
+STU00110,2,2. Verifikasi Flutter,0.3,98.6
+STU00110,3,3. Verifikasi Kotlin,0.2,98.5
+STU00111,1,1. Ambil 1 magang relevan (6 bulan),13.4,19.6
+STU00111,2,2. Tambah 1 proyek dengan link publik,10.0,16.2
+STU00111,3,3. Kuasai SAP,3.0,9.2
+STU00112,1,1. Tambah 1 proyek dengan link publik,23.9,47.6
+STU00112,2,2. Ambil 1 magang relevan (6 bulan),12.3,36.0
+STU00112,3,3. Kuasai Product Strategy,5.9,29.6
+STU00113,1,1. Ambil 1 magang relevan (6 bulan),31.6,61.2
+STU00113,2,2. Tambah 1 proyek dengan link publik,25.8,55.4
+STU00113,3,3. Kuasai SQL,9.6,39.2
+STU00114,1,1. Verifikasi Figma,0.4,98.9
+STU00114,2,2. Tambah 40 jam kursus relevan,0.4,98.9
+STU00114,3,3. Ambil 1 magang relevan (6 bulan),0.4,98.9
+STU00115,1,1. Tambah 1 proyek dengan link publik,26.3,68.5
+STU00115,2,2. Ambil 1 magang relevan (6 bulan),10.9,53.1
+STU00115,3,3. Kuasai User Research,8.8,51.0
+STU00116,1,1. Tambah 1 proyek dengan link publik,12.8,92.4
+STU00116,2,2. Kuasai Machine Learning,6.0,85.6
+STU00116,3,3. Ambil 1 magang relevan (6 bulan),3.9,83.5
+STU00117,1,1. Ambil 1 magang relevan (6 bulan),21.8,34.2
+STU00117,2,2. Tambah 1 proyek dengan link publik,16.8,29.2
+STU00117,3,3. Kuasai SQL,5.4,17.8
+STU00118,1,1. Tambah 1 proyek dengan link publik,26.5,64.8
+STU00118,2,2. Ambil 1 magang relevan (6 bulan),15.2,53.5
+STU00118,3,3. Tambah 40 jam kursus relevan,7.7,46.0
+STU00119,1,1. Ambil 1 magang relevan (6 bulan),30.9,74.8
+STU00119,2,2. Tambah 1 proyek dengan link publik,26.2,70.1
+STU00119,3,3. Kuasai SQL,10.9,54.8
+STU00120,1,1. Tambah 1 proyek dengan link publik,26.2,69.9
+STU00120,2,2. Tambah 40 jam kursus relevan,10.2,53.9
+STU00120,3,3. Kuasai Prototyping,8.5,52.2
+STU00121,1,1. Ambil 1 magang relevan (6 bulan),17.5,26.4
+STU00121,2,2. Tambah 1 proyek dengan link publik,13.2,22.1
+STU00121,3,3. Kuasai Flutter,3.8,12.7
+STU00122,1,1. Tambah 1 proyek dengan link publik,26.2,56.1
+STU00122,2,2. Kuasai Agile/Scrum,8.9,38.8
+STU00122,3,3. Tambah 40 jam kursus relevan,8.6,38.5
+STU00123,1,1. Tambah 1 proyek dengan link publik,23.4,45.1
+STU00123,2,2. Ambil 1 magang relevan (6 bulan),9.5,31.2
+STU00123,3,3. Kuasai Linux,5.7,27.4
+STU00124,1,1. Ambil 1 magang relevan (6 bulan),28.3,47.2
+STU00124,2,2. Tambah 1 proyek dengan link publik,22.4,41.3
+STU00124,3,3. Kuasai Flutter,7.3,26.2
+STU00125,1,1. Tambah 1 proyek dengan link publik,8.2,93.8
+STU00125,2,2. Ambil 1 magang relevan (6 bulan),3.6,89.2
+STU00125,3,3. Tambah 40 jam kursus relevan,3.1,88.7
+STU00126,1,1. Ambil 1 magang relevan (6 bulan),20.6,31.1
+STU00126,2,2. Tambah 1 proyek dengan link publik,15.7,26.2
+STU00126,3,3. Kuasai Agile/Scrum,4.4,14.9
+STU00127,1,1. Tambah 1 proyek dengan link publik,0.7,99.5
+STU00127,2,2. Kuasai Data Visualization,0.3,99.1
+STU00127,3,3. Kuasai Power BI,0.2,99.0
+STU00128,1,1. Tambah 1 proyek dengan link publik,10.1,93.7
+STU00128,2,2. Kuasai User Research,4.3,87.9
+STU00128,3,3. Kuasai Wireframing,3.4,87.0
+STU00129,1,1. Ambil 1 magang relevan (6 bulan),27.4,82.4
+STU00129,2,2. Tambah 1 proyek dengan link publik,23.7,78.7
+STU00129,3,3. Verifikasi Unity,6.3,61.3
+STU00130,1,1. Ambil 1 magang relevan (6 bulan),19.8,29.6
+STU00130,2,2. Tambah 1 proyek dengan link publik,15.1,24.9
+STU00130,3,3. Kuasai HTML/CSS,4.0,13.8
+STU00131,1,1. Tambah 1 proyek dengan link publik,26.7,59.9
+STU00131,2,2. Ambil 1 magang relevan (6 bulan),12.8,46.0
+STU00131,3,3. Kuasai Linux,7.7,40.9
+STU00132,1,1. Kuasai Python,0.2,99.4
+STU00132,2,2. Ambil 1 magang relevan (6 bulan),0.2,99.4
+STU00132,3,3. Kuasai Data Visualization,0.2,99.4
+STU00133,1,1. Tambah 1 proyek dengan link publik,21.3,39.7
+STU00133,2,2. Ambil 1 magang relevan (6 bulan),13.6,32.0
+STU00133,3,3. Kuasai Python,6.7,25.1
+STU00134,1,1. Ambil 1 magang relevan (6 bulan),31.5,62.0
+STU00134,2,2. Tambah 1 proyek dengan link publik,25.7,56.2
+STU00134,3,3. Kuasai SQL,9.5,40.0
+STU00135,1,1. Tambah 1 proyek dengan link publik,25.0,75.8
+STU00135,2,2. Verifikasi Unity,6.4,57.2
+STU00135,3,3. Verifikasi C#,6.1,56.9
+STU00136,1,1. Ambil 1 magang relevan (6 bulan),30.7,53.7
+STU00136,2,2. Tambah 1 proyek dengan link publik,24.8,47.8
+STU00136,3,3. Tambah 40 jam kursus relevan,6.1,29.1
+STU00137,1,1. Ambil 1 magang relevan (6 bulan),28.1,48.0
+STU00137,2,2. Tambah 1 proyek dengan link publik,22.2,42.1
+STU00137,3,3. Tambah 40 jam kursus relevan,6.8,26.7
+STU00138,1,1. Tambah 1 proyek dengan link publik,25.6,53.6
+STU00138,2,2. Ambil 1 magang relevan (6 bulan),13.2,41.2
+STU00138,3,3. Tambah 40 jam kursus relevan,8.8,36.8
+STU00139,1,1. Kuasai Data Visualization,0.1,99.7
+STU00139,2,2. Kuasai Power BI,0.1,99.7
+STU00139,3,3. Ambil 1 magang relevan (6 bulan),0.0,99.6
+STU00140,1,1. Tambah 1 proyek dengan link publik,26.6,68.8
+STU00140,2,2. Kuasai Figma,13.7,55.9
+STU00140,3,3. Kuasai User Research,8.7,50.9
+STU00141,1,1. Tambah 1 proyek dengan link publik,12.2,90.4
+STU00141,2,2. Ambil 1 magang relevan (6 bulan),6.6,84.8
+STU00141,3,3. Verifikasi Python,3.1,81.3
+STU00142,1,1. Ambil 1 magang relevan (6 bulan),22.0,34.9
+STU00142,2,2. Tambah 1 proyek dengan link publik,16.9,29.8
+STU00142,3,3. Tambah 40 jam kursus relevan,4.4,17.3
+STU00143,1,1. Tambah 1 proyek dengan link publik,23.7,45.7
+STU00143,2,2. Tambah 40 jam kursus relevan,7.7,29.7
+STU00143,3,3. Kuasai Machine Learning,7.6,29.6
+STU00144,1,1. Tambah 1 proyek dengan link publik,6.0,97.8
+STU00144,2,2. Kuasai SQL,3.1,94.9
+STU00144,3,3. Ambil 1 magang relevan (6 bulan),1.4,93.2
+STU00145,1,1. Tambah 1 proyek dengan link publik,26.7,62.1
+STU00145,2,2. Ambil 1 magang relevan (6 bulan),15.4,50.8
+STU00145,3,3. Kuasai Requirement Analysis,10.6,46.0
+STU00146,1,1. Tambah 1 proyek dengan link publik,14.8,88.5
+STU00146,2,2. Tambah 40 jam kursus relevan,6.8,80.5
+STU00146,3,3. Kuasai REST API Design,5.7,79.4
+STU00147,1,1. Tambah 1 proyek dengan link publik,26.2,56.8
+STU00147,2,2. Ambil 1 magang relevan (6 bulan),10.9,41.5
+STU00147,3,3. Tambah 40 jam kursus relevan,9.2,39.8
+STU00148,1,1. Ambil 1 magang relevan (6 bulan),12.9,94.9
+STU00148,2,2. Tambah 1 proyek dengan link publik,10.7,92.7
+STU00148,3,3. Kuasai REST API Design,4.5,86.5
+STU00149,1,1. Tambah 1 proyek dengan link publik,14.3,24.2
+STU00149,2,2. Ambil 1 magang relevan (6 bulan),7.6,17.5
+STU00149,3,3. Kuasai Unity,5.4,15.3
+STU00150,1,1. Tambah 1 proyek dengan link publik,20.7,37.9
+STU00150,2,2. Ambil 1 magang relevan (6 bulan),8.3,25.5
+STU00150,3,3. Kuasai Python,6.5,23.7
+STU00151,1,1. Tambah 1 proyek dengan link publik,20.0,84.2
+STU00151,2,2. Kuasai AWS,6.8,71.0
+STU00151,3,3. Kuasai CI/CD,6.5,70.7
+STU00152,1,1. Tambah 1 proyek dengan link publik,26.7,66.5
+STU00152,2,2. Ambil 1 magang relevan (6 bulan),11.6,51.4
+STU00152,3,3. Kuasai Machine Learning,10.0,49.8
+STU00153,1,1. Tambah 1 proyek dengan link publik,24.1,77.5
+STU00153,2,2. Ambil 1 magang relevan (6 bulan),13.6,67.0
+STU00153,3,3. Kuasai Excel,8.4,61.8
+STU00154,1,1. Tambah 1 proyek dengan link publik,24.3,79.3
+STU00154,2,2. Kuasai Figma,13.3,68.3
+STU00154,3,3. Ambil 1 magang relevan (6 bulan),11.4,66.4
+STU00155,1,1. Tambah 1 proyek dengan link publik,26.0,53.6
+STU00155,2,2. Ambil 1 magang relevan (6 bulan),18.2,45.8
+STU00155,3,3. Kuasai Kotlin,7.4,35.0
+STU00156,1,1. Tambah 1 proyek dengan link publik,12.6,90.5
+STU00156,2,2. Kuasai Flutter,5.9,83.8
+STU00156,3,3. Tambah 40 jam kursus relevan,5.4,83.3
+STU00157,1,1. Tambah 1 proyek dengan link publik,7.0,94.8
+STU00157,2,2. Ambil 1 magang relevan (6 bulan),6.1,93.9
+STU00157,3,3. Tambah 40 jam kursus relevan,3.6,91.4
+STU00158,1,1. Tambah 1 proyek dengan link publik,26.2,71.0
+STU00158,2,2. Ambil 1 magang relevan (6 bulan),11.5,56.3
+STU00158,3,3. Kuasai SQL,9.0,53.8
+STU00159,1,1. Tambah 1 proyek dengan link publik,7.5,95.1
+STU00159,2,2. Kuasai Linux,3.0,90.6
+STU00159,3,3. Kuasai Penetration Testing,2.2,89.8
+STU00160,1,1. Ambil 1 magang relevan (6 bulan),25.1,40.3
+STU00160,2,2. Tambah 1 proyek dengan link publik,19.5,34.7
+STU00160,3,3. Tambah 40 jam kursus relevan,6.0,21.2
+STU00161,1,1. Tambah 1 proyek dengan link publik,26.4,67.2
+STU00161,2,2. Tambah 40 jam kursus relevan,8.1,48.9
+STU00161,3,3. Kuasai Data Analytics,6.0,46.8
+STU00162,1,1. Verifikasi Pandas,0.1,99.4
+STU00162,2,2. Verifikasi Data Visualization,0.0,99.3
+STU00162,3,3. Ambil 1 magang relevan (6 bulan),0.0,99.3
+STU00163,1,1. Ambil 1 magang relevan (6 bulan),19.5,30.1
+STU00163,2,2. Tambah 1 proyek dengan link publik,14.9,25.5
+STU00163,3,3. Tambah 40 jam kursus relevan,4.3,14.9
+STU00164,1,1. Ambil 1 magang relevan (6 bulan),18.8,28.1
+STU00164,2,2. Tambah 1 proyek dengan link publik,14.3,23.6
+STU00164,3,3. Tambah 40 jam kursus relevan,4.1,13.4
+STU00165,1,1. Tambah 1 proyek dengan link publik,13.3,92.1
+STU00165,2,2. Kuasai Excel,5.6,84.4
+STU00165,3,3. Tambah 40 jam kursus relevan,4.5,83.3
+STU00166,1,1. Ambil 1 magang relevan (6 bulan),17.0,26.1
+STU00166,2,2. Tambah 1 proyek dengan link publik,12.8,21.9
+STU00166,3,3. Kuasai SQL,3.9,13.0
+STU00167,1,1. Tambah 1 proyek dengan link publik,15.6,88.0
+STU00167,2,2. Ambil 1 magang relevan (6 bulan),11.8,84.2
+STU00167,3,3. Tambah 40 jam kursus relevan,5.2,77.6
+STU00168,1,1. Tambah 1 proyek dengan link publik,23.8,78.9
+STU00168,2,2. Kuasai JavaScript,11.0,66.1
+STU00168,3,3. Kuasai HTML/CSS,9.2,64.3
+STU00169,1,1. Ambil 1 magang relevan (6 bulan),25.1,84.5
+STU00169,2,2. Tambah 1 proyek dengan link publik,21.8,81.2
+STU00169,3,3. Kuasai Product Strategy,7.3,66.7
+STU00170,1,1. Tambah 1 proyek dengan link publik,8.4,94.1
+STU00170,2,2. Kuasai Flutter,4.1,89.8
+STU00170,3,3. Kuasai Kotlin,3.4,89.1
+STU00171,1,1. Tambah 1 proyek dengan link publik,22.1,42.0
+STU00171,2,2. Kuasai Unity,9.1,29.0
+STU00171,3,3. Kuasai C#,8.6,28.5
+STU00172,1,1. Tambah 1 proyek dengan link publik,14.2,88.1
+STU00172,2,2. Kuasai Flutter,6.6,80.5
+STU00172,3,3. Tambah 40 jam kursus relevan,6.4,80.3
+STU00173,1,1. Ambil 1 magang relevan (6 bulan),22.6,36.1
+STU00173,2,2. Tambah 1 proyek dengan link publik,17.4,30.9
+STU00173,3,3. Kuasai Network Security,5.4,18.9
+STU00174,1,1. Tambah 1 proyek dengan link publik,23.1,78.9
+STU00174,2,2. Ambil 1 magang relevan (6 bulan),18.0,73.8
+STU00174,3,3. Tambah 40 jam kursus relevan,8.7,64.5
+STU00175,1,1. Tambah 1 proyek dengan link publik,4.0,97.2
+STU00175,2,2. Ambil 1 magang relevan (6 bulan),1.7,94.9
+STU00175,3,3. Kuasai Node.js,1.0,94.2
+STU00176,1,1. Ambil 1 magang relevan (6 bulan),18.2,27.0
+STU00176,2,2. Tambah 1 proyek dengan link publik,13.7,22.5
+STU00176,3,3. Tambah 40 jam kursus relevan,3.9,12.7
+STU00177,1,1. Ambil 1 magang relevan (6 bulan),15.0,95.0
+STU00177,2,2. Tambah 1 proyek dengan link publik,5.6,85.6
+STU00177,3,3. Kuasai Product Strategy,4.9,84.9
+STU00178,1,1. Ambil 1 magang relevan (6 bulan),18.3,27.8
+STU00178,2,2. Tambah 1 proyek dengan link publik,13.8,23.3
+STU00178,3,3. Kuasai Python,4.3,13.8
+STU00179,1,1. Ambil 1 magang relevan (6 bulan),28.4,49.5
+STU00179,2,2. Tambah 1 proyek dengan link publik,22.6,43.7
+STU00179,3,3. Kuasai Requirement Analysis,7.9,29.0
+STU00180,1,1. Tambah 1 proyek dengan link publik,15.1,89.7
+STU00180,2,2. Kuasai Agile/Scrum,6.7,81.3
+STU00180,3,3. Kuasai Product Strategy,5.5,80.1
+STU00181,1,1. Tambah 1 proyek dengan link publik,10.7,92.7
+STU00181,2,2. Kuasai Machine Learning,5.1,87.1
+STU00181,3,3. Tambah 40 jam kursus relevan,4.4,86.4
+STU00182,1,1. Ambil 1 magang relevan (6 bulan),30.7,57.9
+STU00182,2,2. Tambah 1 proyek dengan link publik,24.8,52.0
+STU00182,3,3. Kuasai Python,9.0,36.2
+STU00183,1,1. Tambah 1 proyek dengan link publik,25.9,74.2
+STU00183,2,2. Ambil 1 magang relevan (6 bulan),15.1,63.4
+STU00183,3,3. Kuasai SQL,10.9,59.2
+STU00184,1,1. Ambil 1 magang relevan (6 bulan),29.8,52.0
+STU00184,2,2. Tambah 1 proyek dengan link publik,23.9,46.1
+STU00184,3,3. Kuasai HTML/CSS,7.2,29.4
+STU00185,1,1. Tambah 1 proyek dengan link publik,26.4,58.8
+STU00185,2,2. Ambil 1 magang relevan (6 bulan),10.9,43.3
+STU00185,3,3. Kuasai JavaScript,10.6,43.0
+STU00186,1,1. Tambah 1 proyek dengan link publik,2.7,99.1
+STU00186,2,2. Kuasai SQL,1.4,97.8
+STU00186,3,3. Kuasai Statistika,0.8,97.2
+STU00187,1,1. Tambah 1 proyek dengan link publik,26.8,64.6
+STU00187,2,2. Kuasai JavaScript,11.1,48.9
+STU00187,3,3. Tambah 40 jam kursus relevan,9.8,47.6
+STU00188,1,1. Tambah 1 proyek dengan link publik,24.9,78.1
+STU00188,2,2. Ambil 1 magang relevan (6 bulan),17.2,70.4
+STU00188,3,3. Kuasai SQL,10.8,64.0
+STU00189,1,1. Ambil 1 magang relevan (6 bulan),0.7,98.6
+STU00189,2,2. Kuasai Product Strategy,0.5,98.4
+STU00189,3,3. Kuasai A/B Testing,0.4,98.3
+STU00190,1,1. Tambah 1 proyek dengan link publik,18.9,85.5
+STU00190,2,2. Kuasai Git,7.5,74.1
+STU00190,3,3. Kuasai REST API Design,7.0,73.6
+STU00191,1,1. Tambah 1 proyek dengan link publik,7.4,96.3
+STU00191,2,2. Kuasai Flutter,3.6,92.5
+STU00191,3,3. Tambah 40 jam kursus relevan,2.9,91.8
+STU00192,1,1. Ambil 1 magang relevan (6 bulan),22.4,35.4
+STU00192,2,2. Tambah 1 proyek dengan link publik,17.3,30.3
+STU00192,3,3. Tambah 40 jam kursus relevan,3.9,16.9
+STU00193,1,1. Ambil 1 magang relevan (6 bulan),8.8,12.5
+STU00193,2,2. Tambah 1 proyek dengan link publik,6.5,10.2
+STU00193,3,3. Kuasai Unity,2.3,6.0
+STU00194,1,1. Ambil 1 magang relevan (6 bulan),12.9,19.0
+STU00194,2,2. Tambah 1 proyek dengan link publik,9.6,15.7
+STU00194,3,3. Kuasai Figma,3.8,9.9
+STU00195,1,1. Tambah 1 proyek dengan link publik,18.0,86.5
+STU00195,2,2. Tambah 40 jam kursus relevan,7.7,76.2
+STU00195,3,3. Kuasai SQL,7.1,75.6
+STU00196,1,1. Tambah 1 proyek dengan link publik,9.6,93.4
+STU00196,2,2. Tambah 40 jam kursus relevan,3.0,86.8
+STU00196,3,3. Kuasai Firebase,2.6,86.4
+STU00197,1,1. Tambah 1 proyek dengan link publik,1.0,98.6
+STU00197,2,2. Ambil 1 magang relevan (6 bulan),0.9,98.5
+STU00197,3,3. Kuasai REST API Design,0.7,98.3
+STU00198,1,1. Tambah 1 proyek dengan link publik,19.0,33.9
+STU00198,2,2. Ambil 1 magang relevan (6 bulan),12.4,27.3
+STU00198,3,3. Kuasai Figma,8.2,23.1
+STU00199,1,1. Tambah 1 proyek dengan link publik,26.8,65.0
+STU00199,2,2. Kuasai Figma,13.5,51.7
+STU00199,3,3. Ambil 1 magang relevan (6 bulan),13.5,51.7
+STU00200,1,1. Tambah 1 proyek dengan link publik,26.6,57.3
+STU00200,2,2. Ambil 1 magang relevan (6 bulan),13.4,44.1
+STU00200,3,3. Kuasai Excel,8.5,39.2
+STU00201,1,1. Tambah 1 proyek dengan link publik,1.0,99.4
+STU00201,2,2. Kuasai Kubernetes,0.4,98.8
+STU00201,3,3. Verifikasi Docker,0.3,98.7
+STU00202,1,1. Ambil 1 magang relevan (6 bulan),32.2,65.0
+STU00202,2,2. Tambah 1 proyek dengan link publik,26.6,59.4
+STU00202,3,3. Kuasai Odoo,4.7,37.5
+STU00203,1,1. Ambil 1 magang relevan (6 bulan),27.0,46.8
+STU00203,2,2. Tambah 1 proyek dengan link publik,21.2,41.0
+STU00203,3,3. Kuasai SQL,7.2,27.0
+STU00204,1,1. Tambah 1 proyek dengan link publik,16.2,28.1
+STU00204,2,2. Ambil 1 magang relevan (6 bulan),10.2,22.1
+STU00204,3,3. Kuasai Unity,6.2,18.1
+STU00205,1,1. Ambil 1 magang relevan (6 bulan),15.9,23.8
+STU00205,2,2. Tambah 1 proyek dengan link publik,11.9,19.8
+STU00205,3,3. Kuasai JavaScript,3.8,11.7
+STU00206,1,1. Ambil 1 magang relevan (6 bulan),16.6,90.7
+STU00206,2,2. Tambah 1 proyek dengan link publik,14.7,88.8
+STU00206,3,3. Tambah 40 jam kursus relevan,6.7,80.8
+STU00207,1,1. Ambil 1 magang relevan (6 bulan),31.5,59.5
+STU00207,2,2. Tambah 1 proyek dengan link publik,25.6,53.6
+STU00207,3,3. Kuasai SQL,7.7,35.7
+STU00208,1,1. Tambah 1 proyek dengan link publik,13.4,93.3
+STU00208,2,2. Kuasai SQL,5.5,85.4
+STU00208,3,3. Tambah 40 jam kursus relevan,5.5,85.4
+STU00209,1,1. Tambah 1 proyek dengan link publik,19.0,85.3
+STU00209,2,2. Ambil 1 magang relevan (6 bulan),13.4,79.7
+STU00209,3,3. Tambah 40 jam kursus relevan,8.4,74.7
+STU00210,1,1. Ambil 1 magang relevan (6 bulan),22.5,87.9
+STU00210,2,2. Tambah 1 proyek dengan link publik,19.7,85.1
+STU00210,3,3. Kuasai Docker,5.0,70.4
+STU00211,1,1. Ambil 1 magang relevan (6 bulan),32.2,69.9
+STU00211,2,2. Tambah 1 proyek dengan link publik,26.7,64.4
+STU00211,3,3. Kuasai Excel,8.7,46.4
+STU00212,1,1. Tambah 1 proyek dengan link publik,25.5,74.2
+STU00212,2,2. Ambil 1 magang relevan (6 bulan),15.1,63.8
+STU00212,3,3. Kuasai Network Security,10.5,59.2
+STU00213,1,1. Tambah 1 proyek dengan link publik,4.1,97.0
+STU00213,2,2. Kuasai Data Visualization,1.4,94.3
+STU00213,3,3. Tambah 40 jam kursus relevan,0.7,93.6
+STU00214,1,1. Tambah 1 proyek dengan link publik,8.0,95.3
+STU00214,2,2. Kuasai Excel,3.4,90.7
+STU00214,3,3. Ambil 1 magang relevan (6 bulan),3.1,90.4
+STU00215,1,1. Tambah 1 proyek dengan link publik,6.2,96.1
+STU00215,2,2. Ambil 1 magang relevan (6 bulan),2.9,92.8
+STU00215,3,3. Kuasai Docker,1.8,91.7
+STU00216,1,1. Tambah 1 proyek dengan link publik,26.5,70.0
+STU00216,2,2. Kuasai Product Strategy,7.8,51.3
+STU00216,3,3. Kuasai Roadmapping,6.8,50.3
+STU00217,1,1. Tambah 1 proyek dengan link publik,18.7,32.5
+STU00217,2,2. Ambil 1 magang relevan (6 bulan),9.7,23.5
+STU00217,3,3. Kuasai Network Security,5.9,19.7
+STU00218,1,1. Ambil 1 magang relevan (6 bulan),30.4,54.6
+STU00218,2,2. Tambah 1 proyek dengan link publik,24.5,48.7
+STU00218,3,3. Kuasai SQL,7.1,31.3
+STU00219,1,1. Tambah 1 proyek dengan link publik,24.7,74.2
+STU00219,2,2. Tambah 40 jam kursus relevan,10.0,59.5
+STU00219,3,3. Kuasai Git,7.0,56.5
+STU00220,1,1. Ambil 1 magang relevan (6 bulan),20.5,31.9
+STU00220,2,2. Tambah 1 proyek dengan link publik,15.7,27.1
+STU00220,3,3. Kuasai SQL,5.0,16.4
+STU00221,1,1. Ambil 1 magang relevan (6 bulan),14.4,95.1
+STU00221,2,2. Tambah 1 proyek dengan link publik,12.8,93.5
+STU00221,3,3. Kuasai REST API Design,5.1,85.8
+STU00222,1,1. Ambil 1 magang relevan (6 bulan),21.3,33.0
+STU00222,2,2. Tambah 1 proyek dengan link publik,16.3,28.0
+STU00222,3,3. Kuasai Prototyping,3.9,15.6
+STU00223,1,1. Ambil 1 magang relevan (6 bulan),15.8,92.9
+STU00223,2,2. Tambah 1 proyek dengan link publik,14.0,91.1
+STU00223,3,3. Kuasai REST API Design,5.4,82.5
+STU00224,1,1. Tambah 1 proyek dengan link publik,22.3,42.7
+STU00224,2,2. Ambil 1 magang relevan (6 bulan),15.0,35.4
+STU00224,3,3. Kuasai Agile/Scrum,6.9,27.3
+STU00225,1,1. Ambil 1 magang relevan (6 bulan),27.9,47.9
+STU00225,2,2. Tambah 1 proyek dengan link publik,22.1,42.1
+STU00225,3,3. Kuasai JavaScript,8.0,28.0
+STU00226,1,1. Ambil 1 magang relevan (6 bulan),28.6,48.9
+STU00226,2,2. Tambah 1 proyek dengan link publik,22.7,43.0
+STU00226,3,3. Tambah 40 jam kursus relevan,7.0,27.3
+STU00227,1,1. Ambil 1 magang relevan (6 bulan),14.5,21.3
+STU00227,2,2. Tambah 1 proyek dengan link publik,10.9,17.7
+STU00227,3,3. Kuasai Requirement Analysis,3.3,10.1
+STU00228,1,1. Tambah 1 proyek dengan link publik,17.6,88.7
+STU00228,2,2. Kuasai JavaScript,8.7,79.8
+STU00228,3,3. Kuasai Git,5.3,76.4
+STU00229,1,1. Ambil 1 magang relevan (6 bulan),31.7,69.0
+STU00229,2,2. Tambah 1 proyek dengan link publik,26.7,64.0
+STU00229,3,3. Tambah 40 jam kursus relevan,9.8,47.1
+STU00230,1,1. Tambah 1 proyek dengan link publik,22.0,40.1
+STU00230,2,2. Ambil 1 magang relevan (6 bulan),9.8,27.9
+STU00230,3,3. Kuasai Network Security,7.3,25.4
+STU00231,1,1. Tambah 1 proyek dengan link publik,24.9,49.3
+STU00231,2,2. Ambil 1 magang relevan (6 bulan),15.5,39.9
+STU00231,3,3. Kuasai Roadmapping,5.5,29.9
+STU00232,1,1. Tambah 1 proyek dengan link publik,26.7,64.5
+STU00232,2,2. Ambil 1 magang relevan (6 bulan),13.4,51.2
+STU00232,3,3. Kuasai JavaScript,11.1,48.9
+STU00233,1,1. Tambah 1 proyek dengan link publik,16.1,87.9
+STU00233,2,2. Ambil 1 magang relevan (6 bulan),12.8,84.6
+STU00233,3,3. Tambah 40 jam kursus relevan,7.3,79.1
+STU00234,1,1. Tambah 1 proyek dengan link publik,26.3,58.5
+STU00234,2,2. Kuasai Unity,11.8,44.0
+STU00234,3,3. Kuasai C#,11.2,43.4
+STU00235,1,1. Tambah 1 proyek dengan link publik,10.3,91.0
+STU00235,2,2. Kuasai Product Strategy,3.9,84.6
+STU00235,3,3. Kuasai User Research,2.9,83.6
+STU00236,1,1. Tambah 1 proyek dengan link publik,19.9,79.5
+STU00236,2,2. Kuasai Game Design,6.1,65.7
+STU00236,3,3. Ambil 1 magang relevan (6 bulan),5.6,65.2
+STU00237,1,1. Ambil 1 magang relevan (6 bulan),19.5,29.7
+STU00237,2,2. Tambah 1 proyek dengan link publik,14.8,25.0
+STU00237,3,3. Kuasai C#,5.3,15.5
+STU00238,1,1. Tambah 1 proyek dengan link publik,25.4,76.0
+STU00238,2,2. Kuasai SQL,8.9,59.5
+STU00238,3,3. Kuasai REST API Design,8.3,58.9
+STU00239,1,1. Kuasai JavaScript,0.9,98.6
+STU00239,2,2. Ambil 1 magang relevan (6 bulan),0.8,98.5
+STU00239,3,3. Tambah 1 proyek dengan link publik,0.7,98.4
+STU00240,1,1. Tambah 1 proyek dengan link publik,24.4,76.1
+STU00240,2,2. Tambah 40 jam kursus relevan,10.0,61.7
+STU00240,3,3. Kuasai Git,6.9,58.6
+STU00241,1,1. Ambil 1 magang relevan (6 bulan),25.0,39.6
+STU00241,2,2. Tambah 1 proyek dengan link publik,19.5,34.1
+STU00241,3,3. Kuasai Machine Learning,6.0,20.6
+STU00242,1,1. Tambah 1 proyek dengan link publik,12.7,87.8
+STU00242,2,2. Ambil 1 magang relevan (6 bulan),9.9,85.0
+STU00242,3,3. Kuasai Data Visualization,4.1,79.2
+STU00243,1,1. Ambil 1 magang relevan (6 bulan),28.3,49.7
+STU00243,2,2. Tambah 1 proyek dengan link publik,22.5,43.9
+STU00243,3,3. Kuasai SQL,7.8,29.2
+STU00244,1,1. Ambil 1 magang relevan (6 bulan),10.1,14.6
+STU00244,2,2. Tambah 1 proyek dengan link publik,7.4,11.9
+STU00244,3,3. Kuasai Figma,2.9,7.4
+STU00245,1,1. Tambah 1 proyek dengan link publik,20.6,82.0
+STU00245,2,2. Ambil 1 magang relevan (6 bulan),10.0,71.4
+STU00245,3,3. Tambah 40 jam kursus relevan,8.9,70.3
+STU00246,1,1. Tambah 1 proyek dengan link publik,7.7,96.6
+STU00246,2,2. Ambil 1 magang relevan (6 bulan),5.8,94.7
+STU00246,3,3. Kuasai Excel,3.4,92.3
+STU00247,1,1. Tambah 1 proyek dengan link publik,26.0,57.0
+STU00247,2,2. Ambil 1 magang relevan (6 bulan),10.0,41.0
+STU00247,3,3. Kuasai SQL,9.8,40.8
+STU00248,1,1. Tambah 1 proyek dengan link publik,26.4,69.3
+STU00248,2,2. Ambil 1 magang relevan (6 bulan),15.6,58.5
+STU00248,3,3. Kuasai Network Security,10.5,53.4
+STU00249,1,1. Tambah 1 proyek dengan link publik,19.2,83.1
+STU00249,2,2. Kuasai C#,9.9,73.8
+STU00249,3,3. Kuasai Game Design,6.0,69.9
+STU00250,1,1. Tambah 1 proyek dengan link publik,26.4,69.8
+STU00250,2,2. Kuasai Unity,12.8,56.2
+STU00250,3,3. Tambah 40 jam kursus relevan,7.8,51.2
+STU00251,1,1. Tambah 1 proyek dengan link publik,5.5,95.9
+STU00251,2,2. Tambah 40 jam kursus relevan,2.8,93.2
+STU00251,3,3. Kuasai Linux,2.2,92.6
+STU00252,1,1. Tambah 1 proyek dengan link publik,24.7,50.9
+STU00252,2,2. Ambil 1 magang relevan (6 bulan),14.8,41.0
+STU00252,3,3. Kuasai SQL,8.9,35.1
+STU00253,1,1. Tambah 1 proyek dengan link publik,21.8,39.4
+STU00253,2,2. Ambil 1 magang relevan (6 bulan),13.1,30.7
+STU00253,3,3. Kuasai User Research,5.9,23.5
+STU00254,1,1. Ambil 1 magang relevan (6 bulan),24.6,40.3
+STU00254,2,2. Tambah 1 proyek dengan link publik,19.1,34.8
+STU00254,3,3. Kuasai SQL,6.3,22.0
+STU00255,1,1. Tambah 1 proyek dengan link publik,8.3,94.6
+STU00255,2,2. Kuasai Product Strategy,3.2,89.5
+STU00255,3,3. Tambah 40 jam kursus relevan,2.9,89.2
+STU00256,1,1. Tambah 1 proyek dengan link publik,0.5,99.0
+STU00256,2,2. Tambah 40 jam kursus relevan,0.4,98.9
+STU00256,3,3. Ambil 1 magang relevan (6 bulan),0.3,98.8
+STU00257,1,1. Ambil 1 magang relevan (6 bulan),0.1,99.6
+STU00257,2,2. Verifikasi Wireframing,0.1,99.6
+STU00257,3,3. Tambah 40 jam kursus relevan,0.0,99.5
+STU00258,1,1. Tambah 1 proyek dengan link publik,22.9,75.2
+STU00258,2,2. Kuasai Requirement Analysis,10.4,62.7
+STU00258,3,3. Tambah 40 jam kursus relevan,9.0,61.3
+STU00259,1,1. Tambah 1 proyek dengan link publik,21.3,82.6
+STU00259,2,2. Ambil 1 magang relevan (6 bulan),8.6,69.9
+STU00259,3,3. Kuasai Deep Learning,6.6,67.9
+STU00260,1,1. Ambil 1 magang relevan (6 bulan),21.5,90.7
+STU00260,2,2. Tambah 1 proyek dengan link publik,18.9,88.1
+STU00260,3,3. Kuasai SQL,8.9,78.1
+STU00261,1,1. Ambil 1 magang relevan (6 bulan),28.3,49.2
+STU00261,2,2. Tambah 1 proyek dengan link publik,22.5,43.4
+STU00261,3,3. Kuasai Unity,9.3,30.2
+STU00262,1,1. Tambah 1 proyek dengan link publik,26.5,68.7
+STU00262,2,2. Kuasai Python,10.2,52.4
+STU00262,3,3. Ambil 1 magang relevan (6 bulan),10.1,52.3
+STU00263,1,1. Ambil 1 magang relevan (6 bulan),29.8,74.9
+STU00263,2,2. Tambah 1 proyek dengan link publik,25.5,70.6
+STU00263,3,3. Tambah 40 jam kursus relevan,9.9,55.0
+STU00264,1,1. Ambil 1 magang relevan (6 bulan),18.6,89.3
+STU00264,2,2. Tambah 1 proyek dengan link publik,15.3,86.0
+STU00264,3,3. Kuasai Business Process,7.1,77.8
+STU00265,1,1. Tambah 1 proyek dengan link publik,26.8,62.1
+STU00265,2,2. Ambil 1 magang relevan (6 bulan),12.0,47.3
+STU00265,3,3. Kuasai Prototyping,8.2,43.5
+STU00266,1,1. Tambah 1 proyek dengan link publik,2.0,98.9
+STU00266,2,2. Ambil 1 magang relevan (6 bulan),0.8,97.7
+STU00266,3,3. Verifikasi SQL,0.5,97.4
+STU00267,1,1. Kuasai Git,0.3,99.2
+STU00267,2,2. Ambil 1 magang relevan (6 bulan),0.3,99.2
+STU00267,3,3. Verifikasi JavaScript,0.2,99.1
+STU00268,1,1. Ambil 1 magang relevan (6 bulan),29.4,52.4
+STU00268,2,2. Tambah 1 proyek dengan link publik,23.5,46.5
+STU00268,3,3. Kuasai SQL,8.3,31.3
+STU00269,1,1. Ambil 1 magang relevan (6 bulan),31.6,59.9
+STU00269,2,2. Tambah 1 proyek dengan link publik,25.8,54.1
+STU00269,3,3. Kuasai REST API Design,7.2,35.5
+STU00270,1,1. Ambil 1 magang relevan (6 bulan),22.3,33.8
+STU00270,2,2. Tambah 1 proyek dengan link publik,17.2,28.7
+STU00270,3,3. Kuasai Flutter,5.2,16.7
+STU00271,1,1. Ambil 1 magang relevan (6 bulan),32.1,64.4
+STU00271,2,2. Tambah 1 proyek dengan link publik,26.5,58.8
+STU00271,3,3. Kuasai REST API Design,7.8,40.1
+STU00272,1,1. Ambil 1 magang relevan (6 bulan),18.1,26.9
+STU00272,2,2. Tambah 1 proyek dengan link publik,13.7,22.5
+STU00272,3,3. Kuasai Product Strategy,2.9,11.7
+STU00273,1,1. Ambil 1 magang relevan (6 bulan),26.7,43.8
+STU00273,2,2. Tambah 1 proyek dengan link publik,21.0,38.1
+STU00273,3,3. Kuasai Flutter,6.7,23.8
+STU00274,1,1. Ambil 1 magang relevan (6 bulan),17.8,27.3
+STU00274,2,2. Tambah 1 proyek dengan link publik,13.4,22.9
+STU00274,3,3. Kuasai Python,4.1,13.6
+STU00275,1,1. Ambil 1 magang relevan (6 bulan),16.3,23.8
+STU00275,2,2. Tambah 1 proyek dengan link publik,12.3,19.8
+STU00275,3,3. Tambah 40 jam kursus relevan,3.2,10.7
+STU00276,1,1. Tambah 1 proyek dengan link publik,24.1,78.9
+STU00276,2,2. Kuasai Git,8.9,63.7
+STU00276,3,3. Kuasai REST API Design,8.3,63.1
+STU00277,1,1. Kuasai Python,0.8,98.5
+STU00277,2,2. Tambah 1 proyek dengan link publik,0.7,98.4
+STU00277,3,3. Ambil 1 magang relevan (6 bulan),0.6,98.3
+STU00278,1,1. Ambil 1 magang relevan (6 bulan),12.2,17.9
+STU00278,2,2. Tambah 1 proyek dengan link publik,9.1,14.8
+STU00278,3,3. Kuasai Cisco/CCNA,3.2,8.9
+STU00279,1,1. Tambah 1 proyek dengan link publik,22.9,79.8
+STU00279,2,2. Kuasai Machine Learning,9.6,66.5
+STU00279,3,3. Tambah 40 jam kursus relevan,9.6,66.5
+STU00280,1,1. Tambah 1 proyek dengan link publik,10.4,93.5
+STU00280,2,2. Kuasai Unity,6.0,89.1
+STU00280,3,3. Kuasai Game Design,3.6,86.7
+STU00281,1,1. Tambah 1 proyek dengan link publik,1.0,98.6
+STU00281,2,2. Kuasai Product Strategy,0.7,98.3
+STU00281,3,3. Kuasai Roadmapping,0.6,98.2
+STU00282,1,1. Tambah 1 proyek dengan link publik,15.9,87.6
+STU00282,2,2. Kuasai Risk Management,6.6,78.3
+STU00282,3,3. Kuasai Audit Sistem Informasi,6.5,78.2
+STU00283,1,1. Ambil 1 magang relevan (6 bulan),30.0,54.6
+STU00283,2,2. Tambah 1 proyek dengan link publik,24.1,48.7
+STU00283,3,3. Kuasai Python,8.6,33.2
+STU00284,1,1. Tambah 1 proyek dengan link publik,25.7,54.5
+STU00284,2,2. Ambil 1 magang relevan (6 bulan),9.8,38.6
+STU00284,3,3. Tambah 40 jam kursus relevan,7.9,36.7
+STU00285,1,1. Ambil 1 magang relevan (6 bulan),28.6,48.4
+STU00285,2,2. Tambah 1 proyek dengan link publik,22.8,42.6
+STU00285,3,3. Kuasai Product Strategy,5.5,25.3
+STU00286,1,1. Ambil 1 magang relevan (6 bulan),21.6,33.2
+STU00286,2,2. Tambah 1 proyek dengan link publik,16.6,28.2
+STU00286,3,3. Tambah 40 jam kursus relevan,4.9,16.5
+STU00287,1,1. Ambil 1 magang relevan (6 bulan),18.6,28.3
+STU00287,2,2. Tambah 1 proyek dengan link publik,14.1,23.8
+STU00287,3,3. Kuasai Figma,5.8,15.5
+STU00288,1,1. Ambil 1 magang relevan (6 bulan),14.1,20.7
+STU00288,2,2. Tambah 1 proyek dengan link publik,10.5,17.1
+STU00288,3,3. Kuasai Figma,4.2,10.8
+STU00289,1,1. Tambah 1 proyek dengan link publik,4.6,97.1
+STU00289,2,2. Kuasai Git,2.1,94.6
+STU00289,3,3. Kuasai Kotlin,1.9,94.4
+STU00290,1,1. Tambah 1 proyek dengan link publik,21.8,40.6
+STU00290,2,2. Ambil 1 magang relevan (6 bulan),13.4,32.2
+STU00290,3,3. Kuasai Flutter,7.0,25.8
+STU00291,1,1. Ambil 1 magang relevan (6 bulan),31.3,56.9
+STU00291,2,2. Tambah 1 proyek dengan link publik,25.4,51.0
+STU00291,3,3. Tambah 40 jam kursus relevan,6.8,32.4
+STU00292,1,1. Tambah 1 proyek dengan link publik,3.5,98.2
+STU00292,2,2. Tambah 40 jam kursus relevan,1.6,96.3
+STU00292,3,3. Verifikasi Figma,1.2,95.9
+STU00293,1,1. Tambah 1 proyek dengan link publik,16.6,90.4
+STU00293,2,2. Kuasai SQL,8.0,81.8
+STU00293,3,3. Ambil 1 magang relevan (6 bulan),5.8,79.6
+STU00294,1,1. Ambil 1 magang relevan (6 bulan),31.8,61.7
+STU00294,2,2. Tambah 1 proyek dengan link publik,26.0,55.9
+STU00294,3,3. Tambah 40 jam kursus relevan,9.0,38.9
+STU00295,1,1. Ambil 1 magang relevan (6 bulan),18.9,90.3
+STU00295,2,2. Tambah 1 proyek dengan link publik,16.7,88.1
+STU00295,3,3. Verifikasi Figma,5.3,76.7
+STU00296,1,1. Ambil 1 magang relevan (6 bulan),19.2,29.2
+STU00296,2,2. Tambah 1 proyek dengan link publik,14.6,24.6
+STU00296,3,3. Tambah 40 jam kursus relevan,4.2,14.2
+STU00297,1,1. Tambah 1 proyek dengan link publik,17.0,88.3
+STU00297,2,2. Kuasai JavaScript,8.5,79.8
+STU00297,3,3. Tambah 40 jam kursus relevan,7.3,78.6
+STU00298,1,1. Tambah 1 proyek dengan link publik,19.5,85.2
+STU00298,2,2. Ambil 1 magang relevan (6 bulan),6.8,72.5
+STU00298,3,3. Verifikasi Agile/Scrum,4.3,70.0
+STU00299,1,1. Tambah 1 proyek dengan link publik,18.2,85.3
+STU00299,2,2. Ambil 1 magang relevan (6 bulan),9.6,76.7
+STU00299,3,3. Kuasai Risk Management,7.4,74.5
+STU00300,1,1. Ambil 1 magang relevan (6 bulan),14.9,22.0
+STU00300,2,2. Tambah 1 proyek dengan link publik,11.1,18.2
+STU00300,3,3. Kuasai Figma,4.5,11.6
+STU00301,1,1. Tambah 1 proyek dengan link publik,14.4,90.7
+STU00301,2,2. Kuasai SQL,5.9,82.2
+STU00301,3,3. Kuasai REST API Design,5.5,81.8
+STU00302,1,1. Tambah 1 proyek dengan link publik,26.5,68.2
+STU00302,2,2. Ambil 1 magang relevan (6 bulan),12.8,54.5
+STU00302,3,3. Kuasai HTML/CSS,9.4,51.1
+STU00303,1,1. Tambah 1 proyek dengan link publik,23.6,80.8
+STU00303,2,2. Ambil 1 magang relevan (6 bulan),12.6,69.8
+STU00303,3,3. Kuasai SQL,8.7,65.9
+STU00304,1,1. Ambil 1 magang relevan (6 bulan),31.0,61.1
+STU00304,2,2. Tambah 1 proyek dengan link publik,25.2,55.3
+STU00304,3,3. Kuasai Requirement Analysis,9.3,39.4
+STU00305,1,1. Kuasai C#,4.5,92.7
+STU00305,2,2. Tambah 40 jam kursus relevan,3.7,91.9
+STU00305,3,3. Ambil 1 magang relevan (6 bulan),3.6,91.8
+STU00306,1,1. Ambil 1 magang relevan (6 bulan),11.5,16.1
+STU00306,2,2. Tambah 1 proyek dengan link publik,8.5,13.1
+STU00306,3,3. Kuasai Unity,3.1,7.7
+STU00307,1,1. Ambil 1 magang relevan (6 bulan),25.1,42.1
+STU00307,2,2. Tambah 1 proyek dengan link publik,19.5,36.5
+STU00307,3,3. Kuasai Python,6.0,23.0
+STU00308,1,1. Tambah 1 proyek dengan link publik,21.8,84.4
+STU00308,2,2. Ambil 1 magang relevan (6 bulan),16.6,79.2
+STU00308,3,3. Kuasai Machine Learning,9.1,71.7
+STU00309,1,1. Ambil 1 magang relevan (6 bulan),32.0,63.7
+STU00309,2,2. Tambah 1 proyek dengan link publik,26.3,58.0
+STU00309,3,3. Kuasai Excel,8.2,39.9
+STU00310,1,1. Tambah 1 proyek dengan link publik,5.0,97.3
+STU00310,2,2. Kuasai Python,1.8,94.1
+STU00310,3,3. Kuasai Data Visualization,1.7,94.0
+STU00311,1,1. Tambah 1 proyek dengan link publik,8.4,95.0
+STU00311,2,2. Kuasai User Research,3.6,90.2
+STU00311,3,3. Kuasai Prototyping,3.4,90.0
+STU00312,1,1. Tambah 1 proyek dengan link publik,25.0,51.4
+STU00312,2,2. Ambil 1 magang relevan (6 bulan),15.4,41.8
+STU00312,3,3. Kuasai Risk Management,7.6,34.0
+STU00313,1,1. Ambil 1 magang relevan (6 bulan),25.0,41.6
+STU00313,2,2. Tambah 1 proyek dengan link publik,19.5,36.1
+STU00313,3,3. Kuasai SQL,6.5,23.1
+STU00314,1,1. Tambah 1 proyek dengan link publik,26.3,69.8
+STU00314,2,2. Ambil 1 magang relevan (6 bulan),15.7,59.2
+STU00314,3,3. Kuasai Flutter,10.3,53.8
+STU00315,1,1. Tambah 1 proyek dengan link publik,0.7,98.8
+STU00315,2,2. Ambil 1 magang relevan (6 bulan),0.7,98.8
+STU00315,3,3. Kuasai SQL,0.6,98.7
+STU00316,1,1. Tambah 1 proyek dengan link publik,25.4,74.8
+STU00316,2,2. Ambil 1 magang relevan (6 bulan),14.1,63.5
+STU00316,3,3. Kuasai SQL,9.0,58.4
+STU00317,1,1. Ambil 1 magang relevan (6 bulan),24.6,39.6
+STU00317,2,2. Tambah 1 proyek dengan link publik,19.1,34.1
+STU00317,3,3. Kuasai Figma,8.2,23.2
+STU00318,1,1. Ambil 1 magang relevan (6 bulan),27.1,43.9
+STU00318,2,2. Tambah 1 proyek dengan link publik,21.4,38.2
+STU00318,3,3. Kuasai Prototyping,5.5,22.3
+STU00319,1,1. Ambil 1 magang relevan (6 bulan),25.4,42.0
+STU00319,2,2. Tambah 1 proyek dengan link publik,19.9,36.5
+STU00319,3,3. Kuasai SQL,6.6,23.2
+STU00320,1,1. Ambil 1 magang relevan (6 bulan),32.1,64.9
+STU00320,2,2. Tambah 1 proyek dengan link publik,26.5,59.3
+STU00320,3,3. Tambah 40 jam kursus relevan,9.0,41.8
+STU00321,1,1. Ambil 1 magang relevan (6 bulan),28.2,49.7
+STU00321,2,2. Tambah 1 proyek dengan link publik,22.4,43.9
+STU00321,3,3. Kuasai SQL,7.7,29.2
+STU00322,1,1. Tambah 1 proyek dengan link publik,25.4,53.2
+STU00322,2,2. Ambil 1 magang relevan (6 bulan),16.0,43.8
+STU00322,3,3. Kuasai Requirement Analysis,9.4,37.2
+STU00323,1,1. Tambah 1 proyek dengan link publik,26.6,68.9
+STU00323,2,2. Kuasai Python,10.9,53.2
+STU00323,3,3. Kuasai Machine Learning,10.1,52.4
+STU00324,1,1. Tambah 1 proyek dengan link publik,16.7,90.0
+STU00324,2,2. Kuasai JavaScript,8.4,81.7
+STU00324,3,3. Kuasai HTML/CSS,7.0,80.3
+STU00325,1,1. Tambah 1 proyek dengan link publik,23.9,47.5
+STU00325,2,2. Ambil 1 magang relevan (6 bulan),16.3,39.9
+STU00325,3,3. Tambah 40 jam kursus relevan,6.2,29.8
+STU00326,1,1. Tambah 1 proyek dengan link publik,26.8,62.1
+STU00326,2,2. Ambil 1 magang relevan (6 bulan),12.5,47.8
+STU00326,3,3. Kuasai Docker,8.6,43.9
+STU00327,1,1. Ambil 1 magang relevan (6 bulan),0.2,99.6
+STU00327,2,2. Kuasai Agile/Scrum,0.1,99.5
+STU00327,3,3. Kuasai Jira,0.1,99.5
+STU00328,1,1. Ambil 1 magang relevan (6 bulan),4.5,95.4
+STU00328,2,2. Tambah 40 jam kursus relevan,2.4,93.3
+STU00328,3,3. Kuasai Unreal Engine,1.4,92.3
+STU00329,1,1. Tambah 1 proyek dengan link publik,26.6,60.0
+STU00329,2,2. Tambah 40 jam kursus relevan,9.6,43.0
+STU00329,3,3. Kuasai REST API Design,7.9,41.3
+STU00330,1,1. Tambah 1 proyek dengan link publik,26.7,65.2
+STU00330,2,2. Ambil 1 magang relevan (6 bulan),10.9,49.4
+STU00330,3,3. Tambah 40 jam kursus relevan,9.3,47.8
+STU00331,1,1. Ambil 1 magang relevan (6 bulan),22.0,90.3
+STU00331,2,2. Tambah 1 proyek dengan link publik,17.8,86.1
+STU00331,3,3. Kuasai Docker,7.5,75.8
+STU00332,1,1. Ambil 1 magang relevan (6 bulan),22.5,36.4
+STU00332,2,2. Tambah 1 proyek dengan link publik,17.3,31.2
+STU00332,3,3. Kuasai SQL,5.6,19.5
+STU00333,1,1. Tambah 1 proyek dengan link publik,25.4,53.9
+STU00333,2,2. Ambil 1 magang relevan (6 bulan),17.3,45.8
+STU00333,3,3. Kuasai SQL,9.4,37.9
+STU00334,1,1. Ambil 1 magang relevan (6 bulan),32.2,66.8
+STU00334,2,2. Tambah 1 proyek dengan link publik,26.7,61.3
+STU00334,3,3. Kuasai REST API Design,8.0,42.6
+STU00335,1,1. Tambah 1 proyek dengan link publik,21.9,80.7
+STU00335,2,2. Kuasai HTML/CSS,8.7,67.5
+STU00335,3,3. Kuasai React,8.1,66.9
+STU00336,1,1. Tambah 1 proyek dengan link publik,8.5,93.6
+STU00336,2,2. Ambil 1 magang relevan (6 bulan),4.9,90.0
+STU00336,3,3. Kuasai Statistika,2.5,87.6
+STU00337,1,1. Tambah 1 proyek dengan link publik,21.2,79.3
+STU00337,2,2. Tambah 40 jam kursus relevan,9.1,67.2
+STU00337,3,3. Kuasai Game Design,6.4,64.5
+STU00338,1,1. Ambil 1 magang relevan (6 bulan),27.2,45.1
+STU00338,2,2. Tambah 1 proyek dengan link publik,21.5,39.4
+STU00338,3,3. Kuasai HTML/CSS,6.2,24.1
+STU00339,1,1. Ambil 1 magang relevan (6 bulan),16.9,24.8
+STU00339,2,2. Tambah 1 proyek dengan link publik,12.7,20.6
+STU00339,3,3. Kuasai Python,3.9,11.8
+STU00340,1,1. Tambah 1 proyek dengan link publik,14.4,88.8
+STU00340,2,2. Ambil 1 magang relevan (6 bulan),11.0,85.4
+STU00340,3,3. Kuasai Excel,5.7,80.1
+STU00341,1,1. Tambah 1 proyek dengan link publik,25.8,53.2
+STU00341,2,2. Kuasai Python,9.6,37.0
+STU00341,3,3. Ambil 1 magang relevan (6 bulan),7.8,35.2
+STU00342,1,1. Tambah 1 proyek dengan link publik,26.6,60.9
+STU00342,2,2. Ambil 1 magang relevan (6 bulan),13.1,47.4
+STU00342,3,3. Kuasai SQL,10.3,44.6
+STU00343,1,1. Tambah 1 proyek dengan link publik,26.7,66.5
+STU00343,2,2. Kuasai Roadmapping,6.7,46.5
+STU00343,3,3. Kuasai Data Analytics,6.0,45.8
+STU00344,1,1. Ambil 1 magang relevan (6 bulan),5.0,99.4
+STU00344,2,2. Kuasai SQL,2.4,96.8
+STU00344,3,3. Tambah 1 proyek dengan link publik,2.0,96.4
+STU00345,1,1. Tambah 1 proyek dengan link publik,0.3,99.2
+STU00345,2,2. Verifikasi Python,0.2,99.1
+STU00345,3,3. Kuasai MLOps,0.2,99.1
+STU00346,1,1. Ambil 1 magang relevan (6 bulan),28.6,80.2
+STU00346,2,2. Tambah 1 proyek dengan link publik,24.6,76.2
+STU00346,3,3. Tambah 40 jam kursus relevan,9.2,60.8
+STU00347,1,1. Ambil 1 magang relevan (6 bulan),11.1,16.5
+STU00347,2,2. Tambah 1 proyek dengan link publik,8.2,13.6
+STU00347,3,3. Kuasai SQL,2.4,7.8
+STU00348,1,1. Tambah 1 proyek dengan link publik,24.5,76.5
+STU00348,2,2. Ambil 1 magang relevan (6 bulan),17.5,69.5
+STU00348,3,3. Tambah 40 jam kursus relevan,10.0,62.0
+STU00349,1,1. Ambil 1 magang relevan (6 bulan),32.1,70.8
+STU00349,2,2. Tambah 1 proyek dengan link publik,26.8,65.5
+STU00349,3,3. Kuasai JavaScript,11.1,49.8
+STU00350,1,1. Ambil 1 magang relevan (6 bulan),6.1,8.7
+STU00350,2,2. Tambah 1 proyek dengan link publik,4.5,7.1
+STU00350,3,3. Kuasai Unity,1.5,4.1
+STU00351,1,1. Ambil 1 magang relevan (6 bulan),25.3,84.3
+STU00351,2,2. Tambah 1 proyek dengan link publik,22.0,81.0
+STU00351,3,3. Kuasai Git,6.6,65.6
+STU00352,1,1. Tambah 1 proyek dengan link publik,19.5,84.1
+STU00352,2,2. Tambah 40 jam kursus relevan,7.4,72.0
+STU00352,3,3. Kuasai Docker,5.0,69.6
+STU00353,1,1. Ambil 1 magang relevan (6 bulan),31.1,57.9
+STU00353,2,2. Tambah 1 proyek dengan link publik,25.2,52.0
+STU00353,3,3. Kuasai Docker,4.6,31.4
+STU00354,1,1. Ambil 1 magang relevan (6 bulan),26.9,45.3
+STU00354,2,2. Tambah 1 proyek dengan link publik,21.2,39.6
+STU00354,3,3. Kuasai System Design,6.3,24.7
+STU00355,1,1. Tambah 1 proyek dengan link publik,9.2,95.9
+STU00355,2,2. Kuasai SQL,4.7,91.4
+STU00355,3,3. Ambil 1 magang relevan (6 bulan),4.0,90.7
+STU00356,1,1. Ambil 1 magang relevan (6 bulan),31.9,70.4
+STU00356,2,2. Tambah 1 proyek dengan link publik,26.7,65.2
+STU00356,3,3. Verifikasi SQL,4.3,42.8
+STU00357,1,1. Tambah 1 proyek dengan link publik,21.5,80.0
+STU00357,2,2. Ambil 1 magang relevan (6 bulan),13.7,72.2
+STU00357,3,3. Verifikasi C#,5.6,64.1
+STU00358,1,1. Tambah 1 proyek dengan link publik,24.0,47.4
+STU00358,2,2. Kuasai System Design,7.5,30.9
+STU00358,3,3. Tambah 40 jam kursus relevan,6.8,30.2
+STU00359,1,1. Tambah 1 proyek dengan link publik,20.9,82.5
+STU00359,2,2. Kuasai React,7.9,69.5
+STU00359,3,3. Tambah 40 jam kursus relevan,5.5,67.1
+STU00360,1,1. Tambah 1 proyek dengan link publik,21.8,83.2
+STU00360,2,2. Kuasai SQL,8.3,69.7
+STU00360,3,3. Ambil 1 magang relevan (6 bulan),6.8,68.2
+STU00361,1,1. Tambah 1 proyek dengan link publik,13.6,91.8
+STU00361,2,2. Ambil 1 magang relevan (6 bulan),7.5,85.7
+STU00361,3,3. Kuasai Agile/Scrum,6.1,84.3
+STU00362,1,1. Ambil 1 magang relevan (6 bulan),15.9,23.1
+STU00362,2,2. Tambah 1 proyek dengan link publik,12.0,19.2
+STU00362,3,3. Tambah 40 jam kursus relevan,3.3,10.5
+STU00363,1,1. Tambah 1 proyek dengan link publik,6.3,96.8
+STU00363,2,2. Tambah 40 jam kursus relevan,3.1,93.6
+STU00363,3,3. Kuasai SQL,2.7,93.2
+STU00364,1,1. Tambah 1 proyek dengan link publik,26.8,65.9
+STU00364,2,2. Kuasai Agile/Scrum,9.6,48.7
+STU00364,3,3. Kuasai Product Strategy,7.7,46.8
+STU00365,1,1. Ambil 1 magang relevan (6 bulan),13.6,19.4
+STU00365,2,2. Tambah 1 proyek dengan link publik,10.1,15.9
+STU00365,3,3. Tambah 40 jam kursus relevan,2.8,8.6
+STU00366,1,1. Ambil 1 magang relevan (6 bulan),23.3,36.1
+STU00366,2,2. Tambah 1 proyek dengan link publik,18.0,30.8
+STU00366,3,3. Kuasai Machine Learning,5.4,18.2
+STU00367,1,1. Tambah 1 proyek dengan link publik,14.2,23.1
+STU00367,2,2. Ambil 1 magang relevan (6 bulan),5.3,14.2
+STU00367,3,3. Tambah 40 jam kursus relevan,4.1,13.0
+STU00368,1,1. Verifikasi Docker,0.1,99.5
+STU00368,2,2. Tambah 40 jam kursus relevan,0.1,99.5
+STU00368,3,3. Kuasai Python,0.1,99.5
+STU00369,1,1. Tambah 1 proyek dengan link publik,13.0,92.5
+STU00369,2,2. Ambil 1 magang relevan (6 bulan),8.4,87.9
+STU00369,3,3. Kuasai User Research,5.4,84.9
+STU00370,1,1. Ambil 1 magang relevan (6 bulan),5.5,98.0
+STU00370,2,2. Tambah 1 proyek dengan link publik,2.2,94.7
+STU00370,3,3. Verifikasi SQL,1.4,93.9
+STU00371,1,1. Ambil 1 magang relevan (6 bulan),31.6,73.7
+STU00371,2,2. Tambah 1 proyek dengan link publik,26.6,68.7
+STU00371,3,3. Kuasai AWS,7.7,49.8
+STU00372,1,1. Tambah 1 proyek dengan link publik,23.6,80.0
+STU00372,2,2. Kuasai SQL,10.5,66.9
+STU00372,3,3. Tambah 40 jam kursus relevan,9.1,65.5
+STU00373,1,1. Ambil 1 magang relevan (6 bulan),12.6,95.0
+STU00373,2,2. Tambah 1 proyek dengan link publik,10.5,92.9
+STU00373,3,3. Kuasai SQL,4.7,87.1
+STU00374,1,1. Ambil 1 magang relevan (6 bulan),15.8,23.4
+STU00374,2,2. Tambah 1 proyek dengan link publik,11.9,19.5
+STU00374,3,3. Tambah 40 jam kursus relevan,3.3,10.9
+STU00375,1,1. Tambah 1 proyek dengan link publik,18.8,88.2
+STU00375,2,2. Kuasai SQL,6.6,76.0
+STU00375,3,3. Kuasai Agile/Scrum,5.3,74.7
+STU00376,1,1. Tambah 1 proyek dengan link publik,3.0,98.8
+STU00376,2,2. Kuasai SQL,1.6,97.4
+STU00376,3,3. Kuasai Excel,1.3,97.1
+STU00377,1,1. Tambah 1 proyek dengan link publik,17.7,87.0
+STU00377,2,2. Tambah 40 jam kursus relevan,7.9,77.2
+STU00377,3,3. Kuasai REST API Design,6.6,75.9
+STU00378,1,1. Tambah 1 proyek dengan link publik,9.2,94.2
+STU00378,2,2. Ambil 1 magang relevan (6 bulan),5.9,90.9
+STU00378,3,3. Tambah 40 jam kursus relevan,3.6,88.6
+STU00379,1,1. Tambah 1 proyek dengan link publik,0.3,99.4
+STU00379,2,2. Ambil 1 magang relevan (6 bulan),0.3,99.4
+STU00379,3,3. Kuasai Jira,0.2,99.3
+STU00380,1,1. Tambah 1 proyek dengan link publik,26.6,59.9
+STU00380,2,2. Ambil 1 magang relevan (6 bulan),13.1,46.4
+STU00380,3,3. Tambah 40 jam kursus relevan,9.6,42.9
+STU00381,1,1. Tambah 1 proyek dengan link publik,5.0,96.0
+STU00381,2,2. Tambah 40 jam kursus relevan,2.4,93.4
+STU00381,3,3. Kuasai Excel,2.1,93.1
+STU00382,1,1. Tambah 1 proyek dengan link publik,11.3,92.5
+STU00382,2,2. Tambah 40 jam kursus relevan,5.3,86.5
+STU00382,3,3. Kuasai React,4.7,85.9
+STU00383,1,1. Tambah 1 proyek dengan link publik,18.5,83.1
+STU00383,2,2. Ambil 1 magang relevan (6 bulan),14.6,79.2
+STU00383,3,3. Kuasai Statistika,4.9,69.5
+STU00384,1,1. Ambil 1 magang relevan (6 bulan),8.8,12.3
+STU00384,2,2. Tambah 1 proyek dengan link publik,6.4,9.9
+STU00384,3,3. Tambah 40 jam kursus relevan,1.7,5.2
+STU00385,1,1. Tambah 1 proyek dengan link publik,5.7,97.8
+STU00385,2,2. Kuasai SQL,2.5,94.6
+STU00385,3,3. Kuasai REST API Design,2.3,94.4
+STU00386,1,1. Tambah 1 proyek dengan link publik,25.5,52.2
+STU00386,2,2. Tambah 40 jam kursus relevan,7.3,34.0
+STU00386,3,3. Kuasai Microservices,7.2,33.9
+STU00387,1,1. Ambil 1 magang relevan (6 bulan),25.2,85.9
+STU00387,2,2. Tambah 1 proyek dengan link publik,21.9,82.6
+STU00387,3,3. Kuasai HTML/CSS,8.7,69.4
+STU00388,1,1. Tambah 1 proyek dengan link publik,23.8,80.7
+STU00388,2,2. Kuasai Docker,8.7,65.6
+STU00388,3,3. Kuasai AWS,7.6,64.5
+STU00389,1,1. Tambah 1 proyek dengan link publik,12.9,90.7
+STU00389,2,2. Ambil 1 magang relevan (6 bulan),6.7,84.5
+STU00389,3,3. Verifikasi JavaScript,3.6,81.4
+STU00390,1,1. Ambil 1 magang relevan (6 bulan),19.7,30.8
+STU00390,2,2. Tambah 1 proyek dengan link publik,15.0,26.1
+STU00390,3,3. Kuasai Figma,6.2,17.3
+STU00391,1,1. Tambah 1 proyek dengan link publik,25.2,50.4
+STU00391,2,2. Ambil 1 magang relevan (6 bulan),15.2,40.4
+STU00391,3,3. Tambah 40 jam kursus relevan,8.5,33.7
+STU00392,1,1. Ambil 1 magang relevan (6 bulan),23.3,36.0
+STU00392,2,2. Tambah 1 proyek dengan link publik,18.0,30.7
+STU00392,3,3. Tambah 40 jam kursus relevan,5.4,18.1
+STU00393,1,1. Ambil 1 magang relevan (6 bulan),0.6,99.0
+STU00393,2,2. Tambah 1 proyek dengan link publik,0.5,98.9
+STU00393,3,3. Kuasai Git,0.4,98.8
+STU00394,1,1. Ambil 1 magang relevan (6 bulan),2.6,97.8
+STU00394,2,2. Kuasai SQL,2.0,97.2
+STU00394,3,3. Tambah 40 jam kursus relevan,1.9,97.1
+STU00395,1,1. Tambah 1 proyek dengan link publik,24.1,76.7
+STU00395,2,2. Kuasai Product Strategy,7.7,60.3
+STU00395,3,3. Ambil 1 magang relevan (6 bulan),7.4,60.0
+STU00396,1,1. Tambah 1 proyek dengan link publik,17.9,85.3
+STU00396,2,2. Ambil 1 magang relevan (6 bulan),8.7,76.1
+STU00396,3,3. Tambah 40 jam kursus relevan,8.0,75.4
+STU00397,1,1. Tambah 1 proyek dengan link publik,20.5,87.4
+STU00397,2,2. Ambil 1 magang relevan (6 bulan),11.3,78.2
+STU00397,3,3. Kuasai Requirement Analysis,9.6,76.5
+STU00398,1,1. Tambah 1 proyek dengan link publik,2.0,98.7
+STU00398,2,2. Ambil 1 magang relevan (6 bulan),1.1,97.8
+STU00398,3,3. Tambah 40 jam kursus relevan,1.0,97.7
+STU00399,1,1. Ambil 1 magang relevan (6 bulan),13.2,93.4
+STU00399,2,2. Tambah 1 proyek dengan link publik,11.8,92.0
+STU00399,3,3. Kuasai Statistika,4.4,84.6
+STU00400,1,1. Tambah 1 proyek dengan link publik,13.9,90.0
+STU00400,2,2. Kuasai Cisco/CCNA,7.8,83.9
+STU00400,3,3. Ambil 1 magang relevan (6 bulan),7.4,83.5
+STU00401,1,1. Tambah 1 proyek dengan link publik,9.9,94.2
+STU00401,2,2. Kuasai Excel,4.1,88.4
+STU00401,3,3. Kuasai Statistika,2.9,87.2
+STU00402,1,1. Tambah 1 proyek dengan link publik,26.0,71.3
+STU00402,2,2. Kuasai Excel,8.6,53.9
+STU00402,3,3. Ambil 1 magang relevan (6 bulan),7.1,52.4
+STU00403,1,1. Tambah 1 proyek dengan link publik,25.9,56.2
+STU00403,2,2. Ambil 1 magang relevan (6 bulan),7.9,38.2
+STU00403,3,3. Kuasai SQL,7.9,38.2
+STU00404,1,1. Ambil 1 magang relevan (6 bulan),30.7,54.9
+STU00404,2,2. Tambah 1 proyek dengan link publik,24.8,49.0
+STU00404,3,3. Kuasai Excel,7.4,31.6
+STU00405,1,1. Tambah 1 proyek dengan link publik,19.7,83.9
+STU00405,2,2. Tambah 40 jam kursus relevan,8.1,72.3
+STU00405,3,3. Verifikasi Figma,6.0,70.2
+STU00406,1,1. Tambah 1 proyek dengan link publik,20.7,85.5
+STU00406,2,2. Ambil 1 magang relevan (6 bulan),7.3,72.1
+STU00406,3,3. Kuasai Python,6.3,71.1
+STU00407,1,1. Tambah 1 proyek dengan link publik,9.2,95.5
+STU00407,2,2. Ambil 1 magang relevan (6 bulan),5.0,91.3
+STU00407,3,3. Kuasai Excel,4.0,90.3
+STU00408,1,1. Tambah 1 proyek dengan link publik,25.9,73.6
+STU00408,2,2. Ambil 1 magang relevan (6 bulan),9.8,57.5
+STU00408,3,3. Kuasai Docker,8.9,56.6
+STU00409,1,1. Tambah 1 proyek dengan link publik,20.3,87.2
+STU00409,2,2. Kuasai SQL,9.4,76.3
+STU00409,3,3. Tambah 40 jam kursus relevan,8.8,75.7
+STU00410,1,1. Ambil 1 magang relevan (6 bulan),20.4,31.8
+STU00410,2,2. Tambah 1 proyek dengan link publik,15.6,27.0
+STU00410,3,3. Kuasai SQL,4.9,16.3
+STU00411,1,1. Ambil 1 magang relevan (6 bulan),25.8,42.6
+STU00411,2,2. Tambah 1 proyek dengan link publik,20.2,37.0
+STU00411,3,3. Kuasai Figma,8.8,25.6
+STU00412,1,1. Tambah 1 proyek dengan link publik,6.0,97.5
+STU00412,2,2. Ambil 1 magang relevan (6 bulan),4.0,95.5
+STU00412,3,3. Kuasai SQL,3.1,94.6
+STU00413,1,1. Tambah 1 proyek dengan link publik,13.0,92.2
+STU00413,2,2. Kuasai REST API Design,5.1,84.3
+STU00413,3,3. Kuasai Java,3.3,82.5
+STU00414,1,1. Ambil 1 magang relevan (6 bulan),24.9,41.0
+STU00414,2,2. Tambah 1 proyek dengan link publik,19.4,35.5
+STU00414,3,3. Kuasai JavaScript,6.7,22.8
+STU00415,1,1. Tambah 1 proyek dengan link publik,19.6,83.8
+STU00415,2,2. Kuasai Agile/Scrum,8.3,72.5
+STU00415,3,3. Kuasai Roadmapping,5.9,70.1
+STU00416,1,1. Tambah 1 proyek dengan link publik,18.5,87.0
+STU00416,2,2. Kuasai Machine Learning,8.1,76.6
+STU00416,3,3. Tambah 40 jam kursus relevan,7.8,76.3
+STU00417,1,1. Tambah 1 proyek dengan link publik,26.8,66.4
+STU00417,2,2. Kuasai Figma,13.5,53.1
+STU00417,3,3. Kuasai User Research,8.6,48.2
+STU00418,1,1. Ambil 1 magang relevan (6 bulan),31.0,57.2
+STU00418,2,2. Tambah 1 proyek dengan link publik,25.1,51.3
+STU00418,3,3. Kuasai SQL,9.2,35.4
+STU00419,1,1. Kuasai Python,0.2,99.5
+STU00419,2,2. Tambah 40 jam kursus relevan,0.0,99.3
+STU00419,3,3. Ambil 1 magang relevan (6 bulan),0.0,99.3
+STU00420,1,1. Tambah 1 proyek dengan link publik,8.6,93.6
+STU00420,2,2. Kuasai Excel,3.6,88.6
+STU00420,3,3. Tambah 40 jam kursus relevan,3.5,88.5
+STU00421,1,1. Tambah 1 proyek dengan link publik,26.6,68.9
+STU00421,2,2. Kuasai SQL,10.9,53.2
+STU00421,3,3. Ambil 1 magang relevan (6 bulan),8.2,50.5
+STU00422,1,1. Ambil 1 magang relevan (6 bulan),23.5,37.8
+STU00422,2,2. Tambah 1 proyek dengan link publik,18.2,32.5
+STU00422,3,3. Kuasai SQL,4.7,19.0
+STU00423,1,1. Tambah 1 proyek dengan link publik,7.1,96.3
+STU00423,2,2. Ambil 1 magang relevan (6 bulan),4.0,93.2
+STU00423,3,3. Kuasai Data Visualization,2.4,91.6
+STU00424,1,1. Ambil 1 magang relevan (6 bulan),29.7,76.7
+STU00424,2,2. Tambah 1 proyek dengan link publik,25.3,72.3
+STU00424,3,3. Kuasai Prototyping,8.5,55.5
+STU00425,1,1. Tambah 1 proyek dengan link publik,13.7,89.5
+STU00425,2,2. Kuasai Python,4.5,80.3
+STU00425,3,3. Kuasai Power BI,3.6,79.4
+STU00426,1,1. Ambil 1 magang relevan (6 bulan),26.5,43.9
+STU00426,2,2. Tambah 1 proyek dengan link publik,20.8,38.2
+STU00426,3,3. Kuasai SQL,5.6,23.0
+STU00427,1,1. Ambil 1 magang relevan (6 bulan),20.0,31.6
+STU00427,2,2. Tambah 1 proyek dengan link publik,15.2,26.8
+STU00427,3,3. Kuasai Agile/Scrum,4.2,15.8
+STU00428,1,1. Kuasai SQL,0.3,99.6
+STU00428,2,2. Verifikasi Data Visualization,0.1,99.4
+STU00428,3,3. Ambil 1 magang relevan (6 bulan),0.1,99.4
+STU00429,1,1. Ambil 1 magang relevan (6 bulan),31.4,60.4
+STU00429,2,2. Tambah 1 proyek dengan link publik,25.6,54.6
+STU00429,3,3. Kuasai SQL,7.6,36.6
+STU00430,1,1. Tambah 1 proyek dengan link publik,7.5,96.4
+STU00430,2,2. Tambah 40 jam kursus relevan,3.0,91.9
+STU00430,3,3. Kuasai SQL,2.9,91.8
+STU00431,1,1. Tambah 1 proyek dengan link publik,14.3,90.7
+STU00431,2,2. Kuasai Deep Learning,4.8,81.2
+STU00431,3,3. Kuasai Cloud Computing,4.2,80.6
+STU00432,1,1. Tambah 1 proyek dengan link publik,25.6,53.5
+STU00432,2,2. Ambil 1 magang relevan (6 bulan),12.1,40.0
+STU00432,3,3. Kuasai Agile/Scrum,8.5,36.4
+STU00433,1,1. Tambah 1 proyek dengan link publik,21.7,83.9
+STU00433,2,2. Kuasai JavaScript,10.3,72.5
+STU00433,3,3. Kuasai HTML/CSS,8.6,70.8
+STU00434,1,1. Ambil 1 magang relevan (6 bulan),28.8,75.6
+STU00434,2,2. Tambah 1 proyek dengan link publik,24.7,71.5
+STU00434,3,3. Kuasai Tableau,4.7,51.5
+STU00435,1,1. Ambil 1 magang relevan (6 bulan),19.8,89.5
+STU00435,2,2. Tambah 1 proyek dengan link publik,17.4,87.1
+STU00435,3,3. Kuasai Git,5.5,75.2
+STU00436,1,1. Tambah 1 proyek dengan link publik,14.3,92.7
+STU00436,2,2. Kuasai SQL,5.9,84.3
+STU00436,3,3. Ambil 1 magang relevan (6 bulan),4.3,82.7
+STU00437,1,1. Ambil 1 magang relevan (6 bulan),28.0,47.6
+STU00437,2,2. Tambah 1 proyek dengan link publik,22.2,41.8
+STU00437,3,3. Kuasai SQL,7.7,27.3
+STU00438,1,1. Tambah 1 proyek dengan link publik,26.3,59.3
+STU00438,2,2. Kuasai Network Security,9.6,42.6
+STU00438,3,3. Tambah 40 jam kursus relevan,7.4,40.4
+STU00439,1,1. Ambil 1 magang relevan (6 bulan),31.8,63.1
+STU00439,2,2. Tambah 1 proyek dengan link publik,26.0,57.3
+STU00439,3,3. Kuasai SQL,7.9,39.2
+STU00440,1,1. Ambil 1 magang relevan (6 bulan),32.1,68.7
+STU00440,2,2. Tambah 1 proyek dengan link publik,26.7,63.3
+STU00440,3,3. Tambah 40 jam kursus relevan,7.9,44.5
+STU00441,1,1. Ambil 1 magang relevan (6 bulan),28.2,45.9
+STU00441,2,2. Tambah 1 proyek dengan link publik,22.4,40.1
+STU00441,3,3. Tambah 40 jam kursus relevan,7.1,24.8
+STU00442,1,1. Tambah 1 proyek dengan link publik,25.3,52.4
+STU00442,2,2. Tambah 40 jam kursus relevan,6.3,33.4
+STU00442,3,3. Kuasai Data Analytics,5.0,32.1
+STU00443,1,1. Tambah 1 proyek dengan link publik,26.3,57.3
+STU00443,2,2. Ambil 1 magang relevan (6 bulan),10.2,41.2
+STU00443,3,3. Kuasai React,7.9,38.9
+STU00444,1,1. Ambil 1 magang relevan (6 bulan),17.4,91.7
+STU00444,2,2. Tambah 1 proyek dengan link publik,14.3,88.6
+STU00444,3,3. Kuasai Requirement Analysis,7.5,81.8
+STU00445,1,1. Ambil 1 magang relevan (6 bulan),31.6,71.6
+STU00445,2,2. Tambah 1 proyek dengan link publik,26.6,66.6
+STU00445,3,3. Kuasai HTML/CSS,9.4,49.4
+STU00446,1,1. Ambil 1 magang relevan (6 bulan),21.8,87.3
+STU00446,2,2. Tambah 1 proyek dengan link publik,19.1,84.6
+STU00446,3,3. Kuasai Mikrotik,5.8,71.3
+STU00447,1,1. Tambah 1 proyek dengan link publik,26.5,59.8
+STU00447,2,2. Ambil 1 magang relevan (6 bulan),18.4,51.7
+STU00447,3,3. Kuasai Figma,13.0,46.3
+STU00448,1,1. Tambah 1 proyek dengan link publik,23.2,82.8
+STU00448,2,2. Kuasai SQL,10.4,70.0
+STU00448,3,3. Kuasai Excel,8.3,67.9
+STU00449,1,1. Tambah 1 proyek dengan link publik,26.8,63.1
+STU00449,2,2. Ambil 1 magang relevan (6 bulan),13.5,49.8
+STU00449,3,3. Kuasai Unreal Engine,4.7,41.0
+STU00450,1,1. Tambah 1 proyek dengan link publik,13.5,93.5
+STU00450,2,2. Kuasai SQL,6.7,86.7
+STU00450,3,3. Kuasai Python,4.5,84.5
+STU00451,1,1. Tambah 1 proyek dengan link publik,4.0,97.7
+STU00451,2,2. Ambil 1 magang relevan (6 bulan),2.4,96.1
+STU00451,3,3. Kuasai SQL,2.2,95.9
+STU00452,1,1. Tambah 1 proyek dengan link publik,21.0,84.1
+STU00452,2,2. Ambil 1 magang relevan (6 bulan),12.8,75.9
+STU00452,3,3. Kuasai Network Security,9.4,72.5
+STU00453,1,1. Tambah 1 proyek dengan link publik,10.7,93.9
+STU00453,2,2. Ambil 1 magang relevan (6 bulan),6.0,89.2
+STU00453,3,3. Kuasai SAP,5.4,88.6
+STU00454,1,1. Tambah 1 proyek dengan link publik,14.1,89.8
+STU00454,2,2. Ambil 1 magang relevan (6 bulan),5.8,81.5
+STU00454,3,3. Tambah 40 jam kursus relevan,5.2,80.9
+STU00455,1,1. Tambah 1 proyek dengan link publik,5.3,98.3
+STU00455,2,2. Kuasai SQL,2.8,95.8
+STU00455,3,3. Kuasai Excel,2.3,95.3
+STU00456,1,1. Tambah 1 proyek dengan link publik,26.6,62.6
+STU00456,2,2. Ambil 1 magang relevan (6 bulan),10.4,46.4
+STU00456,3,3. Kuasai Game Design,6.9,42.9
+STU00457,1,1. Tambah 1 proyek dengan link publik,8.9,93.2
+STU00457,2,2. Kuasai Python,3.1,87.4
+STU00457,3,3. Ambil 1 magang relevan (6 bulan),2.7,87.0
+STU00458,1,1. Tambah 1 proyek dengan link publik,25.6,70.2
+STU00458,2,2. Ambil 1 magang relevan (6 bulan),17.8,62.4
+STU00458,3,3. Tambah 40 jam kursus relevan,10.2,54.8
+STU00459,1,1. Kuasai Unity,5.2,93.0
+STU00459,2,2. Kuasai C#,5.0,92.8
+STU00459,3,3. Ambil 1 magang relevan (6 bulan),4.9,92.7
+STU00460,1,1. Tambah 1 proyek dengan link publik,5.4,96.8
+STU00460,2,2. Ambil 1 magang relevan (6 bulan),4.1,95.5
+STU00460,3,3. Kuasai SIEM,1.9,93.3
+STU00461,1,1. Tambah 1 proyek dengan link publik,25.8,71.6
+STU00461,2,2. Ambil 1 magang relevan (6 bulan),12.3,58.1
+STU00461,3,3. Kuasai Excel,8.6,54.4
+STU00462,1,1. Tambah 1 proyek dengan link publik,3.9,94.4
+STU00462,2,2. Kuasai Agile/Scrum,3.2,93.7
+STU00462,3,3. Kuasai Product Strategy,2.6,93.1
+STU00463,1,1. Ambil 1 magang relevan (6 bulan),26.5,41.8
+STU00463,2,2. Tambah 1 proyek dengan link publik,20.8,36.1
+STU00463,3,3. Tambah 40 jam kursus relevan,6.5,21.8
+STU00464,1,1. Ambil 1 magang relevan (6 bulan),13.5,19.8
+STU00464,2,2. Tambah 1 proyek dengan link publik,10.0,16.3
+STU00464,3,3. Kuasai Figma,4.0,10.3
+STU00465,1,1. Ambil 1 magang relevan (6 bulan),31.7,58.9
+STU00465,2,2. Tambah 1 proyek dengan link publik,25.9,53.1
+STU00465,3,3. Kuasai Python,9.7,36.9
+STU00466,1,1. Tambah 1 proyek dengan link publik,26.5,68.6
+STU00466,2,2. Kuasai Machine Learning,10.1,52.2
+STU00466,3,3. Kuasai Deep Learning,7.1,49.2
+STU00467,1,1. Tambah 1 proyek dengan link publik,4.7,96.6
+STU00467,2,2. Ambil 1 magang relevan (6 bulan),2.6,94.5
+STU00467,3,3. Kuasai HTML/CSS,2.3,94.2
+STU00468,1,1. Tambah 1 proyek dengan link publik,3.2,98.4
+STU00468,2,2. Ambil 1 magang relevan (6 bulan),1.9,97.1
+STU00468,3,3. Tambah 40 jam kursus relevan,1.3,96.5
+STU00469,1,1. Tambah 1 proyek dengan link publik,21.6,82.0
+STU00469,2,2. Kuasai C#,10.9,71.3
+STU00469,3,3. Tambah 40 jam kursus relevan,7.3,67.7
+STU00470,1,1. Tambah 1 proyek dengan link publik,26.7,63.1
+STU00470,2,2. Tambah 40 jam kursus relevan,10.0,46.4
+STU00470,3,3. Ambil 1 magang relevan (6 bulan),9.4,45.8
+STU00471,1,1. Tambah 1 proyek dengan link publik,25.9,73.5
+STU00471,2,2. Ambil 1 magang relevan (6 bulan),13.2,60.8
+STU00471,3,3. Kuasai Requirement Analysis,11.0,58.6
+STU00472,1,1. Tambah 1 proyek dengan link publik,23.9,75.3
+STU00472,2,2. Kuasai Requirement Analysis,10.7,62.1
+STU00472,3,3. Tambah 40 jam kursus relevan,9.2,60.6
+STU00473,1,1. Tambah 1 proyek dengan link publik,26.8,65.3
+STU00473,2,2. Kuasai Python,9.9,48.4
+STU00473,3,3. Kuasai Machine Learning,9.6,48.1
+STU00474,1,1. Tambah 1 proyek dengan link publik,3.1,98.5
+STU00474,2,2. Ambil 1 magang relevan (6 bulan),1.1,96.5
+STU00474,3,3. Verifikasi Figma,1.1,96.5
+STU00475,1,1. Ambil 1 magang relevan (6 bulan),17.2,26.2
+STU00475,2,2. Tambah 1 proyek dengan link publik,13.0,22.0
+STU00475,3,3. Kuasai SQL,4.0,13.0
+STU00476,1,1. Tambah 1 proyek dengan link publik,20.8,84.1
+STU00476,2,2. Kuasai SQL,8.0,71.3
+STU00476,3,3. Kuasai REST API Design,7.5,70.8
+STU00477,1,1. Ambil 1 magang relevan (6 bulan),0.5,99.2
+STU00477,2,2. Kuasai Statistika,0.2,98.9
+STU00477,3,3. Tambah 40 jam kursus relevan,0.1,98.8
+STU00478,1,1. Tambah 1 proyek dengan link publik,10.6,91.4
+STU00478,2,2. Ambil 1 magang relevan (6 bulan),7.6,88.4
+STU00478,3,3. Kuasai Roadmapping,3.5,84.3
+STU00479,1,1. Ambil 1 magang relevan (6 bulan),2.6,97.9
+STU00479,2,2. Kuasai Python,1.8,97.1
+STU00479,3,3. Kuasai Deep Learning,1.2,96.5
+STU00480,1,1. Tambah 1 proyek dengan link publik,21.4,82.8
+STU00480,2,2. Kuasai Requirement Analysis,9.9,71.3
+STU00480,3,3. Kuasai Excel,8.3,69.7
+STU00481,1,1. Tambah 1 proyek dengan link publik,23.9,80.3
+STU00481,2,2. Ambil 1 magang relevan (6 bulan),14.0,70.4
+STU00481,3,3. Kuasai Figma,13.1,69.5
+STU00482,1,1. Tambah 1 proyek dengan link publik,25.4,75.7
+STU00482,2,2. Ambil 1 magang relevan (6 bulan),12.7,63.0
+STU00482,3,3. Kuasai SQL,10.9,61.2
+STU00483,1,1. Tambah 1 proyek dengan link publik,25.6,53.6
+STU00483,2,2. Tambah 40 jam kursus relevan,8.5,36.5
+STU00483,3,3. Kuasai Agile/Scrum,8.5,36.5
+STU00484,1,1. Tambah 1 proyek dengan link publik,19.9,84.9
+STU00484,2,2. Kuasai Prototyping,7.4,72.4
+STU00484,3,3. Ambil 1 magang relevan (6 bulan),6.5,71.5
+STU00485,1,1. Tambah 1 proyek dengan link publik,2.0,98.8
+STU00485,2,2. Kuasai TypeScript,0.6,97.4
+STU00485,3,3. Verifikasi HTML/CSS,0.5,97.3
+STU00486,1,1. Tambah 1 proyek dengan link publik,24.4,76.8
+STU00486,2,2. Ambil 1 magang relevan (6 bulan),12.0,64.4
+STU00486,3,3. Kuasai Machine Learning,9.8,62.2
+STU00487,1,1. Ambil 1 magang relevan (6 bulan),20.0,29.5
+STU00487,2,2. Tambah 1 proyek dengan link publik,15.3,24.8
+STU00487,3,3. Kuasai Flutter,4.5,14.0
+STU00488,1,1. Ambil 1 magang relevan (6 bulan),10.1,14.5
+STU00488,2,2. Tambah 1 proyek dengan link publik,7.4,11.8
+STU00488,3,3. Kuasai Unity,2.6,7.0
+STU00489,1,1. Tambah 1 proyek dengan link publik,25.5,49.9
+STU00489,2,2. Ambil 1 magang relevan (6 bulan),18.0,42.4
+STU00489,3,3. Tambah 40 jam kursus relevan,8.3,32.7
+STU00490,1,1. Tambah 1 proyek dengan link publik,4.5,97.0
+STU00490,2,2. Tambah 40 jam kursus relevan,2.0,94.5
+STU00490,3,3. Verifikasi Requirement Analysis,1.3,93.8
+STU00491,1,1. Ambil 1 magang relevan (6 bulan),12.1,93.9
+STU00491,2,2. Tambah 1 proyek dengan link publik,6.2,88.0
+STU00491,3,3. Tambah 40 jam kursus relevan,3.7,85.5
+STU00492,1,1. Ambil 1 magang relevan (6 bulan),28.6,79.0
+STU00492,2,2. Tambah 1 proyek dengan link publik,24.6,75.0
+STU00492,3,3. Kuasai Roadmapping,6.8,57.2
+STU00493,1,1. Tambah 1 proyek dengan link publik,18.1,31.9
+STU00493,2,2. Ambil 1 magang relevan (6 bulan),11.2,25.0
+STU00493,3,3. Kuasai Unity,7.0,20.8
+STU00494,1,1. Tambah 1 proyek dengan link publik,25.4,52.6
+STU00494,2,2. Ambil 1 magang relevan (6 bulan),15.1,42.3
+STU00494,3,3. Kuasai SQL,9.4,36.6
+STU00495,1,1. Tambah 1 proyek dengan link publik,1.9,98.8
+STU00495,2,2. Tambah 40 jam kursus relevan,1.0,97.9
+STU00495,3,3. Kuasai Excel,0.9,97.8
+STU00496,1,1. Ambil 1 magang relevan (6 bulan),27.6,44.7
+STU00496,2,2. Tambah 1 proyek dengan link publik,21.8,38.9
+STU00496,3,3. Kuasai Flutter,7.0,24.1
+STU00497,1,1. Tambah 1 proyek dengan link publik,25.6,75.1
+STU00497,2,2. Kuasai Python,10.9,60.4
+STU00497,3,3. Kuasai Machine Learning,10.2,59.7
+STU00498,1,1. Ambil 1 magang relevan (6 bulan),10.1,94.6
+STU00498,2,2. Tambah 40 jam kursus relevan,3.9,88.4
+STU00498,3,3. Kuasai Wireframing,3.1,87.6
+STU00499,1,1. Tambah 1 proyek dengan link publik,14.4,91.4
+STU00499,2,2. Ambil 1 magang relevan (6 bulan),7.1,84.1
+STU00499,3,3. Kuasai SQL,5.9,82.9
+STU00500,1,1. Tambah 1 proyek dengan link publik,18.0,86.0
+STU00500,2,2. Ambil 1 magang relevan (6 bulan),9.6,77.6
+STU00500,3,3. Tambah 40 jam kursus relevan,6.6,74.6
+STU00501,1,1. Tambah 1 proyek dengan link publik,8.3,94.8
+STU00501,2,2. Tambah 40 jam kursus relevan,3.4,89.9
+STU00501,3,3. Kuasai Wireframing,2.8,89.3
+STU00502,1,1. Tambah 1 proyek dengan link publik,23.5,49.1
+STU00502,2,2. Kuasai Unity,9.8,35.4
+STU00502,3,3. Ambil 1 magang relevan (6 bulan),9.5,35.1
+STU00503,1,1. Tambah 1 proyek dengan link publik,7.8,95.1
+STU00503,2,2. Ambil 1 magang relevan (6 bulan),4.9,92.2
+STU00503,3,3. Verifikasi Figma,2.7,90.0
+STU00504,1,1. Ambil 1 magang relevan (6 bulan),31.9,72.3
+STU00504,2,2. Tambah 1 proyek dengan link publik,26.7,67.1
+STU00504,3,3. Kuasai SQL,8.8,49.2
+STU00505,1,1. Tambah 1 proyek dengan link publik,24.4,46.6
+STU00505,2,2. Ambil 1 magang relevan (6 bulan),17.0,39.2
+STU00505,3,3. Kuasai Deep Learning,5.6,27.8
+STU00506,1,1. Ambil 1 magang relevan (6 bulan),15.6,23.3
+STU00506,2,2. Tambah 1 proyek dengan link publik,11.7,19.4
+STU00506,3,3. Kuasai Agile/Scrum,3.2,10.9
+STU00507,1,1. Ambil 1 magang relevan (6 bulan),7.1,10.2
+STU00507,2,2. Tambah 1 proyek dengan link publik,5.2,8.3
+STU00507,3,3. Kuasai Cisco/CCNA,1.8,4.9
+STU00508,1,1. Tambah 1 proyek dengan link publik,15.9,89.0
+STU00508,2,2. Ambil 1 magang relevan (6 bulan),5.6,78.7
+STU00508,3,3. Kuasai Git,4.9,78.0
+STU00509,1,1. Ambil 1 magang relevan (6 bulan),31.0,56.4
+STU00509,2,2. Tambah 1 proyek dengan link publik,25.1,50.5
+STU00509,3,3. Kuasai Unity,10.9,36.3
+STU00510,1,1. Ambil 1 magang relevan (6 bulan),24.1,40.3
+STU00510,2,2. Tambah 1 proyek dengan link publik,18.7,34.9
+STU00510,3,3. Kuasai Agile/Scrum,5.4,21.6
+STU00511,1,1. Tambah 1 proyek dengan link publik,20.8,81.4
+STU00511,2,2. Ambil 1 magang relevan (6 bulan),13.6,74.2
+STU00511,3,3. Kuasai Deep Learning,6.5,67.1
+STU00512,1,1. Tambah 1 proyek dengan link publik,5.5,96.2
+STU00512,2,2. Ambil 1 magang relevan (6 bulan),3.8,94.5
+STU00512,3,3. Kuasai Usability Testing,1.7,92.4
+STU00513,1,1. Ambil 1 magang relevan (6 bulan),30.7,54.7
+STU00513,2,2. Tambah 1 proyek dengan link publik,24.8,48.8
+STU00513,3,3. Kuasai Data Visualization,5.4,29.4
+STU00514,1,1. Tambah 40 jam kursus relevan,0.3,99.2
+STU00514,2,2. Ambil 1 magang relevan (6 bulan),0.2,99.1
+STU00514,3,3. Verifikasi REST API Design,0.2,99.1
+STU00515,1,1. Tambah 1 proyek dengan link publik,17.9,88.5
+STU00515,2,2. Ambil 1 magang relevan (6 bulan),9.2,79.8
+STU00515,3,3. Tambah 40 jam kursus relevan,6.0,76.6
+STU00516,1,1. Tambah 1 proyek dengan link publik,25.5,71.2
+STU00516,2,2. Ambil 1 magang relevan (6 bulan),13.6,59.3
+STU00516,3,3. Kuasai Prototyping,8.5,54.2
+STU00517,1,1. Tambah 1 proyek dengan link publik,1.4,99.1
+STU00517,2,2. Kuasai Data Visualization,0.5,98.2
+STU00517,3,3. Kuasai Power BI,0.4,98.1
+STU00518,1,1. Tambah 1 proyek dengan link publik,12.1,93.9
+STU00518,2,2. Kuasai Figma,7.3,89.1
+STU00518,3,3. Kuasai User Research,5.0,86.8
+STU00519,1,1. Ambil 1 magang relevan (6 bulan),9.6,13.0
+STU00519,2,2. Tambah 1 proyek dengan link publik,7.0,10.4
+STU00519,3,3. Tambah 40 jam kursus relevan,1.9,5.3
+STU00520,1,1. Tambah 1 proyek dengan link publik,22.6,43.0
+STU00520,2,2. Ambil 1 magang relevan (6 bulan),11.0,31.4
+STU00520,3,3. Kuasai Figma,10.2,30.6
+STU00521,1,1. Ambil 1 magang relevan (6 bulan),12.8,18.6
+STU00521,2,2. Tambah 1 proyek dengan link publik,9.5,15.3
+STU00521,3,3. Kuasai Unity,3.4,9.2
+STU00522,1,1. Tambah 1 proyek dengan link publik,11.5,91.1
+STU00522,2,2. Ambil 1 magang relevan (6 bulan),8.1,87.7
+STU00522,3,3. Tambah 40 jam kursus relevan,5.4,85.0
+STU00523,1,1. Ambil 1 magang relevan (6 bulan),26.3,41.1
+STU00523,2,2. Tambah 1 proyek dengan link publik,20.6,35.4
+STU00523,3,3. Verifikasi C#,3.6,18.4
+STU00524,1,1. Ambil 1 magang relevan (6 bulan),18.7,88.9
+STU00524,2,2. Tambah 1 proyek dengan link publik,16.5,86.7
+STU00524,3,3. Tambah 40 jam kursus relevan,7.5,77.7
+STU00525,1,1. Tambah 40 jam kursus relevan,0.7,97.5
+STU00525,2,2. Kuasai Roadmapping,0.7,97.5
+STU00525,3,3. Ambil 1 magang relevan (6 bulan),0.7,97.5
+STU00526,1,1. Ambil 1 magang relevan (6 bulan),27.1,83.4
+STU00526,2,2. Tambah 1 proyek dengan link publik,23.4,79.7
+STU00526,3,3. Kuasai Machine Learning,9.7,66.0
+STU00527,1,1. Tambah 1 proyek dengan link publik,23.4,79.2
+STU00527,2,2. Tambah 40 jam kursus relevan,9.7,65.5
+STU00527,3,3. Kuasai HTML/CSS,9.1,64.9
+STU00528,1,1. Tambah 1 proyek dengan link publik,26.4,69.5
+STU00528,2,2. Ambil 1 magang relevan (6 bulan),11.9,55.0
+STU00528,3,3. Kuasai Machine Learning,10.1,53.2
+STU00529,1,1. Tambah 1 proyek dengan link publik,25.1,71.7
+STU00529,2,2. Ambil 1 magang relevan (6 bulan),14.9,61.5
+STU00529,3,3. Kuasai Excel,8.6,55.2
+STU00530,1,1. Ambil 1 magang relevan (6 bulan),32.1,61.0
+STU00530,2,2. Tambah 1 proyek dengan link publik,26.5,55.4
+STU00530,3,3. Kuasai Excel,8.0,36.9
+STU00531,1,1. Ambil 1 magang relevan (6 bulan),31.5,73.5
+STU00531,2,2. Tambah 1 proyek dengan link publik,26.6,68.6
+STU00531,3,3. Tambah 40 jam kursus relevan,10.1,52.1
+STU00532,1,1. Ambil 1 magang relevan (6 bulan),29.7,52.6
+STU00532,2,2. Tambah 1 proyek dengan link publik,23.8,46.7
+STU00532,3,3. Kuasai Unity,10.0,32.9
+STU00533,1,1. Tambah 1 proyek dengan link publik,13.9,91.9
+STU00533,2,2. Ambil 1 magang relevan (6 bulan),10.6,88.6
+STU00533,3,3. Kuasai SIEM,4.4,82.4
+STU00534,1,1. Tambah 1 proyek dengan link publik,26.0,74.1
+STU00534,2,2. Kuasai Flutter,10.3,58.4
+STU00534,3,3. Kuasai Git,9.1,57.2
+STU00535,1,1. Tambah 1 proyek dengan link publik,23.4,45.6
+STU00535,2,2. Ambil 1 magang relevan (6 bulan),9.4,31.6
+STU00535,3,3. Kuasai Python,7.7,29.9
+STU00536,1,1. Tambah 1 proyek dengan link publik,19.5,85.4
+STU00536,2,2. Ambil 1 magang relevan (6 bulan),7.7,73.6
+STU00536,3,3. Kuasai Linux,6.6,72.5
+STU00537,1,1. Tambah 1 proyek dengan link publik,26.7,61.6
+STU00537,2,2. Ambil 1 magang relevan (6 bulan),19.7,54.6
+STU00537,3,3. Tambah 40 jam kursus relevan,8.5,43.4
+STU00538,1,1. Ambil 1 magang relevan (6 bulan),21.2,33.3
+STU00538,2,2. Tambah 1 proyek dengan link publik,16.3,28.4
+STU00538,3,3. Tambah 40 jam kursus relevan,4.8,16.9
+STU00539,1,1. Tambah 1 proyek dengan link publik,26.4,72.8
+STU00539,2,2. Ambil 1 magang relevan (6 bulan),14.7,61.1
+STU00539,3,3. Kuasai Requirement Analysis,11.0,57.4
+STU00540,1,1. Tambah 1 proyek dengan link publik,14.5,92.8
+STU00540,2,2. Kuasai Excel,6.1,84.4
+STU00540,3,3. Verifikasi Requirement Analysis,3.8,82.1
+STU00541,1,1. Tambah 1 proyek dengan link publik,4.9,97.0
+STU00541,2,2. Kuasai Wireframing,1.7,93.8
+STU00541,3,3. Kuasai Usability Testing,1.5,93.6
+STU00542,1,1. Tambah 1 proyek dengan link publik,16.5,87.6
+STU00542,2,2. Ambil 1 magang relevan (6 bulan),11.1,82.2
+STU00542,3,3. Kuasai Python,7.5,78.6
+STU00543,1,1. Tambah 1 proyek dengan link publik,26.7,63.8
+STU00543,2,2. Kuasai Figma,13.4,50.5
+STU00543,3,3. Ambil 1 magang relevan (6 bulan),11.6,48.7
+STU00544,1,1. Tambah 1 proyek dengan link publik,26.7,67.1
+STU00544,2,2. Kuasai JavaScript,11.3,51.7
+STU00544,3,3. Ambil 1 magang relevan (6 bulan),9.3,49.7
+STU00545,1,1. Ambil 1 magang relevan (6 bulan),13.8,20.5
+STU00545,2,2. Tambah 1 proyek dengan link publik,10.3,17.0
+STU00545,3,3. Kuasai Figma,4.1,10.8
+STU00546,1,1. Tambah 1 proyek dengan link publik,12.9,88.2
+STU00546,2,2. Tambah 40 jam kursus relevan,5.0,80.3
+STU00546,3,3. Verifikasi Game Design,2.3,77.6
+STU00547,1,1. Tambah 1 proyek dengan link publik,26.7,62.0
+STU00547,2,2. Kuasai Docker,8.4,43.7
+STU00547,3,3. Kuasai Linux,7.3,42.6
+STU00548,1,1. Tambah 1 proyek dengan link publik,7.5,96.0
+STU00548,2,2. Verifikasi Figma,2.6,91.1
+STU00548,3,3. Tambah 40 jam kursus relevan,2.4,90.9
+STU00549,1,1. Tambah 1 proyek dengan link publik,25.0,77.6
+STU00549,2,2. Kuasai Figma,13.5,66.1
+STU00549,3,3. Kuasai User Research,8.8,61.4
+STU00550,1,1. Ambil 1 magang relevan (6 bulan),2.4,98.9
+STU00550,2,2. Kuasai Golang,0.5,97.0
+STU00550,3,3. Kuasai Java,0.5,97.0
+STU00551,1,1. Tambah 1 proyek dengan link publik,24.8,50.0
+STU00551,2,2. Ambil 1 magang relevan (6 bulan),14.6,39.8
+STU00551,3,3. Kuasai Docker,7.2,32.4
+STU00552,1,1. Ambil 1 magang relevan (6 bulan),14.8,21.8
+STU00552,2,2. Tambah 1 proyek dengan link publik,11.0,18.0
+STU00552,3,3. Kuasai IT Governance,2.6,9.6
+STU00553,1,1. Ambil 1 magang relevan (6 bulan),15.4,93.7
+STU00553,2,2. Tambah 1 proyek dengan link publik,13.7,92.0
+STU00553,3,3. Kuasai SQL,5.1,83.4
+STU00554,1,1. Ambil 1 magang relevan (6 bulan),16.6,25.7
+STU00554,2,2. Tambah 1 proyek dengan link publik,12.5,21.6
+STU00554,3,3. Kuasai Requirement Analysis,3.9,13.0
+STU00555,1,1. Tambah 1 proyek dengan link publik,22.8,81.1
+STU00555,2,2. Tambah 40 jam kursus relevan,9.6,67.9
+STU00555,3,3. Kuasai Excel,8.7,67.0
+STU00556,1,1. Tambah 1 proyek dengan link publik,5.5,96.6
+STU00556,2,2. Ambil 1 magang relevan (6 bulan),3.5,94.6
+STU00556,3,3. Kuasai Network Security,2.9,94.0
+STU00557,1,1. Ambil 1 magang relevan (6 bulan),25.3,40.9
+STU00557,2,2. Tambah 1 proyek dengan link publik,19.7,35.3
+STU00557,3,3. Kuasai Python,6.5,22.1
+STU00558,1,1. Ambil 1 magang relevan (6 bulan),19.5,29.0
+STU00558,2,2. Tambah 1 proyek dengan link publik,14.8,24.3
+STU00558,3,3. Kuasai User Research,3.6,13.1
+STU00559,1,1. Tambah 1 proyek dengan link publik,20.6,37.9
+STU00559,2,2. Ambil 1 magang relevan (6 bulan),9.9,27.2
+STU00559,3,3. Kuasai Flutter,6.5,23.8
+STU00560,1,1. Tambah 40 jam kursus relevan,0.1,99.5
+STU00560,2,2. Ambil 1 magang relevan (6 bulan),0.1,99.5
+STU00560,3,3. Verifikasi TypeScript,0.1,99.5
+STU00561,1,1. Ambil 1 magang relevan (6 bulan),28.3,78.0
+STU00561,2,2. Tambah 1 proyek dengan link publik,24.3,74.0
+STU00561,3,3. Tambah 40 jam kursus relevan,8.0,57.7
+STU00562,1,1. Tambah 1 proyek dengan link publik,12.0,93.8
+STU00562,2,2. Kuasai Figma,7.3,89.1
+STU00562,3,3. Kuasai User Research,5.0,86.8
+STU00563,1,1. Tambah 1 proyek dengan link publik,18.7,88.4
+STU00563,2,2. Kuasai SQL,8.8,78.5
+STU00563,3,3. Kuasai Python,5.9,75.6
+STU00564,1,1. Tambah 1 proyek dengan link publik,3.0,97.9
+STU00564,2,2. Ambil 1 magang relevan (6 bulan),1.7,96.6
+STU00564,3,3. Tambah 40 jam kursus relevan,0.2,95.1
+STU00565,1,1. Tambah 1 proyek dengan link publik,25.3,51.7
+STU00565,2,2. Ambil 1 magang relevan (6 bulan),12.6,39.0
+STU00565,3,3. Kuasai SQL,9.3,35.7
+STU00566,1,1. Ambil 1 magang relevan (6 bulan),18.4,28.0
+STU00566,2,2. Tambah 1 proyek dengan link publik,13.9,23.5
+STU00566,3,3. Tambah 40 jam kursus relevan,4.0,13.6
+STU00567,1,1. Tambah 1 proyek dengan link publik,8.7,95.2
+STU00567,2,2. Kuasai Excel,3.6,90.1
+STU00567,3,3. Ambil 1 magang relevan (6 bulan),2.7,89.2
+STU00568,1,1. Ambil 1 magang relevan (6 bulan),28.3,47.7
+STU00568,2,2. Tambah 1 proyek dengan link publik,22.5,41.9
+STU00568,3,3. Tambah 40 jam kursus relevan,7.2,26.6
+STU00569,1,1. Tambah 1 proyek dengan link publik,12.9,93.2
+STU00569,2,2. Tambah 40 jam kursus relevan,6.0,86.3
+STU00569,3,3. Kuasai SQL,5.4,85.7
+STU00570,1,1. Ambil 1 magang relevan (6 bulan),32.1,58.6
+STU00570,2,2. Tambah 1 proyek dengan link publik,26.6,53.1
+STU00570,3,3. Kuasai Excel,8.5,35.0
+STU00571,1,1. Ambil 1 magang relevan (6 bulan),17.8,27.0
+STU00571,2,2. Tambah 1 proyek dengan link publik,13.5,22.7
+STU00571,3,3. Tambah 40 jam kursus relevan,3.8,13.0
+STU00572,1,1. Tambah 1 proyek dengan link publik,25.6,51.8
+STU00572,2,2. Ambil 1 magang relevan (6 bulan),12.1,38.3
+STU00572,3,3. Tambah 40 jam kursus relevan,8.0,34.2
+STU00573,1,1. Tambah 1 proyek dengan link publik,20.1,83.0
+STU00573,2,2. Ambil 1 magang relevan (6 bulan),12.9,75.8
+STU00573,3,3. Tambah 40 jam kursus relevan,8.8,71.7
+STU00574,1,1. Tambah 1 proyek dengan link publik,0.8,99.6
+STU00574,2,2. Kuasai SQL,0.3,99.1
+STU00574,3,3. Verifikasi Agile/Scrum,0.2,99.0
+STU00575,1,1. Tambah 1 proyek dengan link publik,26.4,71.9
+STU00575,2,2. Ambil 1 magang relevan (6 bulan),18.1,63.6
+STU00575,3,3. Kuasai Flutter,10.3,55.8
+STU00576,1,1. Ambil 1 magang relevan (6 bulan),20.1,31.1
+STU00576,2,2. Tambah 1 proyek dengan link publik,15.4,26.4
+STU00576,3,3. Tambah 40 jam kursus relevan,4.5,15.5
+STU00577,1,1. Tambah 1 proyek dengan link publik,9.3,95.7
+STU00577,2,2. Ambil 1 magang relevan (6 bulan),5.9,92.3
+STU00577,3,3. Kuasai SQL,4.7,91.1
+STU00578,1,1. Kuasai Git,0.2,99.4
+STU00578,2,2. Verifikasi REST API Design,0.1,99.3
+STU00578,3,3. Verifikasi Microservices,0.1,99.3
+STU00579,1,1. Tambah 1 proyek dengan link publik,17.9,86.9
+STU00579,2,2. Kuasai Unity,9.8,78.8
+STU00579,3,3. Ambil 1 magang relevan (6 bulan),7.2,76.2
+STU00580,1,1. Ambil 1 magang relevan (6 bulan),25.3,41.8
+STU00580,2,2. Tambah 1 proyek dengan link publik,19.7,36.2
+STU00580,3,3. Kuasai SQL,5.2,21.7
+STU00581,1,1. Tambah 1 proyek dengan link publik,16.5,90.1
+STU00581,2,2. Kuasai Unity,9.1,82.7
+STU00581,3,3. Kuasai Unreal Engine,3.8,77.4
+STU00582,1,1. Tambah 1 proyek dengan link publik,16.5,86.4
+STU00582,2,2. Ambil 1 magang relevan (6 bulan),6.7,76.6
+STU00582,3,3. Kuasai User Research,6.6,76.5
+STU00583,1,1. Tambah 1 proyek dengan link publik,26.7,65.2
+STU00583,2,2. Ambil 1 magang relevan (6 bulan),14.4,52.9
+STU00583,3,3. Kuasai Linux,8.0,46.5
+STU00584,1,1. Kuasai Product Strategy,0.7,98.5
+STU00584,2,2. Kuasai Data Analytics,0.5,98.3
+STU00584,3,3. Verifikasi Agile/Scrum,0.4,98.2
+STU00585,1,1. Tambah 1 proyek dengan link publik,26.4,70.6
+STU00585,2,2. Ambil 1 magang relevan (6 bulan),11.5,55.7
+STU00585,3,3. Kuasai Python,10.2,54.4
+STU00586,1,1. Tambah 1 proyek dengan link publik,22.6,78.3
+STU00586,2,2. Tambah 40 jam kursus relevan,8.2,63.9
+STU00586,3,3. Verifikasi Unity,6.1,61.8
+STU00587,1,1. Tambah 1 proyek dengan link publik,26.0,71.9
+STU00587,2,2. Kuasai Python,10.3,56.2
+STU00587,3,3. Kuasai Statistika,7.8,53.7
+STU00588,1,1. Tambah 1 proyek dengan link publik,22.9,80.3
+STU00588,2,2. Kuasai Network Security,10.0,67.4
+STU00588,3,3. Ambil 1 magang relevan (6 bulan),9.2,66.6
+STU00589,1,1. Tambah 1 proyek dengan link publik,13.7,89.0
+STU00589,2,2. Tambah 40 jam kursus relevan,6.3,81.6
+STU00589,3,3. Kuasai Excel,5.5,80.8
+STU00590,1,1. Ambil 1 magang relevan (6 bulan),24.9,40.5
+STU00590,2,2. Tambah 1 proyek dengan link publik,19.4,35.0
+STU00590,3,3. Tambah 40 jam kursus relevan,5.9,21.5
+STU00591,1,1. Tambah 1 proyek dengan link publik,26.3,56.2
+STU00591,2,2. Ambil 1 magang relevan (6 bulan),12.3,42.2
+STU00591,3,3. Kuasai Agile/Scrum,8.9,38.8
+STU00592,1,1. Tambah 1 proyek dengan link publik,19.0,86.6
+STU00592,2,2. Kuasai SQL,9.0,76.6
+STU00592,3,3. Kuasai Excel,7.2,74.8
+STU00593,1,1. Tambah 1 proyek dengan link publik,0.7,99.7
+STU00593,2,2. Kuasai SQL,0.3,99.3
+STU00593,3,3. Kuasai Agile/Scrum,0.2,99.2
+STU00594,1,1. Tambah 1 proyek dengan link publik,26.6,65.3
+STU00594,2,2. Ambil 1 magang relevan (6 bulan),16.4,55.1
+STU00594,3,3. Tambah 40 jam kursus relevan,10.1,48.8
+STU00595,1,1. Ambil 1 magang relevan (6 bulan),1.7,97.6
+STU00595,2,2. Kuasai Network Security,0.9,96.8
+STU00595,3,3. Kuasai Mikrotik,0.9,96.8
+STU00596,1,1. Tambah 1 proyek dengan link publik,24.7,50.7
+STU00596,2,2. Kuasai Figma,11.5,37.5
+STU00596,3,3. Ambil 1 magang relevan (6 bulan),7.4,33.4
+STU00597,1,1. Tambah 1 proyek dengan link publik,14.6,88.3
+STU00597,2,2. Kuasai Prototyping,5.7,79.4
+STU00597,3,3. Kuasai Usability Testing,4.2,77.9
+STU00598,1,1. Tambah 1 proyek dengan link publik,25.2,52.4
+STU00598,2,2. Kuasai Figma,11.9,39.1
+STU00598,3,3. Tambah 40 jam kursus relevan,8.6,35.8
+STU00599,1,1. Tambah 1 proyek dengan link publik,26.7,67.5
+STU00599,2,2. Ambil 1 magang relevan (6 bulan),16.8,57.6
+STU00599,3,3. Kuasai Figma,13.7,54.5
+STU00600,1,1. Ambil 1 magang relevan (6 bulan),0.3,99.2
+STU00600,2,2. Kuasai Agile/Scrum,0.2,99.1
+STU00600,3,3. Tambah 40 jam kursus relevan,0.1,99.0
+STU00601,1,1. Tambah 1 proyek dengan link publik,26.7,60.7
+STU00601,2,2. Tambah 40 jam kursus relevan,9.8,43.8
+STU00601,3,3. Ambil 1 magang relevan (6 bulan),8.4,42.4
+STU00602,1,1. Ambil 1 magang relevan (6 bulan),23.7,37.2
+STU00602,2,2. Tambah 1 proyek dengan link publik,18.4,31.9
+STU00602,3,3. Kuasai Network Security,5.7,19.2
+STU00603,1,1. Ambil 1 magang relevan (6 bulan),29.3,51.7
+STU00603,2,2. Tambah 1 proyek dengan link publik,23.4,45.8
+STU00603,3,3. Kuasai Roadmapping,4.9,27.3
+STU00604,1,1. Ambil 1 magang relevan (6 bulan),8.0,11.4
+STU00604,2,2. Tambah 1 proyek dengan link publik,5.8,9.2
+STU00604,3,3. Kuasai Risk Management,1.4,4.8
+STU00605,1,1. Ambil 1 magang relevan (6 bulan),25.3,39.9
+STU00605,2,2. Tambah 1 proyek dengan link publik,19.7,34.3
+STU00605,3,3. Kuasai SQL,4.6,19.2
+STU00606,1,1. Tambah 1 proyek dengan link publik,21.5,81.5
+STU00606,2,2. Kuasai C#,10.9,70.9
+STU00606,3,3. Kuasai Game Design,6.5,66.5
+STU00607,1,1. Tambah 1 proyek dengan link publik,14.7,88.9
+STU00607,2,2. Kuasai Requirement Analysis,7.2,81.4
+STU00607,3,3. Kuasai Agile/Scrum,4.4,78.6
+STU00608,1,1. Tambah 1 proyek dengan link publik,1.8,99.1
+STU00608,2,2. Kuasai SQL,0.8,98.1
+STU00608,3,3. Kuasai Git,0.7,98.0
+STU00609,1,1. Ambil 1 magang relevan (6 bulan),31.9,61.6
+STU00609,2,2. Tambah 1 proyek dengan link publik,26.2,55.9
+STU00609,3,3. Kuasai Roadmapping,6.0,35.7
+STU00610,1,1. Tambah 1 proyek dengan link publik,26.4,67.1
+STU00610,2,2. Ambil 1 magang relevan (6 bulan),16.9,57.6
+STU00610,3,3. Kuasai SAP,10.9,51.6
+STU00611,1,1. Tambah 1 proyek dengan link publik,7.1,95.5
+STU00611,2,2. Ambil 1 magang relevan (6 bulan),3.7,92.1
+STU00611,3,3. Kuasai Prototyping,3.0,91.4
+STU00612,1,1. Tambah 1 proyek dengan link publik,24.3,77.9
+STU00612,2,2. Kuasai Network Security,10.3,63.9
+STU00612,3,3. Kuasai Linux,8.0,61.6
+STU00613,1,1. Tambah 1 proyek dengan link publik,25.9,74.6
+STU00613,2,2. Ambil 1 magang relevan (6 bulan),17.3,66.0
+STU00613,3,3. Kuasai SQL,10.9,59.6
+STU00614,1,1. Tambah 1 proyek dengan link publik,24.9,51.3
+STU00614,2,2. Ambil 1 magang relevan (6 bulan),16.2,42.6
+STU00614,3,3. Kuasai Figma,11.7,38.1
+STU00615,1,1. Tambah 1 proyek dengan link publik,5.5,96.8
+STU00615,2,2. Kuasai JavaScript,3.1,94.4
+STU00615,3,3. Kuasai HTML/CSS,2.7,94.0
+STU00616,1,1. Tambah 1 proyek dengan link publik,25.4,54.9
+STU00616,2,2. Kuasai Unity,11.1,40.6
+STU00616,3,3. Kuasai C#,10.5,40.0
+STU00617,1,1. Tambah 1 proyek dengan link publik,24.3,76.1
+STU00617,2,2. Tambah 40 jam kursus relevan,9.4,61.2
+STU00617,3,3. Kuasai User Research,8.7,60.5
+STU00618,1,1. Tambah 1 proyek dengan link publik,25.6,73.1
+STU00618,2,2. Ambil 1 magang relevan (6 bulan),8.1,55.6
+STU00618,3,3. Kuasai SIEM,6.7,54.2
+STU00619,1,1. Ambil 1 magang relevan (6 bulan),32.0,71.3
+STU00619,2,2. Tambah 1 proyek dengan link publik,24.2,63.5
+STU00619,3,3. Kuasai Unity,12.6,51.9
+STU00620,1,1. Tambah 1 proyek dengan link publik,14.1,89.4
+STU00620,2,2. Kuasai SQL,5.8,81.1
+STU00620,3,3. Ambil 1 magang relevan (6 bulan),3.1,78.4
+STU00621,1,1. Ambil 1 magang relevan (6 bulan),31.6,74.3
+STU00621,2,2. Tambah 1 proyek dengan link publik,26.6,69.3
+STU00621,3,3. Kuasai SQL,10.9,53.6
+STU00622,1,1. Tambah 1 proyek dengan link publik,24.8,73.3
+STU00622,2,2. Ambil 1 magang relevan (6 bulan),16.3,64.8
+STU00622,3,3. Kuasai C#,11.9,60.4
+STU00623,1,1. Ambil 1 magang relevan (6 bulan),32.0,59.5
+STU00623,2,2. Tambah 1 proyek dengan link publik,26.3,53.8
+STU00623,3,3. Kuasai Pandas,4.5,32.0
+STU00624,1,1. Tambah 1 proyek dengan link publik,2.8,97.7
+STU00624,2,2. Kuasai User Research,0.9,95.8
+STU00624,3,3. Ambil 1 magang relevan (6 bulan),0.8,95.7
+STU00625,1,1. Tambah 1 proyek dengan link publik,26.2,71.6
+STU00625,2,2. Kuasai Git,9.1,54.5
+STU00625,3,3. Ambil 1 magang relevan (6 bulan),8.6,54.0
+STU00626,1,1. Ambil 1 magang relevan (6 bulan),31.7,60.7
+STU00626,2,2. Tambah 1 proyek dengan link publik,25.9,54.9
+STU00626,3,3. Tambah 40 jam kursus relevan,8.4,37.4
+STU00627,1,1. Tambah 1 proyek dengan link publik,14.4,88.5
+STU00627,2,2. Tambah 40 jam kursus relevan,6.6,80.7
+STU00627,3,3. Kuasai User Research,5.8,79.9
+STU00628,1,1. Tambah 1 proyek dengan link publik,2.5,98.0
+STU00628,2,2. Ambil 1 magang relevan (6 bulan),1.9,97.4
+STU00628,3,3. Kuasai Python,1.0,96.5
+STU00629,1,1. Tambah 1 proyek dengan link publik,13.7,91.2
+STU00629,2,2. Kuasai JavaScript,7.0,84.5
+STU00629,3,3. Kuasai HTML/CSS,5.9,83.4
+STU00630,1,1. Tambah 1 proyek dengan link publik,21.0,85.1
+STU00630,2,2. Ambil 1 magang relevan (6 bulan),10.5,74.6
+STU00630,3,3. Tambah 40 jam kursus relevan,9.1,73.2
+STU00631,1,1. Ambil 1 magang relevan (6 bulan),28.2,48.3
+STU00631,2,2. Tambah 1 proyek dengan link publik,22.3,42.4
+STU00631,3,3. Kuasai Requirement Analysis,7.8,27.9
+STU00632,1,1. Tambah 1 proyek dengan link publik,24.9,75.4
+STU00632,2,2. Ambil 1 magang relevan (6 bulan),13.0,63.5
+STU00632,3,3. Kuasai HTML/CSS,9.4,59.9
+STU00633,1,1. Tambah 1 proyek dengan link publik,19.2,34.8
+STU00633,2,2. Ambil 1 magang relevan (6 bulan),12.8,28.4
+STU00633,3,3. Tambah 40 jam kursus relevan,5.8,21.4
+STU00634,1,1. Tambah 1 proyek dengan link publik,20.1,34.5
+STU00634,2,2. Kuasai C#,7.6,22.0
+STU00634,3,3. Tambah 40 jam kursus relevan,6.2,20.6
+STU00635,1,1. Tambah 1 proyek dengan link publik,9.0,95.2
+STU00635,2,2. Tambah 40 jam kursus relevan,4.3,90.5
+STU00635,3,3. Ambil 1 magang relevan (6 bulan),4.3,90.5
+STU00636,1,1. Ambil 1 magang relevan (6 bulan),30.8,55.1
+STU00636,2,2. Tambah 1 proyek dengan link publik,24.9,49.2
+STU00636,3,3. Tambah 40 jam kursus relevan,8.4,32.7
+STU00637,1,1. Tambah 1 proyek dengan link publik,25.8,75.1
+STU00637,2,2. Kuasai SQL,10.9,60.2
+STU00637,3,3. Tambah 40 jam kursus relevan,10.2,59.5
+STU00638,1,1. Tambah 1 proyek dengan link publik,4.9,97.3
+STU00638,2,2. Kuasai Flutter,2.5,94.9
+STU00638,3,3. Kuasai REST API Design,2.1,94.5
+STU00639,1,1. Ambil 1 magang relevan (6 bulan),20.2,30.3
+STU00639,2,2. Tambah 1 proyek dengan link publik,15.5,25.6
+STU00639,3,3. Kuasai Excel,3.7,13.8
+STU00640,1,1. Tambah 1 proyek dengan link publik,4.4,98.1
+STU00640,2,2. Ambil 1 magang relevan (6 bulan),1.5,95.2
+STU00640,3,3. Kuasai Agile/Scrum,1.4,95.1
+STU00641,1,1. Ambil 1 magang relevan (6 bulan),19.0,90.4
+STU00641,2,2. Tambah 1 proyek dengan link publik,16.7,88.1
+STU00641,3,3. Verifikasi Flutter,4.0,75.4
+STU00642,1,1. Ambil 1 magang relevan (6 bulan),31.7,56.7
+STU00642,2,2. Tambah 1 proyek dengan link publik,25.9,50.9
+STU00642,3,3. Kuasai Flutter,9.1,34.1
+STU00643,1,1. Tambah 1 proyek dengan link publik,5.0,97.2
+STU00643,2,2. Kuasai REST API Design,2.1,94.3
+STU00643,3,3. Kuasai Kotlin,2.1,94.3
+STU00644,1,1. Tambah 1 proyek dengan link publik,21.0,79.9
+STU00644,2,2. Kuasai Game Design,6.4,65.3
+STU00644,3,3. Verifikasi C#,5.6,64.5
+STU00645,1,1. Tambah 1 proyek dengan link publik,26.3,71.3
+STU00645,2,2. Kuasai SQL,10.9,55.9
+STU00645,3,3. Kuasai Excel,8.6,53.6
+STU00646,1,1. Tambah 1 proyek dengan link publik,25.6,73.1
+STU00646,2,2. Ambil 1 magang relevan (6 bulan),15.1,62.6
+STU00646,3,3. Kuasai Flutter,10.3,57.8
+STU00647,1,1. Tambah 1 proyek dengan link publik,12.5,90.9
+STU00647,2,2. Ambil 1 magang relevan (6 bulan),3.8,82.2
+STU00647,3,3. Tambah 40 jam kursus relevan,3.7,82.1
+STU00648,1,1. Tambah 1 proyek dengan link publik,24.3,75.3
+STU00648,2,2. Ambil 1 magang relevan (6 bulan),18.8,69.8
+STU00648,3,3. Kuasai Git,6.9,57.9
+STU00649,1,1. Tambah 1 proyek dengan link publik,26.4,66.8
+STU00649,2,2. Ambil 1 magang relevan (6 bulan),18.4,58.8
+STU00649,3,3. Kuasai User Research,8.8,49.2
+STU00650,1,1. Ambil 1 magang relevan (6 bulan),8.6,12.3
+STU00650,2,2. Tambah 1 proyek dengan link publik,6.3,10.0
+STU00650,3,3. Kuasai Python,1.8,5.5
+STU00651,1,1. Tambah 1 proyek dengan link publik,3.8,97.4
+STU00651,2,2. Ambil 1 magang relevan (6 bulan),2.2,95.8
+STU00651,3,3. Tambah 40 jam kursus relevan,0.7,94.3
+STU00652,1,1. Tambah 1 proyek dengan link publik,4.3,97.3
+STU00652,2,2. Tambah 40 jam kursus relevan,1.3,94.3
+STU00652,3,3. Verifikasi AWS,1.0,94.0
+STU00653,1,1. Tambah 1 proyek dengan link publik,20.9,84.7
+STU00653,2,2. Ambil 1 magang relevan (6 bulan),16.0,79.8
+STU00653,3,3. Kuasai REST API Design,7.5,71.3
+STU00654,1,1. Tambah 1 proyek dengan link publik,21.8,41.4
+STU00654,2,2. Kuasai Unity,8.9,28.5
+STU00654,3,3. Kuasai C#,8.4,28.0
+STU00655,1,1. Tambah 1 proyek dengan link publik,3.7,98.1
+STU00655,2,2. Kuasai React,1.6,96.0
+STU00655,3,3. Verifikasi JavaScript,1.1,95.5
+STU00656,1,1. Tambah 1 proyek dengan link publik,9.6,93.0
+STU00656,2,2. Kuasai Unity,5.9,89.3
+STU00656,3,3. Ambil 1 magang relevan (6 bulan),5.3,88.7
+STU00657,1,1. Tambah 1 proyek dengan link publik,12.7,92.8
+STU00657,2,2. Kuasai Flutter,6.0,86.1
+STU00657,3,3. Kuasai REST API Design,5.0,85.1
+STU00658,1,1. Ambil 1 magang relevan (6 bulan),11.2,16.2
+STU00658,2,2. Tambah 1 proyek dengan link publik,8.3,13.3
+STU00658,3,3. Kuasai System Design,2.1,7.1
+STU00659,1,1. Tambah 1 proyek dengan link publik,26.1,57.2
+STU00659,2,2. Ambil 1 magang relevan (6 bulan),16.3,47.4
+STU00659,3,3. Kuasai Excel,8.1,39.2
+STU00660,1,1. Tambah 1 proyek dengan link publik,24.7,78.0
+STU00660,2,2. Ambil 1 magang relevan (6 bulan),12.1,65.4
+STU00660,3,3. Kuasai SQL,8.9,62.2
+STU00661,1,1. Tambah 1 proyek dengan link publik,26.6,64.3
+STU00661,2,2. Ambil 1 magang relevan (6 bulan),18.7,56.4
+STU00661,3,3. Kuasai Prototyping,8.4,46.1
+STU00662,1,1. Tambah 1 proyek dengan link publik,15.0,90.9
+STU00662,2,2. Kuasai C#,8.0,83.9
+STU00662,3,3. Kuasai Unreal Engine,3.5,79.4
+STU00663,1,1. Ambil 1 magang relevan (6 bulan),19.0,27.8
+STU00663,2,2. Tambah 1 proyek dengan link publik,14.4,23.2
+STU00663,3,3. Kuasai Unity,5.4,14.2
+STU00664,1,1. Tambah 1 proyek dengan link publik,26.8,62.1
+STU00664,2,2. Kuasai C#,11.8,47.1
+STU00664,3,3. Tambah 40 jam kursus relevan,9.1,44.4
+STU00665,1,1. Tambah 1 proyek dengan link publik,26.5,67.3
+STU00665,2,2. Kuasai Docker,8.9,49.7
+STU00665,3,3. Kuasai Linux,7.8,48.6
+STU00666,1,1. Kuasai Requirement Analysis,0.2,99.6
+STU00666,2,2. Verifikasi Excel,0.1,99.5
+STU00666,3,3. Verifikasi Process Modeling (BPMN),0.1,99.5
+STU00667,1,1. Tambah 1 proyek dengan link publik,15.4,89.8
+STU00667,2,2. Kuasai Machine Learning,6.9,81.3
+STU00667,3,3. Ambil 1 magang relevan (6 bulan),4.0,78.4
+STU00668,1,1. Tambah 1 proyek dengan link publik,17.2,85.1
+STU00668,2,2. Ambil 1 magang relevan (6 bulan),8.9,76.8
+STU00668,3,3. Kuasai Data Analytics,4.8,72.7
+STU00669,1,1. Ambil 1 magang relevan (6 bulan),32.2,67.4
+STU00669,2,2. Tambah 1 proyek dengan link publik,26.6,61.8
+STU00669,3,3. Kuasai Audit Sistem Informasi,8.4,43.6
+STU00670,1,1. Ambil 1 magang relevan (6 bulan),0.2,99.0
+STU00670,2,2. Verifikasi Data Analytics,0.1,98.9
+STU00670,3,3. Verifikasi Jira,0.1,98.9
+STU00671,1,1. Ambil 1 magang relevan (6 bulan),31.2,55.2
+STU00671,2,2. Tambah 1 proyek dengan link publik,25.3,49.3
+STU00671,3,3. Kuasai Excel,7.2,31.2
+STU00672,1,1. Tambah 1 proyek dengan link publik,26.7,60.0
+STU00672,2,2. Ambil 1 magang relevan (6 bulan),16.6,49.9
+STU00672,3,3. Tambah 40 jam kursus relevan,9.5,42.8
+STU00673,1,1. Tambah 1 proyek dengan link publik,24.4,49.4
+STU00673,2,2. Ambil 1 magang relevan (6 bulan),14.9,39.9
+STU00673,3,3. Kuasai Unity,10.4,35.4
+STU00674,1,1. Tambah 1 proyek dengan link publik,26.3,70.9
+STU00674,2,2. Kuasai Figma,13.8,58.4
+STU00674,3,3. Tambah 40 jam kursus relevan,10.2,54.8
+STU00675,1,1. Tambah 1 proyek dengan link publik,17.2,85.3
+STU00675,2,2. Kuasai User Research,6.8,74.9
+STU00675,3,3. Ambil 1 magang relevan (6 bulan),6.0,74.1
+STU00676,1,1. Tambah 1 proyek dengan link publik,26.6,64.7
+STU00676,2,2. Ambil 1 magang relevan (6 bulan),14.0,52.1
+STU00676,3,3. Tambah 40 jam kursus relevan,8.5,46.6
+STU00677,1,1. Ambil 1 magang relevan (6 bulan),31.9,73.3
+STU00677,2,2. Tambah 1 proyek dengan link publik,26.7,68.1
+STU00677,3,3. Kuasai SQL,10.8,52.2
+STU00678,1,1. Tambah 1 proyek dengan link publik,16.4,91.0
+STU00678,2,2. Ambil 1 magang relevan (6 bulan),8.4,83.0
+STU00678,3,3. Kuasai Git,6.7,81.3
+STU00679,1,1. Tambah 1 proyek dengan link publik,25.4,52.9
+STU00679,2,2. Ambil 1 magang relevan (6 bulan),10.3,37.8
+STU00679,3,3. Tambah 40 jam kursus relevan,7.9,35.4
+STU00680,1,1. Tambah 1 proyek dengan link publik,25.6,73.9
+STU00680,2,2. Ambil 1 magang relevan (6 bulan),15.1,63.4
+STU00680,3,3. Tambah 40 jam kursus relevan,10.1,58.4
+STU00681,1,1. Tambah 1 proyek dengan link publik,14.6,91.1
+STU00681,2,2. Kuasai Cisco/CCNA,8.2,84.7
+STU00681,3,3. Ambil 1 magang relevan (6 bulan),7.5,84.0
+STU00682,1,1. Tambah 1 proyek dengan link publik,26.3,57.8
+STU00682,2,2. Ambil 1 magang relevan (6 bulan),19.2,50.7
+STU00682,3,3. Kuasai SQL,7.1,38.6
+STU00683,1,1. Tambah 1 proyek dengan link publik,3.8,97.9
+STU00683,2,2. Kuasai Figma,2.6,96.7
+STU00683,3,3. Ambil 1 magang relevan (6 bulan),1.8,95.9
+STU00684,1,1. Tambah 1 proyek dengan link publik,19.5,87.3
+STU00684,2,2. Kuasai JavaScript,9.5,77.3
+STU00684,3,3. Ambil 1 magang relevan (6 bulan),8.1,75.9
+STU00685,1,1. Tambah 1 proyek dengan link publik,1.6,99.1
+STU00685,2,2. Kuasai Design System,0.4,97.9
+STU00685,3,3. Verifikasi Usability Testing,0.3,97.8
+STU00686,1,1. Tambah 1 proyek dengan link publik,4.0,97.9
+STU00686,2,2. Kuasai REST API Design,1.7,95.6
+STU00686,3,3. Tambah 40 jam kursus relevan,1.5,95.4
+STU00687,1,1. Ambil 1 magang relevan (6 bulan),30.0,53.0
+STU00687,2,2. Tambah 1 proyek dengan link publik,24.1,47.1
+STU00687,3,3. Tambah 40 jam kursus relevan,7.9,30.9
+STU00688,1,1. Tambah 1 proyek dengan link publik,23.3,77.8
+STU00688,2,2. Tambah 40 jam kursus relevan,6.6,61.1
+STU00688,3,3. Kuasai Data Visualization,6.5,61.0
+STU00689,1,1. Tambah 1 proyek dengan link publik,26.8,62.4
+STU00689,2,2. Ambil 1 magang relevan (6 bulan),17.5,53.1
+STU00689,3,3. Kuasai Network Security,10.2,45.8
+STU00690,1,1. Ambil 1 magang relevan (6 bulan),22.6,85.0
+STU00690,2,2. Tambah 1 proyek dengan link publik,19.8,82.2
+STU00690,3,3. Tambah 40 jam kursus relevan,4.8,67.2
+STU00691,1,1. Ambil 1 magang relevan (6 bulan),10.3,14.6
+STU00691,2,2. Tambah 1 proyek dengan link publik,7.6,11.9
+STU00691,3,3. Tambah 40 jam kursus relevan,2.0,6.3
+STU00692,1,1. Tambah 1 proyek dengan link publik,24.8,74.3
+STU00692,2,2. Tambah 40 jam kursus relevan,10.0,59.5
+STU00692,3,3. Ambil 1 magang relevan (6 bulan),5.9,55.4
+STU00693,1,1. Ambil 1 magang relevan (6 bulan),12.1,17.2
+STU00693,2,2. Tambah 1 proyek dengan link publik,9.0,14.1
+STU00693,3,3. Tambah 40 jam kursus relevan,2.4,7.5
+STU00694,1,1. Tambah 1 proyek dengan link publik,16.3,87.9
+STU00694,2,2. Ambil 1 magang relevan (6 bulan),12.7,84.3
+STU00694,3,3. Tambah 40 jam kursus relevan,7.4,79.0
+STU00695,1,1. Tambah 1 proyek dengan link publik,5.2,96.6
+STU00695,2,2. Ambil 1 magang relevan (6 bulan),3.0,94.4
+STU00695,3,3. Kuasai Process Modeling (BPMN),1.8,93.2
+STU00696,1,1. Ambil 1 magang relevan (6 bulan),29.4,49.0
+STU00696,2,2. Tambah 1 proyek dengan link publik,23.5,43.1
+STU00696,3,3. Kuasai Prototyping,6.3,25.9
+STU00697,1,1. Tambah 1 proyek dengan link publik,16.4,90.5
+STU00697,2,2. Ambil 1 magang relevan (6 bulan),10.3,84.4
+STU00697,3,3. Kuasai Linux,6.1,80.2
+STU00698,1,1. Ambil 1 magang relevan (6 bulan),15.6,92.6
+STU00698,2,2. Tambah 1 proyek dengan link publik,13.9,90.9
+STU00698,3,3. Kuasai React,5.6,82.6
+STU00699,1,1. Ambil 1 magang relevan (6 bulan),31.6,57.4
+STU00699,2,2. Tambah 1 proyek dengan link publik,25.8,51.6
+STU00699,3,3. Kuasai Data Visualization,5.8,31.6
+STU00700,1,1. Ambil 1 magang relevan (6 bulan),2.8,98.6
+STU00700,2,2. Verifikasi Prototyping,0.6,96.4
+STU00700,3,3. Verifikasi Wireframing,0.5,96.3
+STU00701,1,1. Tambah 1 proyek dengan link publik,6.0,96.4
+STU00701,2,2. Verifikasi SQL,1.7,92.1
+STU00701,3,3. Kuasai Tableau,1.5,91.9
+STU00702,1,1. Tambah 1 proyek dengan link publik,26.7,58.5
+STU00702,2,2. Ambil 1 magang relevan (6 bulan),12.8,44.6
+STU00702,3,3. Kuasai Game Design,6.6,38.4
+STU00703,1,1. Tambah 1 proyek dengan link publik,18.4,32.8
+STU00703,2,2. Ambil 1 magang relevan (6 bulan),9.3,23.7
+STU00703,3,3. Kuasai Python,6.0,20.4
+STU00704,1,1. Tambah 1 proyek dengan link publik,22.5,81.4
+STU00704,2,2. Ambil 1 magang relevan (6 bulan),16.3,75.2
+STU00704,3,3. Tambah 40 jam kursus relevan,8.1,67.0
+STU00705,1,1. Ambil 1 magang relevan (6 bulan),9.8,93.2
+STU00705,2,2. Tambah 1 proyek dengan link publik,8.8,92.2
+STU00705,3,3. Tambah 40 jam kursus relevan,2.7,86.1
+STU00706,1,1. Ambil 1 magang relevan (6 bulan),15.7,23.1
+STU00706,2,2. Tambah 1 proyek dengan link publik,11.8,19.2
+STU00706,3,3. Kuasai Figma,4.7,12.1
+STU00707,1,1. Verifikasi Python,0.1,99.4
+STU00707,2,2. Verifikasi Statistika,0.1,99.4
+STU00707,3,3. Ambil 1 magang relevan (6 bulan),0.0,99.3
+STU00708,1,1. Tambah 1 proyek dengan link publik,26.5,67.5
+STU00708,2,2. Kuasai Python,10.9,51.9
+STU00708,3,3. Ambil 1 magang relevan (6 bulan),10.0,51.0
+STU00709,1,1. Ambil 1 magang relevan (6 bulan),12.8,18.5
+STU00709,2,2. Tambah 1 proyek dengan link publik,9.5,15.2
+STU00709,3,3. Kuasai Python,2.6,8.3
+STU00710,1,1. Tambah 1 proyek dengan link publik,26.4,58.2
+STU00710,2,2. Ambil 1 magang relevan (6 bulan),16.0,47.8
+STU00710,3,3. Tambah 40 jam kursus relevan,6.6,38.4
+STU00711,1,1. Tambah 1 proyek dengan link publik,19.2,84.7
+STU00711,2,2. Ambil 1 magang relevan (6 bulan),13.6,79.1
+STU00711,3,3. Kuasai Machine Learning,8.4,73.9
+STU00712,1,1. Tambah 1 proyek dengan link publik,2.7,98.4
+STU00712,2,2. Kuasai Firebase,0.8,96.5
+STU00712,3,3. Verifikasi Kotlin,0.6,96.3
+STU00713,1,1. Tambah 1 proyek dengan link publik,26.2,71.1
+STU00713,2,2. Kuasai Figma,13.8,58.7
+STU00713,3,3. Tambah 40 jam kursus relevan,10.2,55.1
+STU00714,1,1. Ambil 1 magang relevan (6 bulan),18.0,27.5
+STU00714,2,2. Tambah 1 proyek dengan link publik,13.7,23.2
+STU00714,3,3. Kuasai Python,4.2,13.7
+STU00715,1,1. Ambil 1 magang relevan (6 bulan),21.7,34.1
+STU00715,2,2. Tambah 1 proyek dengan link publik,16.7,29.1
+STU00715,3,3. Kuasai JavaScript,5.6,18.0
+STU00716,1,1. Tambah 1 proyek dengan link publik,26.5,59.8
+STU00716,2,2. Ambil 1 magang relevan (6 bulan),11.6,44.9
+STU00716,3,3. Kuasai System Design,9.0,42.3
+STU00717,1,1. Tambah 1 proyek dengan link publik,26.8,62.8
+STU00717,2,2. Ambil 1 magang relevan (6 bulan),14.5,50.5
+STU00717,3,3. Kuasai Python,10.0,46.0
+STU00718,1,1. Tambah 1 proyek dengan link publik,0.6,98.5
+STU00718,2,2. Tambah 40 jam kursus relevan,0.5,98.4
+STU00718,3,3. Verifikasi Flutter,0.4,98.3
+STU00719,1,1. Ambil 1 magang relevan (6 bulan),12.4,92.7
+STU00719,2,2. Tambah 1 proyek dengan link publik,11.1,91.4
+STU00719,3,3. Tambah 40 jam kursus relevan,4.0,84.3
+STU00720,1,1. Ambil 1 magang relevan (6 bulan),23.9,36.6
+STU00720,2,2. Tambah 1 proyek dengan link publik,18.5,31.2
+STU00720,3,3. Tambah 40 jam kursus relevan,4.8,17.5
+STU00721,1,1. Tambah 1 proyek dengan link publik,1.6,96.6
+STU00721,2,2. Kuasai SIEM,1.2,96.2
+STU00721,3,3. Kuasai Penetration Testing,1.0,96.0
+STU00722,1,1. Tambah 1 proyek dengan link publik,26.4,57.9
+STU00722,2,2. Kuasai Figma,12.9,44.4
+STU00722,3,3. Ambil 1 magang relevan (6 bulan),12.6,44.1
+STU00723,1,1. Tambah 1 proyek dengan link publik,26.4,70.9
+STU00723,2,2. Kuasai JavaScript,11.4,55.9
+STU00723,3,3. Kuasai HTML/CSS,9.4,53.9
+STU00724,1,1. Tambah 1 proyek dengan link publik,25.0,76.7
+STU00724,2,2. Kuasai SQL,10.8,62.5
+STU00724,3,3. Tambah 40 jam kursus relevan,10.1,61.8
+STU00725,1,1. Tambah 1 proyek dengan link publik,5.0,96.9
+STU00725,2,2. Ambil 1 magang relevan (6 bulan),3.5,95.4
+STU00725,3,3. Tambah 40 jam kursus relevan,2.3,94.2
+STU00726,1,1. Tambah 1 proyek dengan link publik,19.1,86.7
+STU00726,2,2. Ambil 1 magang relevan (6 bulan),9.7,77.3
+STU00726,3,3. Kuasai SQL,9.0,76.6
+STU00727,1,1. Tambah 1 proyek dengan link publik,26.7,66.6
+STU00727,2,2. Ambil 1 magang relevan (6 bulan),18.7,58.6
+STU00727,3,3. Kuasai Kubernetes,7.0,46.9
+STU00728,1,1. Tambah 1 proyek dengan link publik,3.7,97.7
+STU00728,2,2. Kuasai Product Strategy,1.6,95.6
+STU00728,3,3. Kuasai Roadmapping,1.4,95.4
+STU00729,1,1. Ambil 1 magang relevan (6 bulan),0.8,98.9
+STU00729,2,2. Tambah 40 jam kursus relevan,0.6,98.7
+STU00729,3,3. Kuasai SQL,0.6,98.7
+STU00730,1,1. Ambil 1 magang relevan (6 bulan),31.1,74.2
+STU00730,2,2. Tambah 1 proyek dengan link publik,26.3,69.4
+STU00730,3,3. Kuasai Product Strategy,7.9,51.0
+STU00731,1,1. Tambah 1 proyek dengan link publik,24.2,48.3
+STU00731,2,2. Ambil 1 magang relevan (6 bulan),11.6,35.7
+STU00731,3,3. Tambah 40 jam kursus relevan,8.0,32.1
+STU00732,1,1. Tambah 1 proyek dengan link publik,8.4,93.7
+STU00732,2,2. Kuasai Python,2.9,88.2
+STU00732,3,3. Kuasai Statistika,2.5,87.8
+STU00733,1,1. Tambah 1 proyek dengan link publik,26.6,59.0
+STU00733,2,2. Ambil 1 magang relevan (6 bulan),17.6,50.0
+STU00733,3,3. Tambah 40 jam kursus relevan,8.3,40.7
+STU00734,1,1. Tambah 1 proyek dengan link publik,24.0,79.4
+STU00734,2,2. Kuasai Cisco/CCNA,12.2,67.6
+STU00734,3,3. Kuasai Routing & Switching,11.0,66.4
+STU00735,1,1. Ambil 1 magang relevan (6 bulan),8.3,12.2
+STU00735,2,2. Tambah 1 proyek dengan link publik,6.0,9.9
+STU00735,3,3. Kuasai Unity,2.1,6.0
+STU00736,1,1. Ambil 1 magang relevan (6 bulan),1.8,99.0
+STU00736,2,2. Verifikasi Excel,0.4,97.6
+STU00736,3,3. Verifikasi Statistika,0.3,97.5
+STU00737,1,1. Tambah 1 proyek dengan link publik,26.8,64.0
+STU00737,2,2. Ambil 1 magang relevan (6 bulan),13.9,51.1
+STU00737,3,3. Kuasai Git,8.8,46.0
+STU00738,1,1. Ambil 1 magang relevan (6 bulan),19.6,29.7
+STU00738,2,2. Tambah 1 proyek dengan link publik,14.9,25.0
+STU00738,3,3. Kuasai Unity,5.6,15.7
+STU00739,1,1. Ambil 1 magang relevan (6 bulan),31.8,71.8
+STU00739,2,2. Tambah 1 proyek dengan link publik,26.7,66.7
+STU00739,3,3. Kuasai Audit Sistem Informasi,8.9,48.9
+STU00740,1,1. Tambah 1 proyek dengan link publik,21.9,82.2
+STU00740,2,2. Ambil 1 magang relevan (6 bulan),11.3,71.6
+STU00740,3,3. Kuasai Excel,8.4,68.7
+STU00741,1,1. Tambah 1 proyek dengan link publik,23.2,79.2
+STU00741,2,2. Ambil 1 magang relevan (6 bulan),14.4,70.4
+STU00741,3,3. Kuasai Machine Learning,9.7,65.7
+STU00742,1,1. Tambah 1 proyek dengan link publik,25.9,54.8
+STU00742,2,2. Kuasai Product Strategy,6.9,35.8
+STU00742,3,3. Kuasai Roadmapping,5.9,34.8
+STU00743,1,1. Tambah 1 proyek dengan link publik,26.7,61.8
+STU00743,2,2. Kuasai User Research,8.4,43.5
+STU00743,3,3. Kuasai Prototyping,8.1,43.2
+STU00744,1,1. Kuasai Agile/Scrum,0.1,99.4
+STU00744,2,2. Ambil 1 magang relevan (6 bulan),0.1,99.4
+STU00744,3,3. Verifikasi Excel,0.1,99.4
+STU00745,1,1. Ambil 1 magang relevan (6 bulan),15.2,22.6
+STU00745,2,2. Tambah 1 proyek dengan link publik,11.4,18.8
+STU00745,3,3. Kuasai Figma,4.6,12.0
+STU00746,1,1. Tambah 1 proyek dengan link publik,26.7,60.7
+STU00746,2,2. Ambil 1 magang relevan (6 bulan),13.3,47.3
+STU00746,3,3. Kuasai Unity,12.3,46.3
+STU00747,1,1. Tambah 1 proyek dengan link publik,5.3,97.3
+STU00747,2,2. Kuasai SQL,2.7,94.7
+STU00747,3,3. Kuasai Excel,2.2,94.2
+STU00748,1,1. Ambil 1 magang relevan (6 bulan),23.7,87.3
+STU00748,2,2. Tambah 1 proyek dengan link publik,20.7,84.3
+STU00748,3,3. Kuasai Node.js,4.5,68.1
+STU00749,1,1. Tambah 1 proyek dengan link publik,16.7,85.3
+STU00749,2,2. Ambil 1 magang relevan (6 bulan),13.4,82.0
+STU00749,3,3. Tambah 40 jam kursus relevan,6.7,75.3
+STU00750,1,1. Tambah 1 proyek dengan link publik,11.9,90.7
+STU00750,2,2. Ambil 1 magang relevan (6 bulan),6.0,84.8
+STU00750,3,3. Kuasai User Research,4.9,83.7
+STU00751,1,1. Tambah 1 proyek dengan link publik,0.8,98.1
+STU00751,2,2. Kuasai Product Strategy,0.7,98.0
+STU00751,3,3. Kuasai Roadmapping,0.6,97.9
+STU00752,1,1. Ambil 1 magang relevan (6 bulan),28.0,46.6
+STU00752,2,2. Tambah 1 proyek dengan link publik,22.2,40.8
+STU00752,3,3. Tambah 40 jam kursus relevan,7.1,25.7
+STU00753,1,1. Tambah 1 proyek dengan link publik,7.7,94.9
+STU00753,2,2. Tambah 40 jam kursus relevan,3.7,90.9
+STU00753,3,3. Kuasai Unreal Engine,2.0,89.2
+STU00754,1,1. Kuasai Git,0.3,99.4
+STU00754,2,2. Ambil 1 magang relevan (6 bulan),0.2,99.3
+STU00754,3,3. Tambah 40 jam kursus relevan,0.2,99.3
+STU00755,1,1. Kuasai Excel,0.5,98.9
+STU00755,2,2. Verifikasi Requirement Analysis,0.3,98.7
+STU00755,3,3. Kuasai Jira,0.3,98.7
+STU00756,1,1. Tambah 1 proyek dengan link publik,26.6,59.0
+STU00756,2,2. Kuasai Flutter,9.7,42.1
+STU00756,3,3. Tambah 40 jam kursus relevan,9.5,41.9
+STU00757,1,1. Tambah 1 proyek dengan link publik,13.8,94.8
+STU00757,2,2. Kuasai SQL,6.8,87.8
+STU00757,3,3. Kuasai Excel,5.5,86.5
+STU00758,1,1. Tambah 1 proyek dengan link publik,25.6,55.2
+STU00758,2,2. Ambil 1 magang relevan (6 bulan),10.9,40.5
+STU00758,3,3. Kuasai SQL,9.5,39.1
+STU00759,1,1. Ambil 1 magang relevan (6 bulan),26.8,45.2
+STU00759,2,2. Tambah 1 proyek dengan link publik,21.1,39.5
+STU00759,3,3. Tambah 40 jam kursus relevan,6.6,25.0
+STU00760,1,1. Tambah 1 proyek dengan link publik,26.6,69.0
+STU00760,2,2. Ambil 1 magang relevan (6 bulan),15.2,57.6
+STU00760,3,3. Kuasai Figma,13.7,56.1
+STU00761,1,1. Tambah 1 proyek dengan link publik,1.0,98.5
+STU00761,2,2. Tambah 40 jam kursus relevan,0.5,98.0
+STU00761,3,3. Kuasai Docker,0.5,98.0
+STU00762,1,1. Tambah 1 proyek dengan link publik,25.6,75.6
+STU00762,2,2. Kuasai Python,10.2,60.2
+STU00762,3,3. Kuasai Machine Learning,10.0,60.0
+STU00763,1,1. Tambah 1 proyek dengan link publik,25.3,49.7
+STU00763,2,2. Ambil 1 magang relevan (6 bulan),9.2,33.6
+STU00763,3,3. Tambah 40 jam kursus relevan,8.6,33.0
+STU00764,1,1. Ambil 1 magang relevan (6 bulan),26.3,44.1
+STU00764,2,2. Tambah 1 proyek dengan link publik,20.6,38.4
+STU00764,3,3. Kuasai SQL,6.9,24.7
+STU00765,1,1. Tambah 1 proyek dengan link publik,25.0,73.9
+STU00765,2,2. Ambil 1 magang relevan (6 bulan),9.8,58.7
+STU00765,3,3. Kuasai Data Analytics,6.1,55.0
+STU00766,1,1. Tambah 1 proyek dengan link publik,25.6,69.5
+STU00766,2,2. Ambil 1 magang relevan (6 bulan),19.6,63.5
+STU00766,3,3. Kuasai Python,7.0,50.9
+STU00767,1,1. Tambah 1 proyek dengan link publik,5.3,96.3
+STU00767,2,2. Ambil 1 magang relevan (6 bulan),2.0,93.0
+STU00767,3,3. Kuasai Python,1.9,92.9
+STU00768,1,1. Tambah 1 proyek dengan link publik,9.2,93.9
+STU00768,2,2. Ambil 1 magang relevan (6 bulan),6.9,91.6
+STU00768,3,3. Kuasai User Research,3.9,88.6
+STU00769,1,1. Ambil 1 magang relevan (6 bulan),21.8,33.4
+STU00769,2,2. Tambah 1 proyek dengan link publik,16.7,28.3
+STU00769,3,3. Tambah 40 jam kursus relevan,4.9,16.5
+STU00770,1,1. Tambah 1 proyek dengan link publik,19.2,36.2
+STU00770,2,2. Ambil 1 magang relevan (6 bulan),12.0,29.0
+STU00770,3,3. Kuasai Unity,7.6,24.6
+STU00771,1,1. Ambil 1 magang relevan (6 bulan),0.5,99.0
+STU00771,2,2. Tambah 40 jam kursus relevan,0.5,99.0
+STU00771,3,3. Verifikasi SQL,0.3,98.8
+STU00772,1,1. Ambil 1 magang relevan (6 bulan),2.0,97.5
+STU00772,2,2. Kuasai Requirement Analysis,1.5,97.0
+STU00772,3,3. Kuasai Excel,1.3,96.8
+STU00773,1,1. Tambah 1 proyek dengan link publik,18.9,85.0
+STU00773,2,2. Ambil 1 magang relevan (6 bulan),14.0,80.1
+STU00773,3,3. Tambah 40 jam kursus relevan,8.3,74.4
+STU00774,1,1. Tambah 1 proyek dengan link publik,20.5,84.4
+STU00774,2,2. Kuasai Python,9.0,72.9
+STU00774,3,3. Kuasai Machine Learning,8.8,72.7
+STU00775,1,1. Tambah 1 proyek dengan link publik,17.8,31.2
+STU00775,2,2. Ambil 1 magang relevan (6 bulan),6.4,19.8
+STU00775,3,3. Tambah 40 jam kursus relevan,5.3,18.7
+STU00776,1,1. Tambah 1 proyek dengan link publik,16.5,90.0
+STU00776,2,2. Ambil 1 magang relevan (6 bulan),11.3,84.8
+STU00776,3,3. Kuasai Node.js,3.8,77.3
+STU00777,1,1. Tambah 1 proyek dengan link publik,19.5,86.5
+STU00777,2,2. Kuasai Python,8.6,75.6
+STU00777,3,3. Ambil 1 magang relevan (6 bulan),8.4,75.4
+STU00778,1,1. Tambah 1 proyek dengan link publik,10.1,92.5
+STU00778,2,2. Kuasai Python,5.1,87.5
+STU00778,3,3. Kuasai Deep Learning,3.5,85.9
+STU00779,1,1. Tambah 1 proyek dengan link publik,18.4,32.5
+STU00779,2,2. Ambil 1 magang relevan (6 bulan),10.8,24.9
+STU00779,3,3. Kuasai C#,6.8,20.9
+STU00780,1,1. Tambah 1 proyek dengan link publik,25.4,52.1
+STU00780,2,2. Ambil 1 magang relevan (6 bulan),10.7,37.4
+STU00780,3,3. Kuasai Flutter,8.8,35.5
+STU00781,1,1. Tambah 1 proyek dengan link publik,23.2,44.3
+STU00781,2,2. Ambil 1 magang relevan (6 bulan),9.7,30.8
+STU00781,3,3. Tambah 40 jam kursus relevan,7.5,28.6
+STU00782,1,1. Tambah 1 proyek dengan link publik,23.1,76.4
+STU00782,2,2. Ambil 1 magang relevan (6 bulan),18.0,71.3
+STU00782,3,3. Kuasai Flutter,9.8,63.1
+STU00783,1,1. Tambah 1 proyek dengan link publik,26.6,68.4
+STU00783,2,2. Kuasai Figma,13.7,55.5
+STU00783,3,3. Ambil 1 magang relevan (6 bulan),12.7,54.5
+STU00784,1,1. Tambah 1 proyek dengan link publik,12.2,92.4
+STU00784,2,2. Kuasai User Research,5.1,85.3
+STU00784,3,3. Ambil 1 magang relevan (6 bulan),4.9,85.1
+STU00785,1,1. Tambah 1 proyek dengan link publik,22.7,44.0
+STU00785,2,2. Ambil 1 magang relevan (6 bulan),15.6,36.9
+STU00785,3,3. Kuasai Figma,10.3,31.6
+STU00786,1,1. Tambah 1 proyek dengan link publik,13.6,22.9
+STU00786,2,2. Ambil 1 magang relevan (6 bulan),9.0,18.3
+STU00786,3,3. Kuasai Risk Management,3.4,12.7
+STU00787,1,1. Tambah 1 proyek dengan link publik,26.7,68.2
+STU00787,2,2. Ambil 1 magang relevan (6 bulan),11.9,53.4
+STU00787,3,3. Kuasai SAP,10.8,52.3
+STU00788,1,1. Tambah 1 proyek dengan link publik,21.1,38.8
+STU00788,2,2. Ambil 1 magang relevan (6 bulan),14.3,32.0
+STU00788,3,3. Kuasai Network Security,6.9,24.6
+STU00789,1,1. Tambah 1 proyek dengan link publik,12.1,89.6
+STU00789,2,2. Kuasai Python,4.1,81.6
+STU00789,3,3. Kuasai Data Visualization,3.9,81.4
+STU00790,1,1. Tambah 1 proyek dengan link publik,9.9,92.6
+STU00790,2,2. Tambah 40 jam kursus relevan,4.7,87.4
+STU00790,3,3. Ambil 1 magang relevan (6 bulan),4.1,86.8
+STU00791,1,1. Tambah 1 proyek dengan link publik,12.2,90.1
+STU00791,2,2. Ambil 1 magang relevan (6 bulan),6.2,84.1
+STU00791,3,3. Tambah 40 jam kursus relevan,5.4,83.3
+STU00792,1,1. Tambah 1 proyek dengan link publik,25.9,71.2
+STU00792,2,2. Tambah 40 jam kursus relevan,10.2,55.5
+STU00792,3,3. Ambil 1 magang relevan (6 bulan),9.0,54.3
+STU00793,1,1. Ambil 1 magang relevan (6 bulan),12.8,18.1
+STU00793,2,2. Tambah 1 proyek dengan link publik,9.5,14.8
+STU00793,3,3. Kuasai C#,3.2,8.5
+STU00794,1,1. Tambah 1 proyek dengan link publik,20.6,84.1
+STU00794,2,2. Tambah 40 jam kursus relevan,5.4,68.9
+STU00794,3,3. Kuasai Docker,5.2,68.7
+STU00795,1,1. Ambil 1 magang relevan (6 bulan),21.4,33.4
+STU00795,2,2. Tambah 1 proyek dengan link publik,16.4,28.4
+STU00795,3,3. Kuasai JavaScript,5.5,17.5
+STU00796,1,1. Ambil 1 magang relevan (6 bulan),31.8,72.8
+STU00796,2,2. Tambah 1 proyek dengan link publik,26.7,67.7
+STU00796,3,3. Tambah 40 jam kursus relevan,10.0,51.0
+STU00797,1,1. Ambil 1 magang relevan (6 bulan),19.0,29.3
+STU00797,2,2. Tambah 1 proyek dengan link publik,14.5,24.8
+STU00797,3,3. Kuasai Docker,3.6,13.9
+STU00798,1,1. Tambah 1 proyek dengan link publik,11.7,92.0
+STU00798,2,2. Ambil 1 magang relevan (6 bulan),8.9,89.2
+STU00798,3,3. Kuasai Git,4.0,84.3
+STU00799,1,1. Tambah 1 proyek dengan link publik,25.5,53.9
+STU00799,2,2. Kuasai Figma,12.1,40.5
+STU00799,3,3. Tambah 40 jam kursus relevan,8.7,37.1
+STU00800,1,1. Tambah 1 proyek dengan link publik,19.6,83.9
+STU00800,2,2. Ambil 1 magang relevan (6 bulan),12.0,76.3
+STU00800,3,3. Kuasai Requirement Analysis,9.3,73.6
+STU00801,1,1. Ambil 1 magang relevan (6 bulan),25.8,42.7
+STU00801,2,2. Tambah 1 proyek dengan link publik,20.2,37.1
+STU00801,3,3. Kuasai SQL,6.8,23.7
+STU00802,1,1. Ambil 1 magang relevan (6 bulan),12.3,17.7
+STU00802,2,2. Tambah 1 proyek dengan link publik,9.1,14.5
+STU00802,3,3. Kuasai Unity,3.3,8.7
+STU00803,1,1. Tambah 40 jam kursus relevan,0.2,99.6
+STU00803,2,2. Kuasai Power BI,0.1,99.5
+STU00803,3,3. Verifikasi Excel,0.1,99.5
+STU00804,1,1. Ambil 1 magang relevan (6 bulan),22.2,35.5
+STU00804,2,2. Tambah 1 proyek dengan link publik,17.1,30.4
+STU00804,3,3. Kuasai SQL,5.5,18.8
+STU00805,1,1. Tambah 1 proyek dengan link publik,6.0,96.9
+STU00805,2,2. Kuasai Flutter,3.0,93.9
+STU00805,3,3. Kuasai Kotlin,2.5,93.4
+STU00806,1,1. Tambah 1 proyek dengan link publik,23.8,78.8
+STU00806,2,2. Ambil 1 magang relevan (6 bulan),14.4,69.4
+STU00806,3,3. Kuasai Risk Management,8.9,63.9
+STU00807,1,1. Ambil 1 magang relevan (6 bulan),19.0,28.9
+STU00807,2,2. Tambah 1 proyek dengan link publik,14.4,24.3
+STU00807,3,3. Kuasai Linux,3.2,13.1
+STU00808,1,1. Tambah 1 proyek dengan link publik,22.9,83.3
+STU00808,2,2. Ambil 1 magang relevan (6 bulan),17.1,77.5
+STU00808,3,3. Kuasai SQL,10.3,70.7
+STU00809,1,1. Tambah 1 proyek dengan link publik,24.6,78.7
+STU00809,2,2. Kuasai Flutter,10.2,64.3
+STU00809,3,3. Ambil 1 magang relevan (6 bulan),9.5,63.6
+STU00810,1,1. Tambah 1 proyek dengan link publik,21.8,83.8
+STU00810,2,2. Ambil 1 magang relevan (6 bulan),13.5,75.5
+STU00810,3,3. Tambah 40 jam kursus relevan,8.7,70.7
+STU00811,1,1. Ambil 1 magang relevan (6 bulan),25.9,42.8
+STU00811,2,2. Tambah 1 proyek dengan link publik,20.3,37.2
+STU00811,3,3. Kuasai SQL,6.8,23.7
+STU00812,1,1. Tambah 1 proyek dengan link publik,9.8,93.5
+STU00812,2,2. Tambah 40 jam kursus relevan,4.5,88.2
+STU00812,3,3. Verifikasi SQL,2.2,85.9
+STU00813,1,1. Ambil 1 magang relevan (6 bulan),11.2,15.6
+STU00813,2,2. Tambah 1 proyek dengan link publik,8.3,12.7
+STU00813,3,3. Kuasai Audit Sistem Informasi,1.9,6.3
+STU00814,1,1. Tambah 1 proyek dengan link publik,19.7,36.2
+STU00814,2,2. Kuasai Python,6.5,23.0
+STU00814,3,3. Kuasai Machine Learning,6.0,22.5
+STU00815,1,1. Tambah 1 proyek dengan link publik,1.9,99.0
+STU00815,2,2. Verifikasi JavaScript,0.6,97.7
+STU00815,3,3. Verifikasi HTML/CSS,0.5,97.6
+STU00816,1,1. Tambah 1 proyek dengan link publik,6.0,97.2
+STU00816,2,2. Ambil 1 magang relevan (6 bulan),3.7,94.9
+STU00816,3,3. Kuasai SQL,2.6,93.8
+STU00817,1,1. Tambah 1 proyek dengan link publik,8.5,94.2
+STU00817,2,2. Kuasai Git,2.9,88.6
+STU00817,3,3. Ambil 1 magang relevan (6 bulan),2.1,87.8
+STU00818,1,1. Ambil 1 magang relevan (6 bulan),31.5,59.7
+STU00818,2,2. Tambah 1 proyek dengan link publik,25.7,53.9
+STU00818,3,3. Kuasai HTML/CSS,8.2,36.4
+STU00819,1,1. Tambah 1 proyek dengan link publik,20.1,81.2
+STU00819,2,2. Ambil 1 magang relevan (6 bulan),12.2,73.3
+STU00819,3,3. Kuasai React,7.7,68.8
+STU00820,1,1. Tambah 1 proyek dengan link publik,25.8,54.9
+STU00820,2,2. Kuasai Flutter,9.0,38.1
+STU00820,3,3. Kuasai Git,7.9,37.0
+STU00821,1,1. Tambah 1 proyek dengan link publik,10.1,92.7
+STU00821,2,2. Ambil 1 magang relevan (6 bulan),5.5,88.1
+STU00821,3,3. Kuasai Git,3.4,86.0
+STU00822,1,1. Tambah 1 proyek dengan link publik,0.5,98.8
+STU00822,2,2. Kuasai Statistika,0.4,98.7
+STU00822,3,3. Tambah 40 jam kursus relevan,0.4,98.7
+STU00823,1,1. Tambah 1 proyek dengan link publik,20.9,39.2
+STU00823,2,2. Kuasai Unity,8.5,26.8
+STU00823,3,3. Kuasai C#,8.0,26.3
+STU00824,1,1. Tambah 1 proyek dengan link publik,20.2,83.7
+STU00824,2,2. Ambil 1 magang relevan (6 bulan),12.3,75.8
+STU00824,3,3. Kuasai Python,6.2,69.7
+STU00825,1,1. Tambah 1 proyek dengan link publik,26.3,70.6
+STU00825,2,2. Ambil 1 magang relevan (6 bulan),15.2,59.5
+STU00825,3,3. Kuasai SQL,9.0,53.3
+STU00826,1,1. Tambah 1 proyek dengan link publik,25.9,71.1
+STU00826,2,2. Ambil 1 magang relevan (6 bulan),10.0,55.2
+STU00826,3,3. Tambah 40 jam kursus relevan,5.3,50.5
+STU00827,1,1. Tambah 1 proyek dengan link publik,26.7,61.0
+STU00827,2,2. Tambah 40 jam kursus relevan,9.7,44.0
+STU00827,3,3. Kuasai Agile/Scrum,9.4,43.7
+STU00828,1,1. Tambah 1 proyek dengan link publik,2.7,98.5
+STU00828,2,2. Kuasai HTML/CSS,1.2,97.0
+STU00828,3,3. Kuasai React,1.2,97.0
+STU00829,1,1. Tambah 1 proyek dengan link publik,3.8,93.7
+STU00829,2,2. Tambah 40 jam kursus relevan,3.2,93.1
+STU00829,3,3. Kuasai Microservices,2.7,92.6
+STU00830,1,1. Tambah 1 proyek dengan link publik,26.4,67.9
+STU00830,2,2. Ambil 1 magang relevan (6 bulan),10.5,52.0
+STU00830,3,3. Kuasai REST API Design,8.4,49.9
+STU00831,1,1. Tambah 1 proyek dengan link publik,25.2,77.6
+STU00831,2,2. Ambil 1 magang relevan (6 bulan),17.9,70.3
+STU00831,3,3. Kuasai SQL,10.9,63.3
+STU00832,1,1. Tambah 1 proyek dengan link publik,23.5,80.0
+STU00832,2,2. Ambil 1 magang relevan (6 bulan),14.6,71.1
+STU00832,3,3. Kuasai JavaScript,10.9,67.4
+STU00833,1,1. Ambil 1 magang relevan (6 bulan),25.1,85.4
+STU00833,2,2. Tambah 1 proyek dengan link publik,21.8,82.1
+STU00833,3,3. Kuasai User Research,8.1,68.4
+STU00834,1,1. Tambah 1 proyek dengan link publik,15.4,90.0
+STU00834,2,2. Kuasai Figma,9.1,83.7
+STU00834,3,3. Tambah 40 jam kursus relevan,5.6,80.2
+STU00835,1,1. Tambah 1 proyek dengan link publik,6.4,97.1
+STU00835,2,2. Kuasai SQL,3.3,94.0
+STU00835,3,3. Tambah 40 jam kursus relevan,1.9,92.6
+STU00836,1,1. Tambah 1 proyek dengan link publik,7.6,95.2
+STU00836,2,2. Kuasai Agile/Scrum,3.6,91.2
+STU00836,3,3. Kuasai A/B Testing,1.9,89.5
+STU00837,1,1. Tambah 1 proyek dengan link publik,8.2,94.6
+STU00837,2,2. Kuasai Data Analytics,2.5,88.9
+STU00837,3,3. Ambil 1 magang relevan (6 bulan),1.3,87.7
+STU00838,1,1. Tambah 1 proyek dengan link publik,14.2,93.4
+STU00838,2,2. Kuasai Flutter,6.6,85.8
+STU00838,3,3. Kuasai Git,5.9,85.1
+STU00839,1,1. Tambah 1 proyek dengan link publik,17.5,88.8
+STU00839,2,2. Kuasai Docker,6.9,78.2
+STU00839,3,3. Tambah 40 jam kursus relevan,6.8,78.1
+STU00840,1,1. Tambah 1 proyek dengan link publik,24.1,76.3
+STU00840,2,2. Ambil 1 magang relevan (6 bulan),10.5,62.7
+STU00840,3,3. Tambah 40 jam kursus relevan,9.9,62.1
+STU00841,1,1. Kuasai Cisco/CCNA,0.7,99.1
+STU00841,2,2. Tambah 40 jam kursus relevan,0.4,98.8
+STU00841,3,3. Kuasai Firewall,0.3,98.7
+STU00842,1,1. Ambil 1 magang relevan (6 bulan),6.5,97.4
+STU00842,2,2. Kuasai Machine Learning,2.8,93.7
+STU00842,3,3. Kuasai Statistika,2.3,93.2
+STU00843,1,1. Tambah 1 proyek dengan link publik,22.9,77.5
+STU00843,2,2. Ambil 1 magang relevan (6 bulan),14.0,68.6
+STU00843,3,3. Kuasai User Research,8.4,63.0
+STU00844,1,1. Ambil 1 magang relevan (6 bulan),22.4,34.8
+STU00844,2,2. Tambah 1 proyek dengan link publik,17.3,29.7
+STU00844,3,3. Kuasai React,4.3,16.7
+STU00845,1,1. Tambah 1 proyek dengan link publik,25.7,53.4
+STU00845,2,2. Ambil 1 magang relevan (6 bulan),10.9,38.6
+STU00845,3,3. Tambah 40 jam kursus relevan,8.9,36.6
+STU00846,1,1. Tambah 1 proyek dengan link publik,26.8,65.0
+STU00846,2,2. Tambah 40 jam kursus relevan,9.7,47.9
+STU00846,3,3. Kuasai HTML/CSS,9.2,47.4
+STU00847,1,1. Tambah 1 proyek dengan link publik,15.4,86.9
+STU00847,2,2. Ambil 1 magang relevan (6 bulan),10.0,81.5
+STU00847,3,3. Kuasai Kotlin,5.9,77.4
+STU00848,1,1. Tambah 1 proyek dengan link publik,23.3,83.3
+STU00848,2,2. Kuasai Agile/Scrum,9.4,69.4
+STU00848,3,3. Kuasai Data Analytics,5.9,65.9
+STU00849,1,1. Tambah 1 proyek dengan link publik,24.4,70.9
+STU00849,2,2. Tambah 40 jam kursus relevan,9.3,55.8
+STU00849,3,3. Kuasai Excel,8.5,55.0
+STU00850,1,1. Ambil 1 magang relevan (6 bulan),32.1,67.0
+STU00850,2,2. Tambah 1 proyek dengan link publik,26.7,61.6
+STU00850,3,3. Tambah 40 jam kursus relevan,7.6,42.5
+STU00851,1,1. Tambah 1 proyek dengan link publik,26.3,67.1
+STU00851,2,2. Ambil 1 magang relevan (6 bulan),18.3,59.1
+STU00851,3,3. Tambah 40 jam kursus relevan,10.2,51.0
+STU00852,1,1. Tambah 1 proyek dengan link publik,26.4,70.4
+STU00852,2,2. Kuasai Cisco/CCNA,12.7,56.7
+STU00852,3,3. Kuasai Linux,7.7,51.7
+STU00853,1,1. Tambah 1 proyek dengan link publik,22.9,45.9
+STU00853,2,2. Kuasai Unity,9.5,32.5
+STU00853,3,3. Kuasai C#,9.0,32.0
+STU00854,1,1. Tambah 1 proyek dengan link publik,23.0,79.7
+STU00854,2,2. Ambil 1 magang relevan (6 bulan),10.2,66.9
+STU00854,3,3. Tambah 40 jam kursus relevan,9.6,66.3
+STU00855,1,1. Tambah 1 proyek dengan link publik,3.8,97.9
+STU00855,2,2. Ambil 1 magang relevan (6 bulan),2.4,96.5
+STU00855,3,3. Verifikasi SQL,1.1,95.2
+STU00856,1,1. Verifikasi Unity,1.1,96.2
+STU00856,2,2. Verifikasi C#,1.1,96.2
+STU00856,3,3. Kuasai Git,1.1,96.2
+STU00857,1,1. Ambil 1 magang relevan (6 bulan),32.1,69.0
+STU00857,2,2. Tambah 1 proyek dengan link publik,26.8,63.7
+STU00857,3,3. Kuasai Flutter,10.0,46.9
+STU00858,1,1. Ambil 1 magang relevan (6 bulan),31.3,56.8
+STU00858,2,2. Tambah 1 proyek dengan link publik,25.5,51.0
+STU00858,3,3. Kuasai User Research,7.5,33.0
+STU00859,1,1. Tambah 1 proyek dengan link publik,3.4,97.8
+STU00859,2,2. Kuasai Git,1.2,95.6
+STU00859,3,3. Ambil 1 magang relevan (6 bulan),1.1,95.5
+STU00860,1,1. Tambah 1 proyek dengan link publik,23.5,80.8
+STU00860,2,2. Kuasai Figma,13.0,70.3
+STU00860,3,3. Ambil 1 magang relevan (6 bulan),8.3,65.6
+STU00861,1,1. Tambah 1 proyek dengan link publik,23.7,77.6
+STU00861,2,2. Ambil 1 magang relevan (6 bulan),11.8,65.7
+STU00861,3,3. Kuasai React,8.5,62.4
+STU00862,1,1. Tambah 1 proyek dengan link publik,8.7,96.0
+STU00862,2,2. Kuasai SQL,4.5,91.8
+STU00862,3,3. Kuasai Python,3.0,90.3
+STU00863,1,1. Ambil 1 magang relevan (6 bulan),31.7,60.1
+STU00863,2,2. Tambah 1 proyek dengan link publik,26.0,54.4
+STU00863,3,3. Kuasai JavaScript,10.2,38.6
+STU00864,1,1. Tambah 1 proyek dengan link publik,19.2,33.8
+STU00864,2,2. Ambil 1 magang relevan (6 bulan),12.1,26.7
+STU00864,3,3. Kuasai Machine Learning,5.9,20.5
+STU00865,1,1. Tambah 1 proyek dengan link publik,20.5,83.2
+STU00865,2,2. Kuasai Unity,10.9,73.6
+STU00865,3,3. Ambil 1 magang relevan (6 bulan),5.4,68.1
+STU00866,1,1. Ambil 1 magang relevan (6 bulan),27.6,87.9
+STU00866,2,2. Tambah 1 proyek dengan link publik,23.8,84.1
+STU00866,3,3. Kuasai SQL,10.5,70.8
+STU00867,1,1. Ambil 1 magang relevan (6 bulan),27.0,46.0
+STU00867,2,2. Tambah 1 proyek dengan link publik,21.2,40.2
+STU00867,3,3. Kuasai SQL,7.2,26.2
+STU00868,1,1. Ambil 1 magang relevan (6 bulan),25.5,39.7
+STU00868,2,2. Tambah 1 proyek dengan link publik,19.9,34.1
+STU00868,3,3. Tambah 40 jam kursus relevan,5.0,19.2
+STU00869,1,1. Ambil 1 magang relevan (6 bulan),14.3,21.2
+STU00869,2,2. Tambah 1 proyek dengan link publik,10.7,17.6
+STU00869,3,3. Kuasai Agile/Scrum,2.9,9.8
+STU00870,1,1. Tambah 1 proyek dengan link publik,26.0,69.2
+STU00870,2,2. Kuasai Game Design,7.0,50.2
+STU00870,3,3. Tambah 40 jam kursus relevan,6.5,49.7
+STU00871,1,1. Tambah 1 proyek dengan link publik,26.7,63.0
+STU00871,2,2. Kuasai Agile/Scrum,9.3,45.6
+STU00871,3,3. Kuasai Product Strategy,7.4,43.7
+STU00872,1,1. Tambah 1 proyek dengan link publik,26.8,64.7
+STU00872,2,2. Ambil 1 magang relevan (6 bulan),17.1,55.0
+STU00872,3,3. Kuasai SQL,10.7,48.6
+STU00873,1,1. Tambah 1 proyek dengan link publik,21.9,82.6
+STU00873,2,2. Ambil 1 magang relevan (6 bulan),13.9,74.6
+STU00873,3,3. Kuasai Roadmapping,6.4,67.1
+STU00874,1,1. Tambah 1 proyek dengan link publik,26.2,56.3
+STU00874,2,2. Ambil 1 magang relevan (6 bulan),10.9,41.0
+STU00874,3,3. Kuasai Deep Learning,6.4,36.5
+STU00875,1,1. Ambil 1 magang relevan (6 bulan),32.0,61.4
+STU00875,2,2. Tambah 1 proyek dengan link publik,26.4,55.8
+STU00875,3,3. Kuasai Wireframing,6.2,35.6
+STU00876,1,1. Tambah 1 proyek dengan link publik,26.7,61.5
+STU00876,2,2. Ambil 1 magang relevan (6 bulan),13.9,48.7
+STU00876,3,3. Kuasai Python,9.7,44.5
+STU00877,1,1. Tambah 1 proyek dengan link publik,8.8,92.7
+STU00877,2,2. Kuasai Game Design,3.1,87.0
+STU00877,3,3. Tambah 40 jam kursus relevan,2.6,86.5
+STU00878,1,1. Tambah 1 proyek dengan link publik,26.5,69.1
+STU00878,2,2. Ambil 1 magang relevan (6 bulan),15.2,57.8
+STU00878,3,3. Kuasai JavaScript,11.4,54.0
+STU00879,1,1. Ambil 1 magang relevan (6 bulan),31.1,58.2
+STU00879,2,2. Tambah 1 proyek dengan link publik,25.2,52.3
+STU00879,3,3. Kuasai Docker,4.6,31.7
+STU00880,1,1. Tambah 1 proyek dengan link publik,4.1,97.7
+STU00880,2,2. Kuasai Git,1.5,95.1
+STU00880,3,3. Kuasai Docker,1.2,94.8
+STU00881,1,1. Tambah 1 proyek dengan link publik,24.5,72.2
+STU00881,2,2. Ambil 1 magang relevan (6 bulan),11.3,59.0
+STU00881,3,3. Kuasai Python,7.0,54.7
+STU00882,1,1. Tambah 1 proyek dengan link publik,3.3,97.8
+STU00882,2,2. Kuasai HTML/CSS,1.5,96.0
+STU00882,3,3. Ambil 1 magang relevan (6 bulan),1.5,96.0
+STU00883,1,1. Tambah 1 proyek dengan link publik,14.2,91.0
+STU00883,2,2. Ambil 1 magang relevan (6 bulan),8.5,85.3
+STU00883,3,3. Tambah 40 jam kursus relevan,6.5,83.3
+STU00884,1,1. Tambah 1 proyek dengan link publik,26.1,72.2
+STU00884,2,2. Ambil 1 magang relevan (6 bulan),17.7,63.8
+STU00884,3,3. Kuasai Deep Learning,7.2,53.3
+STU00885,1,1. Ambil 1 magang relevan (6 bulan),31.0,52.9
+STU00885,2,2. Tambah 1 proyek dengan link publik,25.1,47.0
+STU00885,3,3. Kuasai User Research,7.3,29.2
+STU00886,1,1. Tambah 1 proyek dengan link publik,19.9,82.8
+STU00886,2,2. Ambil 1 magang relevan (6 bulan),11.4,74.3
+STU00886,3,3. Kuasai Routing & Switching,9.7,72.6
+STU00887,1,1. Ambil 1 magang relevan (6 bulan),13.4,20.1
+STU00887,2,2. Tambah 1 proyek dengan link publik,10.0,16.7
+STU00887,3,3. Kuasai Flutter,2.8,9.5
+STU00888,1,1. Tambah 1 proyek dengan link publik,8.4,94.0
+STU00888,2,2. Ambil 1 magang relevan (6 bulan),4.3,89.9
+STU00888,3,3. Kuasai User Research,3.6,89.2
+STU00889,1,1. Tambah 1 proyek dengan link publik,4.5,97.2
+STU00889,2,2. Ambil 1 magang relevan (6 bulan),2.8,95.5
+STU00889,3,3. Verifikasi Figma,1.7,94.4
+STU00890,1,1. Tambah 1 proyek dengan link publik,23.9,77.1
+STU00890,2,2. Ambil 1 magang relevan (6 bulan),11.9,65.1
+STU00890,3,3. Kuasai SQL,8.7,61.9
+STU00891,1,1. Tambah 1 proyek dengan link publik,26.7,66.9
+STU00891,2,2. Tambah 40 jam kursus relevan,10.0,50.2
+STU00891,3,3. Kuasai Docker,8.7,48.9
+STU00892,1,1. Tambah 1 proyek dengan link publik,11.1,93.7
+STU00892,2,2. Kuasai Machine Learning,5.1,87.7
+STU00892,3,3. Kuasai SQL,4.2,86.8
+STU00893,1,1. Tambah 1 proyek dengan link publik,23.9,46.1
+STU00893,2,2. Ambil 1 magang relevan (6 bulan),12.3,34.5
+STU00893,3,3. Tambah 40 jam kursus relevan,7.8,30.0
+STU00894,1,1. Tambah 1 proyek dengan link publik,14.3,89.5
+STU00894,2,2. Kuasai Excel,5.7,80.9
+STU00894,3,3. Kuasai Data Visualization,4.6,79.8
+STU00895,1,1. Tambah 1 proyek dengan link publik,8.9,96.6
+STU00895,2,2. Kuasai Flutter,4.3,92.0
+STU00895,3,3. Kuasai REST API Design,3.6,91.3
+STU00896,1,1. Ambil 1 magang relevan (6 bulan),18.7,28.7
+STU00896,2,2. Tambah 1 proyek dengan link publik,14.2,24.2
+STU00896,3,3. Kuasai JavaScript,4.7,14.7
+STU00897,1,1. Tambah 1 proyek dengan link publik,26.6,70.1
+STU00897,2,2. Ambil 1 magang relevan (6 bulan),14.7,58.2
+STU00897,3,3. Kuasai Flutter,10.3,53.8
+STU00898,1,1. Ambil 1 magang relevan (6 bulan),27.0,83.1
+STU00898,2,2. Tambah 1 proyek dengan link publik,23.4,79.5
+STU00898,3,3. Kuasai User Research,8.5,64.6
+STU00899,1,1. Ambil 1 magang relevan (6 bulan),19.1,29.4
+STU00899,2,2. Tambah 1 proyek dengan link publik,14.5,24.8
+STU00899,3,3. Kuasai JavaScript,4.8,15.1
+STU00900,1,1. Ambil 1 magang relevan (6 bulan),27.1,45.8
+STU00900,2,2. Tambah 1 proyek dengan link publik,21.4,40.1
+STU00900,3,3. Kuasai JavaScript,7.6,26.3
+STU00901,1,1. Ambil 1 magang relevan (6 bulan),15.8,24.3
+STU00901,2,2. Tambah 1 proyek dengan link publik,11.9,20.4
+STU00901,3,3. Kuasai Unity,4.4,12.9
+STU00902,1,1. Ambil 1 magang relevan (6 bulan),19.0,29.2
+STU00902,2,2. Tambah 1 proyek dengan link publik,14.4,24.6
+STU00902,3,3. Kuasai Docker,3.6,13.8
+STU00903,1,1. Tambah 1 proyek dengan link publik,22.9,81.1
+STU00903,2,2. Ambil 1 magang relevan (6 bulan),14.5,72.7
+STU00903,3,3. Kuasai SQL,8.5,66.7
+STU00904,1,1. Kuasai Flutter,0.7,98.6
+STU00904,2,2. Tambah 1 proyek dengan link publik,0.6,98.5
+STU00904,3,3. Verifikasi Git,0.4,98.3
+STU00905,1,1. Tambah 1 proyek dengan link publik,4.4,97.2
+STU00905,2,2. Tambah 40 jam kursus relevan,1.8,94.6
+STU00905,3,3. Kuasai Git,1.6,94.4
+STU00906,1,1. Ambil 1 magang relevan (6 bulan),24.7,41.1
+STU00906,2,2. Tambah 1 proyek dengan link publik,19.2,35.6
+STU00906,3,3. Kuasai SQL,6.3,22.7
+STU00907,1,1. Tambah 1 proyek dengan link publik,4.0,97.6
+STU00907,2,2. Ambil 1 magang relevan (6 bulan),2.4,96.0
+STU00907,3,3. Kuasai Power BI,1.1,94.7
+STU00908,1,1. Tambah 1 proyek dengan link publik,5.7,97.1
+STU00908,2,2. Ambil 1 magang relevan (6 bulan),4.4,95.8
+STU00908,3,3. Kuasai JavaScript,3.3,94.7
+STU00909,1,1. Tambah 1 proyek dengan link publik,18.1,85.6
+STU00909,2,2. Ambil 1 magang relevan (6 bulan),12.8,80.3
+STU00909,3,3. Kuasai HTML/CSS,7.5,75.0
+STU00910,1,1. Tambah 1 proyek dengan link publik,18.4,91.3
+STU00910,2,2. Kuasai SQL,8.7,81.6
+STU00910,3,3. Tambah 40 jam kursus relevan,6.7,79.6
+STU00911,1,1. Tambah 1 proyek dengan link publik,10.7,94.2
+STU00911,2,2. Kuasai Figma,6.5,90.0
+STU00911,3,3. Kuasai User Research,4.5,88.0
+STU00912,1,1. Tambah 1 proyek dengan link publik,7.5,96.6
+STU00912,2,2. Ambil 1 magang relevan (6 bulan),5.5,94.6
+STU00912,3,3. Kuasai SQL,3.2,92.3
+STU00913,1,1. Tambah 1 proyek dengan link publik,8.9,95.4
+STU00913,2,2. Kuasai Docker,2.6,89.1
+STU00913,3,3. Kuasai Golang,2.0,88.5
+STU00914,1,1. Ambil 1 magang relevan (6 bulan),26.6,42.6
+STU00914,2,2. Tambah 1 proyek dengan link publik,20.9,36.9
+STU00914,3,3. Kuasai Unity,8.4,24.4
+STU00915,1,1. Ambil 1 magang relevan (6 bulan),14.3,21.3
+STU00915,2,2. Tambah 1 proyek dengan link publik,10.7,17.7
+STU00915,3,3. Kuasai Figma,4.3,11.3
+STU00916,1,1. Ambil 1 magang relevan (6 bulan),22.2,34.6
+STU00916,2,2. Tambah 1 proyek dengan link publik,17.1,29.5
+STU00916,3,3. Kuasai Docker,4.3,16.7
+STU00917,1,1. Ambil 1 magang relevan (6 bulan),1.1,98.7
+STU00917,2,2. Tambah 1 proyek dengan link publik,0.8,98.4
+STU00917,3,3. Kuasai Excel,0.7,98.3
+STU00918,1,1. Ambil 1 magang relevan (6 bulan),31.9,68.5
+STU00918,2,2. Tambah 1 proyek dengan link publik,26.7,63.3
+STU00918,3,3. Tambah 40 jam kursus relevan,10.0,46.6
+STU00919,1,1. Ambil 1 magang relevan (6 bulan),15.0,22.2
+STU00919,2,2. Tambah 1 proyek dengan link publik,11.3,18.5
+STU00919,3,3. Kuasai Excel,2.8,10.0
+STU00920,1,1. Tambah 1 proyek dengan link publik,6.2,97.3
+STU00920,2,2. Kuasai SQL,3.2,94.3
+STU00920,3,3. Kuasai Python,2.2,93.3
+STU00921,1,1. Ambil 1 magang relevan (6 bulan),18.2,27.8
+STU00921,2,2. Tambah 1 proyek dengan link publik,13.8,23.4
+STU00921,3,3. Kuasai SQL,4.3,13.9
+STU00922,1,1. Tambah 1 proyek dengan link publik,22.4,79.6
+STU00922,2,2. Ambil 1 magang relevan (6 bulan),10.6,67.8
+STU00922,3,3. Kuasai React,8.2,65.4
+STU00923,1,1. Tambah 1 proyek dengan link publik,0.6,99.2
+STU00923,2,2. Kuasai HTML/CSS,0.5,99.1
+STU00923,3,3. Verifikasi JavaScript,0.3,98.9
+STU00924,1,1. Ambil 1 magang relevan (6 bulan),27.2,44.2
+STU00924,2,2. Tambah 1 proyek dengan link publik,21.5,38.5
+STU00924,3,3. Kuasai HTML/CSS,6.2,23.2
+STU00925,1,1. Tambah 1 proyek dengan link publik,12.6,21.4
+STU00925,2,2. Kuasai Unity,4.6,13.4
+STU00925,3,3. Kuasai C#,4.4,13.2
+STU00926,1,1. Ambil 1 magang relevan (6 bulan),8.9,95.9
+STU00926,2,2. Tambah 1 proyek dengan link publik,7.5,94.5
+STU00926,3,3. Kuasai Excel,3.3,90.3
+STU00927,1,1. Ambil 1 magang relevan (6 bulan),16.5,24.8
+STU00927,2,2. Tambah 1 proyek dengan link publik,12.4,20.7
+STU00927,3,3. Kuasai Unity,4.6,12.9
+STU00928,1,1. Ambil 1 magang relevan (6 bulan),22.4,35.5
+STU00928,2,2. Tambah 1 proyek dengan link publik,17.3,30.4
+STU00928,3,3. Kuasai SQL,5.6,18.7
+STU00929,1,1. Tambah 1 proyek dengan link publik,24.7,50.1
+STU00929,2,2. Ambil 1 magang relevan (6 bulan),17.6,43.0
+STU00929,3,3. Kuasai CI/CD,5.8,31.2
+STU00930,1,1. Ambil 1 magang relevan (6 bulan),30.1,53.6
+STU00930,2,2. Tambah 1 proyek dengan link publik,24.2,47.7
+STU00930,3,3. Tambah 40 jam kursus relevan,8.0,31.5
+STU00931,1,1. Ambil 1 magang relevan (6 bulan),18.1,27.1
+STU00931,2,2. Tambah 1 proyek dengan link publik,13.7,22.7
+STU00931,3,3. Kuasai Python,3.9,12.9
+STU00932,1,1. Tambah 1 proyek dengan link publik,23.8,46.2
+STU00932,2,2. Ambil 1 magang relevan (6 bulan),13.0,35.4
+STU00932,3,3. Tambah 40 jam kursus relevan,5.9,28.3
+STU00933,1,1. Ambil 1 magang relevan (6 bulan),31.4,56.5
+STU00933,2,2. Tambah 1 proyek dengan link publik,25.5,50.6
+STU00933,3,3. Kuasai User Research,7.5,32.6
+STU00934,1,1. Tambah 1 proyek dengan link publik,8.4,94.7
+STU00934,2,2. Ambil 1 magang relevan (6 bulan),6.6,92.9
+STU00934,3,3. Kuasai Data Visualization,2.8,89.1
+STU00935,1,1. Tambah 1 proyek dengan link publik,2.3,95.6
+STU00935,2,2. Tambah 40 jam kursus relevan,1.8,95.1
+STU00935,3,3. Ambil 1 magang relevan (6 bulan),1.2,94.5
+STU00936,1,1. Tambah 1 proyek dengan link publik,8.5,94.1
+STU00936,2,2. Tambah 40 jam kursus relevan,3.8,89.4
+STU00936,3,3. Kuasai User Research,3.6,89.2
+STU00937,1,1. Tambah 1 proyek dengan link publik,25.3,53.4
+STU00937,2,2. Ambil 1 magang relevan (6 bulan),16.2,44.3
+STU00937,3,3. Kuasai SQL,7.5,35.6
+STU00938,1,1. Ambil 1 magang relevan (6 bulan),9.7,13.8
+STU00938,2,2. Tambah 1 proyek dengan link publik,7.1,11.2
+STU00938,3,3. Tambah 40 jam kursus relevan,1.9,6.0
+STU00939,1,1. Tambah 1 proyek dengan link publik,7.4,94.7
+STU00939,2,2. Tambah 40 jam kursus relevan,1.9,89.2
+STU00939,3,3. Ambil 1 magang relevan (6 bulan),1.8,89.1
+STU00940,1,1. Tambah 1 proyek dengan link publik,3.1,97.9
+STU00940,2,2. Kuasai Machine Learning,1.6,96.4
+STU00940,3,3. Tambah 40 jam kursus relevan,1.6,96.4
+STU00941,1,1. Tambah 1 proyek dengan link publik,26.2,71.0
+STU00941,2,2. Kuasai C#,12.2,57.0
+STU00941,3,3. Tambah 40 jam kursus relevan,10.2,55.0
+STU00942,1,1. Tambah 1 proyek dengan link publik,26.8,65.6
+STU00942,2,2. Ambil 1 magang relevan (6 bulan),19.5,58.3
+STU00942,3,3. Kuasai Figma,13.5,52.3
+STU00943,1,1. Ambil 1 magang relevan (6 bulan),21.4,32.4
+STU00943,2,2. Tambah 1 proyek dengan link publik,16.4,27.4
+STU00943,3,3. Tambah 40 jam kursus relevan,4.8,15.8
+STU00944,1,1. Ambil 1 magang relevan (6 bulan),28.1,81.7
+STU00944,2,2. Tambah 1 proyek dengan link publik,24.2,77.8
+STU00944,3,3. Kuasai Python,6.9,60.5
+STU00945,1,1. Tambah 1 proyek dengan link publik,4.3,97.6
+STU00945,2,2. Kuasai React,1.9,95.2
+STU00945,3,3. Verifikasi JavaScript,1.3,94.6
+STU00946,1,1. Tambah 1 proyek dengan link publik,20.7,85.6
+STU00946,2,2. Ambil 1 magang relevan (6 bulan),8.0,72.9
+STU00946,3,3. Kuasai Excel,7.7,72.6
+STU00947,1,1. Ambil 1 magang relevan (6 bulan),14.4,21.1
+STU00947,2,2. Tambah 1 proyek dengan link publik,10.8,17.5
+STU00947,3,3. Kuasai System Design,2.8,9.5
+STU00948,1,1. Tambah 1 proyek dengan link publik,25.9,69.8
+STU00948,2,2. Ambil 1 magang relevan (6 bulan),19.1,63.0
+STU00948,3,3. Kuasai Statistika,7.8,51.7
+STU00949,1,1. Tambah 1 proyek dengan link publik,26.4,69.4
+STU00949,2,2. Kuasai Figma,13.8,56.8
+STU00949,3,3. Tambah 40 jam kursus relevan,10.1,53.1
+STU00950,1,1. Tambah 1 proyek dengan link publik,5.7,97.3
+STU00950,2,2. Kuasai Linux,2.2,93.8
+STU00950,3,3. Kuasai CI/CD,2.1,93.7
+STU00951,1,1. Ambil 1 magang relevan (6 bulan),32.2,64.1
+STU00951,2,2. Tambah 1 proyek dengan link publik,26.7,58.6
+STU00951,3,3. Tambah 40 jam kursus relevan,9.6,41.5
+STU00952,1,1. Tambah 1 proyek dengan link publik,23.4,80.2
+STU00952,2,2. Tambah 40 jam kursus relevan,9.7,66.5
+STU00952,3,3. Ambil 1 magang relevan (6 bulan),7.5,64.3
+STU00953,1,1. Ambil 1 magang relevan (6 bulan),15.7,23.6
+STU00953,2,2. Tambah 1 proyek dengan link publik,11.8,19.7
+STU00953,3,3. Kuasai Cisco/CCNA,4.3,12.2
+STU00954,1,1. Tambah 1 proyek dengan link publik,26.2,59.1
+STU00954,2,2. Ambil 1 magang relevan (6 bulan),17.4,50.3
+STU00954,3,3. Kuasai SQL,10.0,42.9
+STU00955,1,1. Tambah 1 proyek dengan link publik,7.3,93.3
+STU00955,2,2. Ambil 1 magang relevan (6 bulan),2.7,88.7
+STU00955,3,3. Kuasai Python,2.6,88.6
+STU00956,1,1. Tambah 1 proyek dengan link publik,0.5,99.1
+STU00956,2,2. Ambil 1 magang relevan (6 bulan),0.4,99.0
+STU00956,3,3. Tambah 40 jam kursus relevan,0.2,98.8
+STU00957,1,1. Tambah 1 proyek dengan link publik,14.8,89.1
+STU00957,2,2. Kuasai Roadmapping,4.7,79.0
+STU00957,3,3. Ambil 1 magang relevan (6 bulan),4.1,78.4
+STU00958,1,1. Ambil 1 magang relevan (6 bulan),25.0,41.8
+STU00958,2,2. Tambah 1 proyek dengan link publik,19.5,36.3
+STU00958,3,3. Kuasai Network Security,6.2,23.0
+STU00959,1,1. Ambil 1 magang relevan (6 bulan),29.0,48.3
+STU00959,2,2. Tambah 1 proyek dengan link publik,23.2,42.5
+STU00959,3,3. Tambah 40 jam kursus relevan,7.0,26.3
+STU00960,1,1. Ambil 1 magang relevan (6 bulan),20.9,32.3
+STU00960,2,2. Tambah 1 proyek dengan link publik,16.0,27.4
+STU00960,3,3. Kuasai SQL,5.1,16.5
+STU00961,1,1. Ambil 1 magang relevan (6 bulan),23.7,36.5
+STU00961,2,2. Tambah 1 proyek dengan link publik,18.4,31.2
+STU00961,3,3. Kuasai Requirement Analysis,6.1,18.9
+STU00962,1,1. Tambah 1 proyek dengan link publik,4.6,97.6
+STU00962,2,2. Ambil 1 magang relevan (6 bulan),1.7,94.7
+STU00962,3,3. Verifikasi SQL,1.1,94.1
+STU00963,1,1. Tambah 1 proyek dengan link publik,21.2,83.3
+STU00963,2,2. Ambil 1 magang relevan (6 bulan),14.9,77.0
+STU00963,3,3. Verifikasi JavaScript,5.3,67.4
+STU00964,1,1. Tambah 1 proyek dengan link publik,26.7,66.9
+STU00964,2,2. Ambil 1 magang relevan (6 bulan),18.3,58.5
+STU00964,3,3. Kuasai Figma,13.6,53.8
+STU00965,1,1. Tambah 1 proyek dengan link publik,24.7,75.5
+STU00965,2,2. Ambil 1 magang relevan (6 bulan),11.7,62.5
+STU00965,3,3. Kuasai User Research,8.8,59.6
+STU00966,1,1. Ambil 1 magang relevan (6 bulan),30.8,56.8
+STU00966,2,2. Tambah 1 proyek dengan link publik,24.9,50.9
+STU00966,3,3. Kuasai Flutter,8.5,34.5
+STU00967,1,1. Tambah 1 proyek dengan link publik,14.4,90.1
+STU00967,2,2. Ambil 1 magang relevan (6 bulan),6.0,81.7
+STU00967,3,3. Kuasai Docker,5.9,81.6
+STU00968,1,1. Tambah 1 proyek dengan link publik,11.9,91.9
+STU00968,2,2. Ambil 1 magang relevan (6 bulan),5.0,85.0
+STU00968,3,3. Tambah 40 jam kursus relevan,4.7,84.7
+STU00969,1,1. Ambil 1 magang relevan (6 bulan),26.1,43.0
+STU00969,2,2. Tambah 1 proyek dengan link publik,20.5,37.4
+STU00969,3,3. Tambah 40 jam kursus relevan,6.3,23.2
+STU00970,1,1. Tambah 1 proyek dengan link publik,13.0,92.1
+STU00970,2,2. Ambil 1 magang relevan (6 bulan),9.6,88.7
+STU00970,3,3. Kuasai Git,4.3,83.4
+STU00971,1,1. Tambah 1 proyek dengan link publik,7.8,97.6
+STU00971,2,2. Ambil 1 magang relevan (6 bulan),6.5,96.3
+STU00971,3,3. Kuasai SQL,4.2,94.0
+STU00972,1,1. Verifikasi SQL,0.1,99.7
+STU00972,2,2. Kuasai Power BI,0.1,99.7
+STU00972,3,3. Verifikasi Data Visualization,0.1,99.7
+STU00973,1,1. Tambah 1 proyek dengan link publik,12.3,90.5
+STU00973,2,2. Kuasai Flutter,5.8,84.0
+STU00973,3,3. Kuasai Git,5.2,83.4
+STU00974,1,1. Tambah 1 proyek dengan link publik,24.2,77.9
+STU00974,2,2. Tambah 40 jam kursus relevan,9.9,63.6
+STU00974,3,3. Kuasai Docker,8.7,62.4
+STU00975,1,1. Kuasai React,0.5,98.6
+STU00975,2,2. Ambil 1 magang relevan (6 bulan),0.5,98.6
+STU00975,3,3. Tambah 40 jam kursus relevan,0.1,98.2
+STU00976,1,1. Ambil 1 magang relevan (6 bulan),16.7,25.1
+STU00976,2,2. Tambah 1 proyek dengan link publik,12.6,21.0
+STU00976,3,3. Kuasai Figma,5.1,13.5
+STU00977,1,1. Verifikasi HTML/CSS,0.1,99.7
+STU00977,2,2. Kuasai REST API Design,0.1,99.7
+STU00977,3,3. Tambah 40 jam kursus relevan,0.1,99.7
+STU00978,1,1. Tambah 1 proyek dengan link publik,16.2,84.8
+STU00978,2,2. Tambah 40 jam kursus relevan,7.3,75.9
+STU00978,3,3. Kuasai Unreal Engine,3.8,72.4
+STU00979,1,1. Tambah 1 proyek dengan link publik,5.9,96.1
+STU00979,2,2. Kuasai HTML/CSS,2.7,92.9
+STU00979,3,3. Tambah 40 jam kursus relevan,2.4,92.6
+STU00980,1,1. Ambil 1 magang relevan (6 bulan),25.8,43.2
+STU00980,2,2. Tambah 1 proyek dengan link publik,20.2,37.6
+STU00980,3,3. Kuasai JavaScript,7.1,24.5
+STU00981,1,1. Tambah 1 proyek dengan link publik,2.9,97.7
+STU00981,2,2. Kuasai Prototyping,1.2,96.0
+STU00981,3,3. Kuasai Usability Testing,0.9,95.7
+STU00982,1,1. Tambah 1 proyek dengan link publik,5.9,97.2
+STU00982,2,2. Kuasai Linux,2.4,93.7
+STU00982,3,3. Kuasai Incident Response,1.7,93.0
+STU00983,1,1. Ambil 1 magang relevan (6 bulan),31.9,68.4
+STU00983,2,2. Tambah 1 proyek dengan link publik,26.7,63.2
+STU00983,3,3. Kuasai Excel,8.4,44.9
+STU00984,1,1. Tambah 1 proyek dengan link publik,24.3,77.2
+STU00984,2,2. Ambil 1 magang relevan (6 bulan),12.8,65.7
+STU00984,3,3. Kuasai C#,11.8,64.7
+STU00985,1,1. Tambah 1 proyek dengan link publik,10.1,95.1
+STU00985,2,2. Kuasai REST API Design,4.0,89.0
+STU00985,3,3. Tambah 40 jam kursus relevan,3.6,88.6
+STU00986,1,1. Tambah 1 proyek dengan link publik,24.9,75.2
+STU00986,2,2. Ambil 1 magang relevan (6 bulan),13.4,63.7
+STU00986,3,3. Kuasai Flutter,10.2,60.5
+STU00987,1,1. Ambil 1 magang relevan (6 bulan),11.9,17.5
+STU00987,2,2. Tambah 1 proyek dengan link publik,8.8,14.4
+STU00987,3,3. Kuasai Unity,3.2,8.8
+STU00988,1,1. Tambah 1 proyek dengan link publik,26.7,60.0
+STU00988,2,2. Ambil 1 magang relevan (6 bulan),11.0,44.3
+STU00988,3,3. Tambah 40 jam kursus relevan,9.6,42.9
+STU00989,1,1. Tambah 1 proyek dengan link publik,22.5,81.0
+STU00989,2,2. Kuasai Python,9.6,68.1
+STU00989,3,3. Kuasai SQL,7.6,66.1
+STU00990,1,1. Tambah 1 proyek dengan link publik,22.8,43.9
+STU00990,2,2. Ambil 1 magang relevan (6 bulan),11.1,32.2
+STU00990,3,3. Kuasai Figma,10.3,31.4
+STU00991,1,1. Tambah 1 proyek dengan link publik,21.3,84.7
+STU00991,2,2. Kuasai SQL,7.2,70.6
+STU00991,3,3. Tambah 40 jam kursus relevan,6.3,69.7
+STU00992,1,1. Tambah 1 proyek dengan link publik,21.1,82.1
+STU00992,2,2. Ambil 1 magang relevan (6 bulan),14.4,75.4
+STU00992,3,3. Kuasai SAP,9.7,70.7
+STU00993,1,1. Tambah 1 proyek dengan link publik,23.8,77.5
+STU00993,2,2. Kuasai Docker,8.6,62.3
+STU00993,3,3. Ambil 1 magang relevan (6 bulan),8.3,62.0
+STU00994,1,1. Tambah 1 proyek dengan link publik,26.8,62.7
+STU00994,2,2. Ambil 1 magang relevan (6 bulan),19.5,55.4
+STU00994,3,3. Kuasai Unity,12.4,48.3
+STU00995,1,1. Tambah 1 proyek dengan link publik,19.2,83.9
+STU00995,2,2. Ambil 1 magang relevan (6 bulan),9.8,74.5
+STU00995,3,3. Kuasai Agile/Scrum,8.2,72.9
+STU00996,1,1. Ambil 1 magang relevan (6 bulan),30.4,52.9
+STU00996,2,2. Tambah 1 proyek dengan link publik,24.5,47.0
+STU00996,3,3. Kuasai Penetration Testing,4.4,26.9
+STU00997,1,1. Tambah 1 proyek dengan link publik,24.8,75.6
+STU00997,2,2. Kuasai HTML/CSS,9.3,60.1
+STU00997,3,3. Kuasai React,8.7,59.5
+STU00998,1,1. Ambil 1 magang relevan (6 bulan),12.4,93.3
+STU00998,2,2. Tambah 1 proyek dengan link publik,10.3,91.2
+STU00998,3,3. Tambah 40 jam kursus relevan,5.2,86.1
+STU00999,1,1. Tambah 1 proyek dengan link publik,23.0,75.1
+STU00999,2,2. Ambil 1 magang relevan (6 bulan),15.9,68.0
+STU00999,3,3. Tambah 40 jam kursus relevan,9.6,61.7
+STU01000,1,1. Ambil 1 magang relevan (6 bulan),31.5,71.3
+STU01000,2,2. Tambah 1 proyek dengan link publik,26.5,66.3
+STU01000,3,3. Tambah 40 jam kursus relevan,7.7,47.5
+STU01001,1,1. Ambil 1 magang relevan (6 bulan),22.4,35.1
+STU01001,2,2. Tambah 1 proyek dengan link publik,17.3,30.0
+STU01001,3,3. Tambah 40 jam kursus relevan,4.8,17.5
+STU01002,1,1. Tambah 1 proyek dengan link publik,18.5,90.8
+STU01002,2,2. Ambil 1 magang relevan (6 bulan),9.5,81.8
+STU01002,3,3. Kuasai SQL,6.5,78.8
+STU01003,1,1. Tambah 1 proyek dengan link publik,16.8,86.1
+STU01003,2,2. Tambah 40 jam kursus relevan,5.5,74.8
+STU01003,3,3. Kuasai Penetration Testing,4.4,73.7
+STU01004,1,1. Ambil 1 magang relevan (6 bulan),16.8,25.4
+STU01004,2,2. Tambah 1 proyek dengan link publik,12.6,21.2
+STU01004,3,3. Kuasai Agile/Scrum,3.4,12.0
+STU01005,1,1. Tambah 1 proyek dengan link publik,24.9,51.4
+STU01005,2,2. Ambil 1 magang relevan (6 bulan),11.2,37.7
+STU01005,3,3. Kuasai Python,9.0,35.5
+STU01006,1,1. Ambil 1 magang relevan (6 bulan),27.2,44.8
+STU01006,2,2. Tambah 1 proyek dengan link publik,21.5,39.1
+STU01006,3,3. Kuasai Prototyping,5.5,23.1
+STU01007,1,1. Tambah 1 proyek dengan link publik,17.1,90.8
+STU01007,2,2. Kuasai SQL,6.9,80.6
+STU01007,3,3. Kuasai REST API Design,6.4,80.1
+STU01008,1,1. Tambah 1 proyek dengan link publik,23.5,80.6
+STU01008,2,2. Kuasai SQL,8.6,65.7
+STU01008,3,3. Kuasai REST API Design,8.1,65.2
+STU01009,1,1. Tambah 1 proyek dengan link publik,24.2,78.8
+STU01009,2,2. Ambil 1 magang relevan (6 bulan),14.1,68.7
+STU01009,3,3. Tambah 40 jam kursus relevan,9.9,64.5
+STU01010,1,1. Ambil 1 magang relevan (6 bulan),17.5,25.8
+STU01010,2,2. Tambah 1 proyek dengan link publik,13.2,21.5
+STU01010,3,3. Verifikasi Unity,2.2,10.5
+STU01011,1,1. Tambah 1 proyek dengan link publik,12.5,91.4
+STU01011,2,2. Ambil 1 magang relevan (6 bulan),7.1,86.0
+STU01011,3,3. Tambah 40 jam kursus relevan,5.7,84.6
+STU01012,1,1. Ambil 1 magang relevan (6 bulan),22.0,34.6
+STU01012,2,2. Tambah 1 proyek dengan link publik,16.9,29.5
+STU01012,3,3. Kuasai SQL,5.4,18.0
+STU01013,1,1. Tambah 1 proyek dengan link publik,16.6,87.4
+STU01013,2,2. Kuasai Excel,6.5,77.3
+STU01013,3,3. Kuasai Python,5.3,76.1
+STU01014,1,1. Tambah 1 proyek dengan link publik,3.4,97.7
+STU01014,2,2. Kuasai Python,1.2,95.5
+STU01014,3,3. Kuasai Data Visualization,1.2,95.5
+STU01015,1,1. Ambil 1 magang relevan (6 bulan),1.0,98.9
+STU01015,2,2. Kuasai Power BI,0.4,98.3
+STU01015,3,3. Verifikasi Excel,0.3,98.2
+STU01016,1,1. Ambil 1 magang relevan (6 bulan),32.1,64.5
+STU01016,2,2. Tambah 1 proyek dengan link publik,26.7,59.1
+STU01016,3,3. Verifikasi C#,5.8,38.2
+STU01017,1,1. Ambil 1 magang relevan (6 bulan),31.7,63.6
+STU01017,2,2. Tambah 1 proyek dengan link publik,26.0,57.9
+STU01017,3,3. Kuasai SQL,9.8,41.7
+STU01018,1,1. Ambil 1 magang relevan (6 bulan),24.7,39.5
+STU01018,2,2. Tambah 1 proyek dengan link publik,19.2,34.0
+STU01018,3,3. Tambah 40 jam kursus relevan,5.7,20.5
+STU01019,1,1. Ambil 1 magang relevan (6 bulan),32.2,69.2
+STU01019,2,2. Tambah 1 proyek dengan link publik,26.7,63.7
+STU01019,3,3. Kuasai SQL,10.5,47.5
+STU01020,1,1. Tambah 1 proyek dengan link publik,21.5,40.2
+STU01020,2,2. Kuasai Figma,9.5,28.2
+STU01020,3,3. Ambil 1 magang relevan (6 bulan),8.1,26.8
+STU01021,1,1. Ambil 1 magang relevan (6 bulan),31.8,62.2
+STU01021,2,2. Tambah 1 proyek dengan link publik,26.1,56.5
+STU01021,3,3. Kuasai Figma,12.6,43.0
+STU01022,1,1. Tambah 1 proyek dengan link publik,21.1,39.3
+STU01022,2,2. Ambil 1 magang relevan (6 bulan),10.5,28.7
+STU01022,3,3. Kuasai JavaScript,7.5,25.7
+STU01023,1,1. Tambah 1 proyek dengan link publik,26.7,66.7
+STU01023,2,2. Ambil 1 magang relevan (6 bulan),15.5,55.5
+STU01023,3,3. Kuasai SQL,10.7,50.7
+STU01024,1,1. Tambah 1 proyek dengan link publik,2.6,99.1
+STU01024,2,2. Kuasai SQL,1.4,97.9
+STU01024,3,3. Kuasai Excel,1.2,97.7
+STU01025,1,1. Tambah 1 proyek dengan link publik,2.6,98.6
+STU01025,2,2. Ambil 1 magang relevan (6 bulan),1.1,97.1
+STU01025,3,3. Kuasai Docker,0.8,96.8
+STU01026,1,1. Tambah 1 proyek dengan link publik,21.4,39.0
+STU01026,2,2. Tambah 40 jam kursus relevan,6.7,24.3
+STU01026,3,3. Kuasai Risk Management,6.0,23.6
+STU01027,1,1. Tambah 1 proyek dengan link publik,26.7,65.2
+STU01027,2,2. Ambil 1 magang relevan (6 bulan),16.4,54.9
+STU01027,3,3. Tambah 40 jam kursus relevan,10.0,48.5
+STU01028,1,1. Ambil 1 magang relevan (6 bulan),24.2,83.7
+STU01028,2,2. Tambah 1 proyek dengan link publik,21.1,80.6
+STU01028,3,3. Kuasai Agile/Scrum,8.8,68.3
+STU01029,1,1. Ambil 1 magang relevan (6 bulan),31.8,63.5
+STU01029,2,2. Tambah 1 proyek dengan link publik,26.0,57.7
+STU01029,3,3. Kuasai Docker,7.9,39.6
+STU01030,1,1. Ambil 1 magang relevan (6 bulan),32.0,67.0
+STU01030,2,2. Tambah 1 proyek dengan link publik,26.8,61.8
+STU01030,3,3. Kuasai Prototyping,8.3,43.3
+STU01031,1,1. Tambah 1 proyek dengan link publik,13.4,89.8
+STU01031,2,2. Ambil 1 magang relevan (6 bulan),5.6,82.0
+STU01031,3,3. Kuasai Process Modeling (BPMN),4.2,80.6
+STU01032,1,1. Ambil 1 magang relevan (6 bulan),26.7,44.8
+STU01032,2,2. Tambah 1 proyek dengan link publik,21.0,39.1
+STU01032,3,3. Kuasai Requirement Analysis,7.2,25.3
+STU01033,1,1. Tambah 1 proyek dengan link publik,14.5,93.3
+STU01033,2,2. Kuasai SQL,7.1,85.9
+STU01033,3,3. Kuasai Data Visualization,4.6,83.4
+STU01034,1,1. Ambil 1 magang relevan (6 bulan),23.9,38.3
+STU01034,2,2. Tambah 1 proyek dengan link publik,18.5,32.9
+STU01034,3,3. Kuasai Unity,7.3,21.7
+STU01035,1,1. Ambil 1 magang relevan (6 bulan),18.8,29.2
+STU01035,2,2. Tambah 1 proyek dengan link publik,14.3,24.7
+STU01035,3,3. Kuasai Git,3.6,14.0
+STU01036,1,1. Ambil 1 magang relevan (6 bulan),14.9,93.0
+STU01036,2,2. Tambah 1 proyek dengan link publik,13.2,91.3
+STU01036,3,3. Kuasai SQL,6.6,84.7
+STU01037,1,1. Tambah 1 proyek dengan link publik,10.8,94.7
+STU01037,2,2. Kuasai SQL,5.4,89.3
+STU01037,3,3. Tambah 40 jam kursus relevan,4.6,88.5
+STU01038,1,1. Ambil 1 magang relevan (6 bulan),8.2,91.8
+STU01038,2,2. Kuasai Unity,5.9,89.5
+STU01038,3,3. Kuasai Game Design,3.5,87.1
+STU01039,1,1. Tambah 1 proyek dengan link publik,22.4,81.1
+STU01039,2,2. Kuasai Product Strategy,7.4,66.1
+STU01039,3,3. Ambil 1 magang relevan (6 bulan),6.6,65.3
+STU01040,1,1. Tambah 1 proyek dengan link publik,26.3,73.5
+STU01040,2,2. Ambil 1 magang relevan (6 bulan),11.5,58.7
+STU01040,3,3. Kuasai Requirement Analysis,11.0,58.2
+STU01041,1,1. Tambah 1 proyek dengan link publik,25.8,54.1
+STU01041,2,2. Ambil 1 magang relevan (6 bulan),11.8,40.1
+STU01041,3,3. Kuasai Requirement Analysis,9.7,38.0
+STU01042,1,1. Ambil 1 magang relevan (6 bulan),5.1,93.4
+STU01042,2,2. Tambah 1 proyek dengan link publik,4.1,92.4
+STU01042,3,3. Tambah 40 jam kursus relevan,3.4,91.7
+STU01043,1,1. Tambah 1 proyek dengan link publik,17.1,89.3
+STU01043,2,2. Kuasai Linux,6.0,78.2
+STU01043,3,3. Kuasai AWS,6.0,78.2
+STU01044,1,1. Ambil 1 magang relevan (6 bulan),14.2,19.7
+STU01044,2,2. Tambah 1 proyek dengan link publik,10.6,16.1
+STU01044,3,3. Tambah 40 jam kursus relevan,2.9,8.4
+STU01045,1,1. Ambil 1 magang relevan (6 bulan),18.1,27.2
+STU01045,2,2. Tambah 1 proyek dengan link publik,13.7,22.8
+STU01045,3,3. Kuasai Network Security,4.1,13.2
+STU01046,1,1. Tambah 1 proyek dengan link publik,18.2,88.1
+STU01046,2,2. Ambil 1 magang relevan (6 bulan),10.9,80.8
+STU01046,3,3. Kuasai SQL,8.6,78.5
+STU01047,1,1. Tambah 1 proyek dengan link publik,26.0,70.6
+STU01047,2,2. Ambil 1 magang relevan (6 bulan),13.2,57.8
+STU01047,3,3. Kuasai Flutter,10.3,54.9
+STU01048,1,1. Ambil 1 magang relevan (6 bulan),8.4,12.0
+STU01048,2,2. Tambah 1 proyek dengan link publik,6.2,9.8
+STU01048,3,3. Kuasai Unity,2.2,5.8
+STU01049,1,1. Tambah 1 proyek dengan link publik,26.3,56.3
+STU01049,2,2. Ambil 1 magang relevan (6 bulan),12.7,42.7
+STU01049,3,3. Tambah 40 jam kursus relevan,8.7,38.7
+STU01050,1,1. Tambah 1 proyek dengan link publik,24.7,49.9
+STU01050,2,2. Ambil 1 magang relevan (6 bulan),14.5,39.7
+STU01050,3,3. Tambah 40 jam kursus relevan,7.9,33.1
+STU01051,1,1. Ambil 1 magang relevan (6 bulan),23.5,35.9
+STU01051,2,2. Tambah 1 proyek dengan link publik,18.2,30.6
+STU01051,3,3. Tambah 40 jam kursus relevan,5.0,17.4
+STU01052,1,1. Tambah 1 proyek dengan link publik,19.1,82.4
+STU01052,2,2. Tambah 40 jam kursus relevan,8.4,71.7
+STU01052,3,3. Verifikasi Prototyping,3.7,67.0
+STU01053,1,1. Ambil 1 magang relevan (6 bulan),32.0,65.8
+STU01053,2,2. Tambah 1 proyek dengan link publik,26.7,60.5
+STU01053,3,3. Kuasai Git,5.8,39.6
+STU01054,1,1. Tambah 1 proyek dengan link publik,15.4,25.9
+STU01054,2,2. Ambil 1 magang relevan (6 bulan),9.7,20.2
+STU01054,3,3. Kuasai System Design,4.3,14.8
+STU01055,1,1. Tambah 1 proyek dengan link publik,18.3,85.1
+STU01055,2,2. Ambil 1 magang relevan (6 bulan),7.7,74.5
+STU01055,3,3. Kuasai Design System,3.7,70.5
+STU01056,1,1. Ambil 1 magang relevan (6 bulan),19.5,91.9
+STU01056,2,2. Kuasai Figma,10.1,82.5
+STU01056,3,3. Tambah 1 proyek dengan link publik,9.4,81.8
+STU01057,1,1. Tambah 1 proyek dengan link publik,18.4,87.4
+STU01057,2,2. Kuasai JavaScript,9.1,78.1
+STU01057,3,3. Tambah 40 jam kursus relevan,8.1,77.1
+STU01058,1,1. Tambah 40 jam kursus relevan,0.1,99.3
+STU01058,2,2. Verifikasi Kubernetes,0.0,99.2
+STU01058,3,3. Ambil 1 magang relevan (6 bulan),0.0,99.2
+STU01059,1,1. Tambah 1 proyek dengan link publik,25.3,75.4
+STU01059,2,2. Tambah 40 jam kursus relevan,10.1,60.2
+STU01059,3,3. Kuasai SQL,8.9,59.0
+STU01060,1,1. Tambah 1 proyek dengan link publik,23.7,76.8
+STU01060,2,2. Ambil 1 magang relevan (6 bulan),13.5,66.6
+STU01060,3,3. Kuasai Python,6.8,59.9
+STU01061,1,1. Ambil 1 magang relevan (6 bulan),21.9,91.5
+STU01061,2,2. Tambah 1 proyek dengan link publik,19.2,88.8
+STU01061,3,3. Kuasai SQL,9.0,78.6
+STU01062,1,1. Ambil 1 magang relevan (6 bulan),29.3,51.1
+STU01062,2,2. Tambah 1 proyek dengan link publik,23.4,45.2
+STU01062,3,3. Kuasai Unity,9.8,31.6
+STU01063,1,1. Ambil 1 magang relevan (6 bulan),30.3,54.5
+STU01063,2,2. Tambah 1 proyek dengan link publik,24.3,48.5
+STU01063,3,3. Kuasai SQL,8.7,32.9
+STU01064,1,1. Kuasai Prototyping,0.3,99.0
+STU01064,2,2. Kuasai Wireframing,0.3,99.0
+STU01064,3,3. Ambil 1 magang relevan (6 bulan),0.2,98.9
+STU01065,1,1. Tambah 1 proyek dengan link publik,13.2,92.9
+STU01065,2,2. Ambil 1 magang relevan (6 bulan),10.2,89.9
+STU01065,3,3. Kuasai Machine Learning,6.0,85.7
+STU01066,1,1. Ambil 1 magang relevan (6 bulan),25.3,40.0
+STU01066,2,2. Tambah 1 proyek dengan link publik,19.7,34.4
+STU01066,3,3. Kuasai Excel,5.0,19.7
+STU01067,1,1. Ambil 1 magang relevan (6 bulan),30.9,55.9
+STU01067,2,2. Tambah 1 proyek dengan link publik,25.0,50.0
+STU01067,3,3. Kuasai Agile/Scrum,8.1,33.1
+STU01068,1,1. Tambah 1 proyek dengan link publik,21.2,83.2
+STU01068,2,2. Kuasai Flutter,9.2,71.2
+STU01068,3,3. Tambah 40 jam kursus relevan,8.6,70.6
+STU01069,1,1. Tambah 1 proyek dengan link publik,8.9,95.2
+STU01069,2,2. Ambil 1 magang relevan (6 bulan),3.9,90.2
+STU01069,3,3. Kuasai Docker,2.6,88.9
+STU01070,1,1. Tambah 1 proyek dengan link publik,18.1,90.7
+STU01070,2,2. Kuasai SQL,8.6,81.2
+STU01070,3,3. Ambil 1 magang relevan (6 bulan),6.1,78.7
+STU01071,1,1. Tambah 1 proyek dengan link publik,13.9,90.9
+STU01071,2,2. Kuasai SQL,5.7,82.7
+STU01071,3,3. Tambah 40 jam kursus relevan,5.7,82.7
+STU01072,1,1. Tambah 1 proyek dengan link publik,17.6,84.6
+STU01072,2,2. Kuasai Statistika,4.7,71.7
+STU01072,3,3. Kuasai Power BI,4.4,71.4
+STU01073,1,1. Tambah 1 proyek dengan link publik,26.5,59.6
+STU01073,2,2. Ambil 1 magang relevan (6 bulan),16.2,49.3
+STU01073,3,3. Kuasai Python,9.6,42.7
+STU01074,1,1. Tambah 1 proyek dengan link publik,26.0,71.8
+STU01074,2,2. Ambil 1 magang relevan (6 bulan),11.7,57.5
+STU01074,3,3. Kuasai AWS,7.8,53.6
+STU01075,1,1. Ambil 1 magang relevan (6 bulan),29.5,50.9
+STU01075,2,2. Tambah 1 proyek dengan link publik,23.6,45.0
+STU01075,3,3. Verifikasi C#,4.4,25.8
+STU01076,1,1. Tambah 1 proyek dengan link publik,10.7,93.8
+STU01076,2,2. Kuasai Prototyping,4.3,87.4
+STU01076,3,3. Verifikasi Figma,3.6,86.7
+STU01077,1,1. Ambil 1 magang relevan (6 bulan),15.5,89.8
+STU01077,2,2. Tambah 1 proyek dengan link publik,13.8,88.1
+STU01077,3,3. Kuasai Python,4.6,78.9
+STU01078,1,1. Tambah 1 proyek dengan link publik,26.7,65.3
+STU01078,2,2. Kuasai Linux,8.0,46.6
+STU01078,3,3. Kuasai SIEM,6.5,45.1
+STU01079,1,1. Ambil 1 magang relevan (6 bulan),32.1,65.6
+STU01079,2,2. Tambah 1 proyek dengan link publik,26.4,59.9
+STU01079,3,3. Kuasai Excel,7.9,41.4
+STU01080,1,1. Tambah 1 proyek dengan link publik,26.5,57.2
+STU01080,2,2. Ambil 1 magang relevan (6 bulan),13.5,44.2
+STU01080,3,3. Kuasai Agile/Scrum,9.2,39.9
+STU01081,1,1. Tambah 1 proyek dengan link publik,26.7,64.1
+STU01081,2,2. Ambil 1 magang relevan (6 bulan),16.9,54.3
+STU01081,3,3. Kuasai Machine Learning,9.6,47.0
+STU01082,1,1. Tambah 1 proyek dengan link publik,0.4,98.7
+STU01082,2,2. Ambil 1 magang relevan (6 bulan),0.4,98.7
+STU01082,3,3. Kuasai Python,0.4,98.7
+STU01083,1,1. Tambah 1 proyek dengan link publik,22.8,80.9
+STU01083,2,2. Kuasai Figma,12.7,70.8
+STU01083,3,3. Kuasai Prototyping,8.1,66.2
+STU01084,1,1. Ambil 1 magang relevan (6 bulan),22.8,34.2
+STU01084,2,2. Tambah 1 proyek dengan link publik,17.6,29.0
+STU01084,3,3. Tambah 40 jam kursus relevan,5.2,16.6
+STU01085,1,1. Ambil 1 magang relevan (6 bulan),31.6,58.1
+STU01085,2,2. Tambah 1 proyek dengan link publik,25.8,52.3
+STU01085,3,3. Verifikasi Unity,5.4,31.9
+STU01086,1,1. Ambil 1 magang relevan (6 bulan),8.4,12.2
+STU01086,2,2. Tambah 1 proyek dengan link publik,6.2,10.0
+STU01086,3,3. Kuasai Unity,2.2,6.0
+STU01087,1,1. Tambah 1 proyek dengan link publik,15.2,88.4
+STU01087,2,2. Ambil 1 magang relevan (6 bulan),8.4,81.6
+STU01087,3,3. Kuasai React,6.1,79.3
+STU01088,1,1. Tambah 1 proyek dengan link publik,24.8,77.1
+STU01088,2,2. Kuasai JavaScript,11.2,63.5
+STU01088,3,3. Kuasai HTML/CSS,9.3,61.6
+STU01089,1,1. Tambah 1 proyek dengan link publik,15.0,85.8
+STU01089,2,2. Ambil 1 magang relevan (6 bulan),6.3,77.1
+STU01089,3,3. Kuasai Excel,5.9,76.7
+STU01090,1,1. Tambah 1 proyek dengan link publik,18.4,82.0
+STU01090,2,2. Kuasai Excel,7.0,70.6
+STU01090,3,3. Kuasai Python,5.8,69.4
+STU01091,1,1. Tambah 1 proyek dengan link publik,1.2,99.3
+STU01091,2,2. Verifikasi JavaScript,0.4,98.5
+STU01091,3,3. Kuasai REST API Design,0.3,98.4
+STU01092,1,1. Tambah 1 proyek dengan link publik,17.8,86.3
+STU01092,2,2. Ambil 1 magang relevan (6 bulan),12.8,81.3
+STU01092,3,3. Kuasai Docker,4.7,73.2
+STU01093,1,1. Ambil 1 magang relevan (6 bulan),21.1,88.3
+STU01093,2,2. Tambah 1 proyek dengan link publik,18.6,85.8
+STU01093,3,3. Kuasai Prototyping,7.0,74.2
+STU01094,1,1. Tambah 1 proyek dengan link publik,24.9,78.4
+STU01094,2,2. Kuasai Figma,13.5,67.0
+STU01094,3,3. Ambil 1 magang relevan (6 bulan),8.7,62.2
+STU01095,1,1. Ambil 1 magang relevan (6 bulan),21.4,32.4
+STU01095,2,2. Tambah 1 proyek dengan link publik,16.4,27.4
+STU01095,3,3. Tambah 40 jam kursus relevan,4.8,15.8
+STU01096,1,1. Tambah 1 proyek dengan link publik,15.7,26.8
+STU01096,2,2. Kuasai Unity,6.0,17.1
+STU01096,3,3. Kuasai C#,5.6,16.7
+STU01097,1,1. Ambil 1 magang relevan (6 bulan),29.0,47.6
+STU01097,2,2. Tambah 1 proyek dengan link publik,23.1,41.7
+STU01097,3,3. Tambah 40 jam kursus relevan,7.5,26.1
+STU01098,1,1. Tambah 1 proyek dengan link publik,23.6,78.4
+STU01098,2,2. Kuasai Unity,12.1,66.9
+STU01098,3,3. Kuasai C#,11.6,66.4
+STU01099,1,1. Ambil 1 magang relevan (6 bulan),22.4,34.5
+STU01099,2,2. Tambah 1 proyek dengan link publik,17.2,29.3
+STU01099,3,3. Kuasai Python,5.1,17.2
+STU01100,1,1. Ambil 1 magang relevan (6 bulan),16.3,24.4
+STU01100,2,2. Tambah 1 proyek dengan link publik,12.3,20.4
+STU01100,3,3. Kuasai SAP,3.7,11.8
+STU01101,1,1. Ambil 1 magang relevan (6 bulan),27.8,45.8
+STU01101,2,2. Tambah 1 proyek dengan link publik,22.0,40.0
+STU01101,3,3. Tambah 40 jam kursus relevan,7.0,25.0
+STU01102,1,1. Tambah 1 proyek dengan link publik,6.1,96.0
+STU01102,2,2. Ambil 1 magang relevan (6 bulan),3.0,92.9
+STU01102,3,3. Tambah 40 jam kursus relevan,2.9,92.8
+STU01103,1,1. Ambil 1 magang relevan (6 bulan),22.4,34.6
+STU01103,2,2. Tambah 1 proyek dengan link publik,17.3,29.5
+STU01103,3,3. Tambah 40 jam kursus relevan,5.1,17.3
+STU01104,1,1. Tambah 1 proyek dengan link publik,3.9,97.1
+STU01104,2,2. Ambil 1 magang relevan (6 bulan),1.5,94.7
+STU01104,3,3. Tambah 40 jam kursus relevan,1.1,94.3
+STU01105,1,1. Ambil 1 magang relevan (6 bulan),28.8,47.1
+STU01105,2,2. Tambah 1 proyek dengan link publik,22.9,41.2
+STU01105,3,3. Tambah 40 jam kursus relevan,7.4,25.7
+STU01106,1,1. Tambah 1 proyek dengan link publik,26.8,65.4
+STU01106,2,2. Ambil 1 magang relevan (6 bulan),11.7,50.3
+STU01106,3,3. Kuasai Python,10.7,49.3
+STU01107,1,1. Tambah 1 proyek dengan link publik,3.0,97.9
+STU01107,2,2. Tambah 40 jam kursus relevan,1.2,96.1
+STU01107,3,3. Kuasai TypeScript,0.9,95.8
+STU01108,1,1. Ambil 1 magang relevan (6 bulan),17.3,24.9
+STU01108,2,2. Tambah 1 proyek dengan link publik,13.0,20.6
+STU01108,3,3. Tambah 40 jam kursus relevan,2.9,10.5
+STU01109,1,1. Tambah 1 proyek dengan link publik,21.7,82.7
+STU01109,2,2. Tambah 40 jam kursus relevan,9.3,70.3
+STU01109,3,3. Kuasai Docker,8.2,69.2
+STU01110,1,1. Ambil 1 magang relevan (6 bulan),30.3,56.0
+STU01110,2,2. Tambah 1 proyek dengan link publik,24.4,50.1
+STU01110,3,3. Kuasai Figma,11.3,37.0
+STU01111,1,1. Ambil 1 magang relevan (6 bulan),31.0,58.9
+STU01111,2,2. Tambah 1 proyek dengan link publik,25.1,53.0
+STU01111,3,3. Kuasai SQL,9.2,37.1
+STU01112,1,1. Ambil 1 magang relevan (6 bulan),23.0,36.5
+STU01112,2,2. Tambah 1 proyek dengan link publik,17.8,31.3
+STU01112,3,3. Tambah 40 jam kursus relevan,5.3,18.8
+STU01113,1,1. Tambah 1 proyek dengan link publik,26.1,70.8
+STU01113,2,2. Ambil 1 magang relevan (6 bulan),11.2,55.9
+STU01113,3,3. Tambah 40 jam kursus relevan,10.2,54.9
+STU01114,1,1. Tambah 1 proyek dengan link publik,8.8,95.2
+STU01114,2,2. Kuasai REST API Design,3.6,90.0
+STU01114,3,3. Ambil 1 magang relevan (6 bulan),3.5,89.9
+STU01115,1,1. Tambah 1 proyek dengan link publik,26.0,56.3
+STU01115,2,2. Kuasai Figma,12.5,42.8
+STU01115,3,3. Kuasai User Research,7.8,38.1
+STU01116,1,1. Tambah 1 proyek dengan link publik,17.7,30.5
+STU01116,2,2. Ambil 1 magang relevan (6 bulan),8.5,21.3
+STU01116,3,3. Kuasai Unity,6.9,19.7
+STU01117,1,1. Tambah 1 proyek dengan link publik,5.7,96.1
+STU01117,2,2. Ambil 1 magang relevan (6 bulan),3.5,93.9
+STU01117,3,3. Kuasai Git,2.5,92.9
+STU01118,1,1. Tambah 1 proyek dengan link publik,19.6,81.5
+STU01118,2,2. Kuasai Prototyping,7.3,69.2
+STU01118,3,3. Ambil 1 magang relevan (6 bulan),6.8,68.7
+STU01119,1,1. Tambah 1 proyek dengan link publik,26.6,68.3
+STU01119,2,2. Kuasai JavaScript,11.4,53.1
+STU01119,3,3. Kuasai React,8.7,50.4
+STU01120,1,1. Ambil 1 magang relevan (6 bulan),22.9,36.6
+STU01120,2,2. Tambah 1 proyek dengan link publik,17.7,31.4
+STU01120,3,3. Tambah 40 jam kursus relevan,4.6,18.3
+STU01121,1,1. Tambah 1 proyek dengan link publik,10.8,91.4
+STU01121,2,2. Kuasai Flutter,5.2,85.8
+STU01121,3,3. Ambil 1 magang relevan (6 bulan),3.9,84.5
+STU01122,1,1. Tambah 1 proyek dengan link publik,11.1,93.5
+STU01122,2,2. Ambil 1 magang relevan (6 bulan),4.4,86.8
+STU01122,3,3. Verifikasi Figma,3.7,86.1
+STU01123,1,1. Tambah 1 proyek dengan link publik,24.0,79.7
+STU01123,2,2. Kuasai Agile/Scrum,9.6,65.3
+STU01123,3,3. Kuasai Product Strategy,7.7,63.4
+STU01124,1,1. Tambah 1 proyek dengan link publik,26.4,68.0
+STU01124,2,2. Ambil 1 magang relevan (6 bulan),12.8,54.4
+STU01124,3,3. Tambah 40 jam kursus relevan,8.1,49.7
+STU01125,1,1. Tambah 1 proyek dengan link publik,24.6,78.6
+STU01125,2,2. Kuasai SQL,8.9,62.9
+STU01125,3,3. Kuasai REST API Design,8.3,62.3
+STU01126,1,1. Ambil 1 magang relevan (6 bulan),18.6,27.5
+STU01126,2,2. Tambah 1 proyek dengan link publik,14.1,23.0
+STU01126,3,3. Tambah 40 jam kursus relevan,4.0,12.9
+STU01127,1,1. Ambil 1 magang relevan (6 bulan),30.1,54.3
+STU01127,2,2. Tambah 1 proyek dengan link publik,24.2,48.4
+STU01127,3,3. Kuasai Unity,10.3,34.5
+STU01128,1,1. Ambil 1 magang relevan (6 bulan),12.5,90.7
+STU01128,2,2. Tambah 1 proyek dengan link publik,11.1,89.3
+STU01128,3,3. Kuasai Data Visualization,3.7,81.9
+STU01129,1,1. Ambil 1 magang relevan (6 bulan),14.1,20.9
+STU01129,2,2. Tambah 1 proyek dengan link publik,10.5,17.3
+STU01129,3,3. Kuasai Figma,4.2,11.0
+STU01130,1,1. Tambah 1 proyek dengan link publik,26.7,58.8
+STU01130,2,2. Ambil 1 magang relevan (6 bulan),13.9,46.0
+STU01130,3,3. Kuasai Requirement Analysis,10.7,42.8
+STU01131,1,1. Tambah 1 proyek dengan link publik,20.7,80.7
+STU01131,2,2. Tambah 40 jam kursus relevan,8.9,68.9
+STU01131,3,3. Verifikasi Unity,5.8,65.8
+STU01132,1,1. Tambah 1 proyek dengan link publik,25.7,73.1
+STU01132,2,2. Ambil 1 magang relevan (6 bulan),14.7,62.1
+STU01132,3,3. Kuasai HTML/CSS,9.4,56.8
+STU01133,1,1. Tambah 1 proyek dengan link publik,23.1,81.6
+STU01133,2,2. Kuasai Figma,12.8,71.3
+STU01133,3,3. Kuasai User Research,8.5,67.0
+STU01134,1,1. Tambah 1 proyek dengan link publik,26.0,56.3
+STU01134,2,2. Ambil 1 magang relevan (6 bulan),12.5,42.8
+STU01134,3,3. Kuasai Network Security,9.4,39.7
+STU01135,1,1. Tambah 1 proyek dengan link publik,18.6,88.1
+STU01135,2,2. Kuasai Linux,6.5,76.0
+STU01135,3,3. Kuasai AWS,6.5,76.0
+STU01136,1,1. Ambil 1 magang relevan (6 bulan),16.7,24.2
+STU01136,2,2. Tambah 1 proyek dengan link publik,12.5,20.0
+STU01136,3,3. Kuasai C#,4.4,11.9
+STU01137,1,1. Tambah 1 proyek dengan link publik,14.9,89.4
+STU01137,2,2. Kuasai Prototyping,5.8,80.3
+STU01137,3,3. Ambil 1 magang relevan (6 bulan),5.3,79.8
+STU01138,1,1. Tambah 1 proyek dengan link publik,21.3,83.3
+STU01138,2,2. Ambil 1 magang relevan (6 bulan),10.3,72.3
+STU01138,3,3. Kuasai Agile/Scrum,8.9,70.9
+STU01139,1,1. Tambah 1 proyek dengan link publik,24.5,77.9
+STU01139,2,2. Ambil 1 magang relevan (6 bulan),11.7,65.1
+STU01139,3,3. Kuasai SQL,8.8,62.2
+STU01140,1,1. Ambil 1 magang relevan (6 bulan),32.0,67.6
+STU01140,2,2. Tambah 1 proyek dengan link publik,26.8,62.4
+STU01140,3,3. Tambah 40 jam kursus relevan,6.2,41.8
+STU01141,1,1. Tambah 1 proyek dengan link publik,21.0,84.3
+STU01141,2,2. Verifikasi Unity,5.8,69.1
+STU01141,3,3. Tambah 40 jam kursus relevan,5.8,69.1
+STU01142,1,1. Tambah 1 proyek dengan link publik,26.2,69.6
+STU01142,2,2. Ambil 1 magang relevan (6 bulan),11.5,54.9
+STU01142,3,3. Kuasai Audit Sistem Informasi,9.0,52.4
+STU01143,1,1. Ambil 1 magang relevan (6 bulan),14.7,21.2
+STU01143,2,2. Tambah 1 proyek dengan link publik,11.0,17.5
+STU01143,3,3. Kuasai Flutter,3.1,9.6
+STU01144,1,1. Ambil 1 magang relevan (6 bulan),0.8,98.7
+STU01144,2,2. Kuasai Agile/Scrum,0.7,98.6
+STU01144,3,3. Verifikasi Product Strategy,0.3,98.2
+STU01145,1,1. Tambah 1 proyek dengan link publik,26.3,58.7
+STU01145,2,2. Ambil 1 magang relevan (6 bulan),16.4,48.8
+STU01145,3,3. Kuasai Agile/Scrum,9.0,41.4
+STU01146,1,1. Tambah 1 proyek dengan link publik,24.5,76.9
+STU01146,2,2. Kuasai Product Strategy,7.8,60.2
+STU01146,3,3. Kuasai Data Analytics,6.0,58.4
+STU01147,1,1. Tambah 1 proyek dengan link publik,22.9,84.5
+STU01147,2,2. Ambil 1 magang relevan (6 bulan),16.1,77.7
+STU01147,3,3. Kuasai SQL,10.3,71.9
+STU01148,1,1. Tambah 1 proyek dengan link publik,26.8,67.2
+STU01148,2,2. Kuasai Figma,13.6,54.0
+STU01148,3,3. Kuasai User Research,8.6,49.0
+STU01149,1,1. Ambil 1 magang relevan (6 bulan),0.7,99.0
+STU01149,2,2. Tambah 1 proyek dengan link publik,0.5,98.8
+STU01149,3,3. Verifikasi React,0.2,98.5
+STU01150,1,1. Tambah 1 proyek dengan link publik,2.1,98.6
+STU01150,2,2. Kuasai Statistika,0.7,97.2
+STU01150,3,3. Verifikasi SQL,0.6,97.1
+STU01151,1,1. Tambah 1 proyek dengan link publik,26.3,73.3
+STU01151,2,2. Ambil 1 magang relevan (6 bulan),15.7,62.7
+STU01151,3,3. Kuasai SQL,9.0,56.0
+STU01152,1,1. Ambil 1 magang relevan (6 bulan),21.8,35.1
+STU01152,2,2. Tambah 1 proyek dengan link publik,16.7,30.0
+STU01152,3,3. Kuasai SQL,5.4,18.7
+STU01153,1,1. Tambah 1 proyek dengan link publik,11.9,19.0
+STU01153,2,2. Ambil 1 magang relevan (6 bulan),5.7,12.8
+STU01153,3,3. Kuasai Unity,4.4,11.5
+STU01154,1,1. Tambah 1 proyek dengan link publik,26.5,69.7
+STU01154,2,2. Kuasai JavaScript,11.4,54.6
+STU01154,3,3. Kuasai HTML/CSS,9.4,52.6
+STU01155,1,1. Tambah 1 proyek dengan link publik,0.5,98.8
+STU01155,2,2. Kuasai Excel,0.5,98.8
+STU01155,3,3. Kuasai Python,0.4,98.7
+STU01156,1,1. Ambil 1 magang relevan (6 bulan),31.5,57.8
+STU01156,2,2. Tambah 1 proyek dengan link publik,25.7,52.0
+STU01156,3,3. Kuasai HTML/CSS,8.2,34.5
+STU01157,1,1. Tambah 1 proyek dengan link publik,26.7,67.3
+STU01157,2,2. Kuasai Unity,12.7,53.3
+STU01157,3,3. Kuasai C#,12.0,52.6
+STU01158,1,1. Tambah 1 proyek dengan link publik,24.3,48.5
+STU01158,2,2. Kuasai Python,8.1,32.3
+STU01158,3,3. Tambah 40 jam kursus relevan,8.1,32.3
+STU01159,1,1. Tambah 1 proyek dengan link publik,24.9,49.0
+STU01159,2,2. Ambil 1 magang relevan (6 bulan),11.7,35.8
+STU01159,3,3. Tambah 40 jam kursus relevan,8.4,32.5
+STU01160,1,1. Ambil 1 magang relevan (6 bulan),31.2,57.9
+STU01160,2,2. Tambah 1 proyek dengan link publik,25.4,52.1
+STU01160,3,3. Tambah 40 jam kursus relevan,5.1,31.8
+STU01161,1,1. Tambah 1 proyek dengan link publik,25.4,73.3
+STU01161,2,2. Tambah 40 jam kursus relevan,8.1,56.0
+STU01161,3,3. Verifikasi Figma,6.9,54.8
+STU01162,1,1. Tambah 1 proyek dengan link publik,26.2,71.0
+STU01162,2,2. Ambil 1 magang relevan (6 bulan),16.4,61.2
+STU01162,3,3. Kuasai Figma,13.8,58.6
+STU01163,1,1. Ambil 1 magang relevan (6 bulan),31.6,59.7
+STU01163,2,2. Tambah 1 proyek dengan link publik,25.8,53.9
+STU01163,3,3. Kuasai React,7.6,35.7
+STU01164,1,1. Tambah 1 proyek dengan link publik,25.3,73.2
+STU01164,2,2. Ambil 1 magang relevan (6 bulan),11.4,59.3
+STU01164,3,3. Kuasai REST API Design,8.3,56.2
+STU01165,1,1. Tambah 1 proyek dengan link publik,26.8,63.2
+STU01165,2,2. Kuasai Flutter,10.0,46.4
+STU01165,3,3. Kuasai Git,8.7,45.1
+STU01166,1,1. Tambah 1 proyek dengan link publik,24.1,47.5
+STU01166,2,2. Ambil 1 magang relevan (6 bulan),14.3,37.7
+STU01166,3,3. Kuasai SAP,8.6,32.0
+STU01167,1,1. Tambah 1 proyek dengan link publik,25.9,72.4
+STU01167,2,2. Ambil 1 magang relevan (6 bulan),14.2,60.7
+STU01167,3,3. Kuasai SQL,10.9,57.4
+STU01168,1,1. Ambil 1 magang relevan (6 bulan),32.1,67.5
+STU01168,2,2. Tambah 1 proyek dengan link publik,26.7,62.1
+STU01168,3,3. Kuasai Routing & Switching,11.0,46.4
+STU01169,1,1. Ambil 1 magang relevan (6 bulan),25.8,85.8
+STU01169,2,2. Tambah 1 proyek dengan link publik,22.4,82.4
+STU01169,3,3. Kuasai Figma,12.6,72.6
+STU01170,1,1. Ambil 1 magang relevan (6 bulan),31.1,73.3
+STU01170,2,2. Tambah 1 proyek dengan link publik,26.3,68.5
+STU01170,3,3. Kuasai Excel,9.1,51.3
+STU01171,1,1. Ambil 1 magang relevan (6 bulan),6.1,8.6
+STU01171,2,2. Tambah 1 proyek dengan link publik,4.4,6.9
+STU01171,3,3. Kuasai Unity,1.5,4.0
+STU01172,1,1. Tambah 1 proyek dengan link publik,26.1,70.6
+STU01172,2,2. Kuasai Network Security,10.6,55.1
+STU01172,3,3. Tambah 40 jam kursus relevan,10.2,54.7
+STU01173,1,1. Tambah 1 proyek dengan link publik,12.7,93.4
+STU01173,2,2. Kuasai Requirement Analysis,6.4,87.1
+STU01173,3,3. Kuasai SQL,4.7,85.4
+STU01174,1,1. Tambah 1 proyek dengan link publik,26.6,70.0
+STU01174,2,2. Kuasai SAP,10.9,54.3
+STU01174,3,3. Kuasai Business Process,9.7,53.1
+STU01175,1,1. Tambah 1 proyek dengan link publik,18.8,34.1
+STU01175,2,2. Ambil 1 magang relevan (6 bulan),10.4,25.7
+STU01175,3,3. Kuasai Python,6.2,21.5
+STU01176,1,1. Tambah 1 proyek dengan link publik,16.1,88.8
+STU01176,2,2. Kuasai HTML/CSS,6.8,79.5
+STU01176,3,3. Kuasai React,6.4,79.1
+STU01177,1,1. Tambah 1 proyek dengan link publik,22.7,80.3
+STU01177,2,2. Kuasai Python,9.6,67.2
+STU01177,3,3. Kuasai Machine Learning,9.4,67.0
+STU01178,1,1. Tambah 1 proyek dengan link publik,19.8,85.1
+STU01178,2,2. Ambil 1 magang relevan (6 bulan),15.3,80.6
+STU01178,3,3. Kuasai JavaScript,9.6,74.9
+STU01179,1,1. Tambah 1 proyek dengan link publik,24.8,70.5
+STU01179,2,2. Tambah 40 jam kursus relevan,10.0,55.7
+STU01179,3,3. Kuasai Excel,9.0,54.7
+STU01180,1,1. Tambah 1 proyek dengan link publik,26.0,72.4
+STU01180,2,2. Kuasai JavaScript,11.4,57.8
+STU01180,3,3. Tambah 40 jam kursus relevan,10.2,56.6
+STU01181,1,1. Tambah 1 proyek dengan link publik,26.7,67.2
+STU01181,2,2. Kuasai Cisco/CCNA,12.6,53.1
+STU01181,3,3. Ambil 1 magang relevan (6 bulan),10.9,51.4
+STU01182,1,1. Tambah 1 proyek dengan link publik,17.0,28.7
+STU01182,2,2. Ambil 1 magang relevan (6 bulan),10.7,22.4
+STU01182,3,3. Tambah 40 jam kursus relevan,5.0,16.7
+STU01183,1,1. Tambah 1 proyek dengan link publik,6.6,95.1
+STU01183,2,2. Ambil 1 magang relevan (6 bulan),3.4,91.9
+STU01183,3,3. Kuasai TypeScript,2.0,90.5
+STU01184,1,1. Ambil 1 magang relevan (6 bulan),31.9,71.1
+STU01184,2,2. Tambah 1 proyek dengan link publik,26.7,65.9
+STU01184,3,3. Kuasai REST API Design,8.2,47.4
+STU01185,1,1. Tambah 1 proyek dengan link publik,25.1,72.1
+STU01185,2,2. Ambil 1 magang relevan (6 bulan),11.4,58.4
+STU01185,3,3. Kuasai Wireframing,6.9,53.9
+STU01186,1,1. Ambil 1 magang relevan (6 bulan),1.7,98.1
+STU01186,2,2. Kuasai Excel,1.1,97.5
+STU01186,3,3. Tambah 1 proyek dengan link publik,1.1,97.5
+STU01187,1,1. Ambil 1 magang relevan (6 bulan),13.3,19.7
+STU01187,2,2. Tambah 1 proyek dengan link publik,9.9,16.3
+STU01187,3,3. Kuasai Figma,3.9,10.3
+STU01188,1,1. Tambah 1 proyek dengan link publik,23.4,79.0
+STU01188,2,2. Ambil 1 magang relevan (6 bulan),8.1,63.7
+STU01188,3,3. Kuasai REST API Design,8.1,63.7
+STU01189,1,1. Tambah 1 proyek dengan link publik,26.8,61.6
+STU01189,2,2. Ambil 1 magang relevan (6 bulan),17.4,52.2
+STU01189,3,3. Tambah 40 jam kursus relevan,8.2,43.0
+STU01190,1,1. Tambah 1 proyek dengan link publik,26.2,57.8
+STU01190,2,2. Kuasai Figma,12.7,44.3
+STU01190,3,3. Kuasai User Research,7.9,39.5
+STU01191,1,1. Kuasai Python,0.1,99.7
+STU01191,2,2. Kuasai Tableau,0.1,99.7
+STU01191,3,3. Verifikasi Statistika,0.0,99.6
+STU01192,1,1. Tambah 1 proyek dengan link publik,1.6,99.1
+STU01192,2,2. Verifikasi Cisco/CCNA,0.5,98.0
+STU01192,3,3. Verifikasi Linux,0.3,97.8
+STU01193,1,1. Ambil 1 magang relevan (6 bulan),31.8,61.0
+STU01193,2,2. Tambah 1 proyek dengan link publik,26.1,55.3
+STU01193,3,3. Kuasai Excel,7.6,36.8
+STU01194,1,1. Tambah 1 proyek dengan link publik,4.4,97.3
+STU01194,2,2. Kuasai Product Strategy,1.7,94.6
+STU01194,3,3. Kuasai A/B Testing,1.1,94.0
+STU01195,1,1. Tambah 1 proyek dengan link publik,22.2,43.2
+STU01195,2,2. Ambil 1 magang relevan (6 bulan),7.8,28.8
+STU01195,3,3. Kuasai Agile/Scrum,6.8,27.8
+STU01196,1,1. Tambah 1 proyek dengan link publik,26.6,69.9
+STU01196,2,2. Ambil 1 magang relevan (6 bulan),15.6,58.9
+STU01196,3,3. Kuasai Figma,13.7,57.0
+STU01197,1,1. Tambah 1 proyek dengan link publik,24.0,76.0
+STU01197,2,2. Ambil 1 magang relevan (6 bulan),13.1,65.1
+STU01197,3,3. Tambah 40 jam kursus relevan,9.9,61.9
+STU01198,1,1. Ambil 1 magang relevan (6 bulan),28.5,48.1
+STU01198,2,2. Tambah 1 proyek dengan link publik,22.7,42.3
+STU01198,3,3. Kuasai Git,4.8,24.4
+STU01199,1,1. Tambah 1 proyek dengan link publik,16.3,86.0
+STU01199,2,2. Ambil 1 magang relevan (6 bulan),8.3,78.0
+STU01199,3,3. Verifikasi HTML/CSS,3.6,73.3
+STU01200,1,1. Ambil 1 magang relevan (6 bulan),23.1,37.4
+STU01200,2,2. Tambah 1 proyek dengan link publik,17.8,32.1
+STU01200,3,3. Kuasai SQL,4.6,18.9

@@ -1,0 +1,17 @@
+career_path,kelompok,% mahasiswa aktif,% lowongan,rasio peminat,lowongan per bulan,tren (%),gaji entry (juta),alumni kerja <= 6 bln (%)
+Backend Developer,Software Engineering,11.5,15.5,0.74,119,5.0,9.1,68.9
+Business Analyst,IS & Business Technology,6.2,9.1,0.68,70,2.0,8.775,91.3
+Cloud/DevOps Engineer,Infrastructure & Security,2.7,6.7,0.4,52,7.6,11.15,62.5
+Cybersecurity Analyst,Infrastructure & Security,3.7,5.0,0.74,38,31.6,10.25,73.3
+Data Analyst,Data & AI,17.8,14.1,1.26,109,8.0,7.725,70.8
+Data Scientist,Data & AI,3.9,6.0,0.65,46,8.9,11.3,66.7
+ERP Consultant,IS & Business Technology,1.2,4.0,0.3,31,0.0,9.1,50.0
+Frontend Developer,Software Engineering,9.1,10.3,0.88,80,-22.9,8.1,69.7
+Game Developer,Software Engineering,8.8,1.0,8.8,7,-50.0,6.725,48.3
+IT Auditor,IS & Business Technology,1.7,2.4,0.71,18,3.8,8.8,50.0
+ML Engineer,Data & AI,4.2,3.9,1.08,30,17.0,12.475,64.3
+Mobile Developer,Software Engineering,5.8,7.0,0.83,54,-1.9,8.975,68.0
+Network Engineer,Infrastructure & Security,1.5,4.7,0.32,36,-15.3,7.75,55.6
+Product Manager,Product & Design,7.6,3.0,2.53,23,3.2,12.325,52.6
+Solution Architect,Architecture & Strategy,1.0,1.6,0.62,12,21.2,16.85,60.0
+UI/UX Designer,Product & Design,13.4,5.8,2.31,45,-6.5,7.75,66.7
