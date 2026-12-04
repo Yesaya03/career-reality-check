@@ -9,6 +9,7 @@ dashboard Excel (`dashboard_career_reality_check.xlsx`). **Seluruh data sintetis
 |---|---|
 | `app.py` | Aplikasi dashboard |
 | `requirements.txt` | Daftar library Python |
+| `.streamlit/config.toml` | Tema terang (agar tulisan tetap terbaca walau perangkat memakai mode gelap) |
 | `data/*.csv` | Data dari warehouse Career Reality Check (8 file) |
 
 ## A. Menjalankan di laptop (Mac)

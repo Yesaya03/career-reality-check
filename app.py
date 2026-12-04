@@ -95,16 +95,18 @@ with st.sidebar:
     st.caption("Prototype inovasi BI untuk DICTIO Career Intelligence")
     qs = st.query_params.get("sid", "STU00082")
     sid = st.selectbox("Pilih mahasiswa", students, index=students.index(qs) if qs in students else students.index("STU00082"),
-                       format_func=lambda s: f"{s} · {M.loc[s, 'career_goal']}" + (f" · smt {int(M.loc[s, 'semester'])}" if pd.notna(M.loc[s, 'semester']) else ""))
-    paths = J.index.tolist()
-    alt_path = st.selectbox("Jalur pembanding", paths, index=paths.index("Backend Developer"))
-    st.markdown("**Contoh untuk demo**")
-    st.caption("STU00082: pengalaman tinggi, tanpa portofolio\n\nSTU01053: profil kuat, pasar sempit (Game Developer)\n\nSTU00451: siap dan terbukti")
-    st.divider()
-    st.caption("Seluruh data sintetis (fiktif), dibuat untuk project akhir mata kuliah Kecerdasan Buatan dan Inteligensia Bisnis.")
+                       help="Ketik ID mahasiswa untuk mencari.")
 
 s = M.loc[sid]
 goal = s.career_goal
+paths = J.index.tolist()
+RP = D["ringkasan_pasar"].set_index("career_path")
+same = RP[(RP.kelompok == RP.loc[goal, "kelompok"]) & (RP.index != goal)]
+default_alt = same["rasio peminat"].idxmin() if len(same) else ("Backend Developer" if goal != "Backend Developer" else "Data Analyst")
+if st.session_state.get("alt_for") != sid:          # mahasiswa berganti -> pakai default baru
+    st.session_state["alt_for"] = sid
+    st.session_state["alt_path"] = default_alt
+alt_path = st.session_state["alt_path"]
 
 st.title("Career Reality Check: Dashboard Mahasiswa")
 sem = f"semester {int(s.semester)}" if pd.notna(s.semester) else ""
@@ -170,7 +172,7 @@ with tab1:
     pb = pb[pb.career_path.isin([goal, alt_path])].copy()
     pb["jalur"] = pb.career_path.where(pb.career_path != goal, goal + " (goal-ku)")
     dom = [goal + " (goal-ku)"] + ([alt_path] if alt_path != goal else [])
-    ch = alt.Chart(pb, title="Lowongan per bulan: goal-mu vs jalur pembanding").mark_line(strokeWidth=2.5, point=True).encode(
+    ch = alt.Chart(pb, title=f"Lowongan per bulan: goal-mu vs {alt_path}").mark_line(strokeWidth=2.5, point=True).encode(
         x=alt.X("bulan:T", title=None, axis=alt.Axis(format="%b %y")), y=alt.Y("n_lowongan:Q", title="Lowongan", scale=alt.Scale(zero=True)),
         color=alt.Color("jalur:N", scale=alt.Scale(domain=dom, range=[BLUE, "#9CA3AF"][:len(dom)])),
         tooltip=["jalur", alt.Tooltip("bulan:T", format="%b %Y"), "n_lowongan"]).properties(height=300)
@@ -203,7 +205,9 @@ with tab1:
                 'Urutan ini berbeda dari Prioritas Tindakan DICTIO saat ini pada 35% mahasiswa. Estimasi, bukan jaminan.</p>', unsafe_allow_html=True)
 
     # ---------- 4. BANDINGKAN
-    band("4. BANDINGKAN JALUR", "goal-ku vs jalur pembanding")
+    band("4. BANDINGKAN JALUR", "kalau pasar goal-ku sempit, jalur mana yang bisa jadi alternatif?")
+    st.selectbox("Bandingkan goal-ku dengan jalur:", [p for p in paths if p != goal], key="alt_path",
+                 help="Otomatis terisi jalur lain di kelompok yang sama dengan persaingan paling rendah. Bisa diganti.")
     fm = {"Lowongan per bulan": lambda v: fmt(v, 0), "Tren permintaan (%)": lambda v: fmt(v, 0, sign=True, suffix="%"),
           "Rasio peminat": lambda v: fmt(v, 2, suffix="×"), "Gaji entry (juta)": lambda v: fmt(v, suffix=" jt"),
           "Alumni kerja <= 6 bln (%)": lambda v: fmt(v, 0, suffix="%"), "Alumni belum bekerja (%)": lambda v: fmt(v, 0, suffix="%"),
@@ -213,7 +217,7 @@ with tab1:
              "Gaji entry (juta)": "Median gaji entry (K10)", "Alumni kerja <= 6 bln (%)": "Alumni bekerja ≤ 6 bulan (K11)", "Alumni belum bekerja (%)": "Alumni belum bekerja",
              "Alumni sesuai goal (%)": "Alumni bekerja sesuai goal", "Benchmark readiness": "Benchmark readiness alumni berhasil", "Jumlah alumni responden": "Jumlah alumni responden"}
     comp = pd.DataFrame({"Indikator": [label[k] for k in fm], f"{goal} (goal-ku)": [fm[k](J.loc[goal, k]) for k in fm],
-                         f"{alt_path} (pembanding)": [fm[k](J.loc[alt_path, k]) for k in fm]})
+                         f"{alt_path} (alternatif)": [fm[k](J.loc[alt_path, k]) for k in fm]})
     st.dataframe(comp, hide_index=True, width="stretch")
     st.markdown('<p class="small">Indikator alumni untuk jalur dengan kurang dari 10 responden sebaiknya dibaca hati-hati.</p>', unsafe_allow_html=True)
 
@@ -244,7 +248,7 @@ with tab2:
 # ================================================================== TAB 3
 with tab3:
     st.subheader("Cara memakai")
-    st.markdown("1. Pilih mahasiswa dan jalur pembanding di panel kiri.\n2. Baca dari atas ke bawah: Posisiku → Pasar → Prioritasku → Bandingkan jalur.\n"
+    st.markdown("1. Pilih mahasiswa di panel kiri (ketik ID untuk mencari). Jalur alternatif dipilih di bagian Bandingkan jalur.\n2. Baca dari atas ke bawah: Posisiku → Pasar → Prioritasku → Bandingkan jalur.\n"
                 "3. Arahkan kursor ke grafik untuk melihat detail angka.")
     st.subheader("Definisi indikator")
     kpi = pd.DataFrame([
